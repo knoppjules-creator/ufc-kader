@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T12:55:36+00:00",
+ "stand": "2026-11-29T13:12:09+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -7248,9 +7248,7 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)"
    },
    "konflikte": {},
    "bilanz": "12-0",
@@ -7259,14 +7257,8 @@
    "nationalitaet": null,
    "siegesserie": 12,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Damian Pinas",
-    "datum": "2026-12-12"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(November 28, 2026) – Injury – Out of UFC 335 (Las Vegas) – Damian Pinas",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -7492,7 +7484,7 @@
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "Baisangur Susurkaev",
+    "gegner": "TBD",
     "datum": "2026-12-12"
    },
    "status": null,
@@ -9612,7 +9604,7 @@
    "bilanz": "15-2-1",
    "geburtsdatum": "1991-11-07",
    "groesse_cm": 185,
-   "nationalitaet": "Canadian",
+   "nationalitaet": "United States, Canada",
    "siegesserie": 5,
    "letzter_kampf": {
     "event": "UFC Fight Night 291",
@@ -35295,16 +35287,6 @@
      "a_artikel": "Brandon Moreno",
      "b": "Charles Johnson",
      "b_artikel": "Charles Johnson (fighter)",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Damian Pinas",
-     "a_artikel": "Damian Pinas",
-     "b": "Baisangur Susurkaev",
-     "b_artikel": null,
      "titelkampf": false,
      "karte": "Main card (Paramount+)",
      "hinweis": null
