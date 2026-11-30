@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T13:12:09+00:00",
+ "stand": "2026-11-30T15:10:19+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -436,16 +436,6 @@
     "geburtsort": "Wikipedia: Johnny Walker (fighter)"
    },
    "konflikte": {
-    "gewicht_kg": [
-     {
-      "wert": 109.8,
-      "quelle": "Wikipedia: Johnny Walker (fighter)"
-     },
-     {
-      "wert": 108.0,
-      "quelle": "Wikipedia (portugiesisch): Johnny Walker"
-     }
-    ],
     "kampfstil": [
      {
       "wert": "Boxing, Brazilian jiu-jitsu, Wrestling",
@@ -486,7 +476,7 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q61478503",
-   "gewicht_kg": 109.8,
+   "gewicht_kg": 108.4,
    "reichweite_cm": 208,
    "kampfstil": "Boxing, Brazilian jiu-jitsu, Wrestling",
    "geburtsort": "Belford Roxo, Rio de Janeiro, Brazil"
@@ -607,8 +597,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Serghei Spivac (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Serghei Spivac",
     "reichweite_cm": "Wikipedia (russisch): Спивак, Сергей",
     "kampfstil": "Wikipedia (russisch): Спивак, Сергей",
@@ -642,14 +630,8 @@
    "nationalitaet": null,
    "siegesserie": 0,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-    "ort": "Riyadh",
-    "gegner": "Mário Pinto",
-    "datum": "2026-12-05"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(November 29, 2026) – Unknown reasons – Bout removed – UFC Fight Night 295 (Riyadh) – Mário Pinto",
    "wikidata": "https://www.wikidata.org/wiki/Q74099016",
    "gewicht_kg": 114.3,
    "reichweite_cm": 198,
@@ -913,18 +895,7 @@
     "kampfstil": "Wikipedia (russisch): Кортес-Акоста, Вальдо (боец)",
     "geburtsort": "Wikipedia: Waldo Cortes-Acosta"
    },
-   "konflikte": {
-    "gewicht_kg": [
-     {
-      "wert": 119.7,
-      "quelle": "Wikipedia: Waldo Cortes-Acosta"
-     },
-     {
-      "wert": 119.0,
-      "quelle": "Wikipedia (portugiesisch): Waldo Cortes-Acosta"
-     }
-    ]
-   },
+   "konflikte": {},
    "bilanz": "17-5",
    "geburtsdatum": "1991-10-03",
    "groesse_cm": 193,
@@ -940,7 +911,7 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q126165389",
-   "gewicht_kg": 119.7,
+   "gewicht_kg": 118.8,
    "reichweite_cm": 198,
    "kampfstil": "Boxing",
    "geburtsort": "Fundación, Barahona Province, Dominican Republic"
@@ -1377,8 +1348,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Mario Pinto (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Mario Pinto",
     "reichweite_cm": "Wikipedia (russisch): Пинту, Мариу",
     "geburtsort": "Wikipedia: Mario Pinto"
@@ -1390,14 +1359,8 @@
    "nationalitaet": null,
    "siegesserie": 13,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-    "ort": "Riyadh",
-    "gegner": "Serghei Spivac",
-    "datum": "2026-12-05"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(November 29, 2026) – Unknown reasons – Bout removed – UFC Fight Night 295 (Riyadh) – Serghei Spivac",
    "wikidata": "https://www.wikidata.org/wiki/Q133819989",
    "gewicht_kg": 115.7,
    "reichweite_cm": 201,
@@ -2832,7 +2795,7 @@
    "naechster_kampf": null,
    "status": "(February 16, 2026) – Tested positive for EPO – Suspended for 16 months until June 17, 2027",
    "wikidata": "https://www.wikidata.org/wiki/Q28758684",
-   "gewicht_kg": 93.0,
+   "gewicht_kg": 93.4,
    "reichweite_cm": 190,
    "kampfstil": "Kickboxing",
    "geburtsort": "Fribourg, Switzerland"
@@ -35134,16 +35097,6 @@
      "a_artikel": null,
      "b": "Islam Dulatov",
      "b_artikel": "Islam Dulatov",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Serghei Spivac",
-     "a_artikel": "Serghei Spivac",
-     "b": "Mário Pinto",
-     "b_artikel": "Mario Pinto",
      "titelkampf": false,
      "karte": "Main card (Paramount+)",
      "hinweis": null
