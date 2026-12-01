@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T15:10:19+00:00",
+ "stand": "2026-12-01T22:30:44+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -7221,7 +7221,7 @@
    "siegesserie": 12,
    "letzter_kampf": null,
    "naechster_kampf": null,
-   "status": "(November 28, 2026) – Injury – Out of UFC 335 (Las Vegas) – Damian Pinas",
+   "status": "(November 28, 2026) – Foot injury – Out of UFC 335 (Las Vegas) – Damian Pinas",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -7447,7 +7447,7 @@
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "TBD",
+    "gegner": "Christopher Ewert / Moving to Light Heavyweight",
     "datum": "2026-12-12"
    },
    "status": null,
@@ -9929,9 +9929,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "14-8",
@@ -9940,14 +9938,8 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Ronald Humphrey",
-    "datum": "2026-12-12"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(November 30, 2026) – Undisclosed injury – Out of UFC 335 (Las Vegas) – Ronald Humphrey",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -29186,13 +29178,8 @@
       "gegner": "Ryan Spann",
       "gegner_artikel": "Ryan Spann"
      },
-     "naechster_kampf": {
-      "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-      "gegner": "Serghei Spivac",
-      "gegner_artikel": "Serghei Spivac"
-     },
-     "hinweis": null,
+     "naechster_kampf": null,
+     "hinweis": "(November 29, 2026) – Bout scrapped",
      "bewegung": {
       "art": "gleich",
       "plaetze": 0
@@ -29275,13 +29262,8 @@
       "gegner": "Vitor Petrino",
       "gegner_artikel": "Vitor Petrino"
      },
-     "naechster_kampf": {
-      "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-      "gegner": "Mario Pinto",
-      "gegner_artikel": "Mario Pinto"
-     },
-     "hinweis": null,
+     "naechster_kampf": null,
+     "hinweis": "(November 29, 2026) – Bout scrapped",
      "bewegung": {
       "art": "gleich",
       "plaetze": 0
@@ -31073,7 +31055,12 @@
       "gegner": "Lerryan Douglas",
       "gegner_artikel": null
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 297",
+      "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+      "gegner": "Ramiro Jimenez",
+      "gegner_artikel": null
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -35092,6 +35079,16 @@
      "hinweis": null
     },
     {
+     "gewichtsklasse": "Featherweight",
+     "a": "Luke Riley",
+     "a_artikel": null,
+     "b": "Gabriel Santos",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Main card (Paramount+)",
+     "hinweis": null
+    },
+    {
      "gewichtsklasse": "Welterweight",
      "a": "Levan Chokheli",
      "a_artikel": null,
@@ -35122,60 +35119,10 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Featherweight",
-     "a": "Luke Riley",
-     "a_artikel": null,
-     "b": "Gabriel Santos",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Flyweight",
-     "a": "Bruno Gustavo da Silva",
-     "a_artikel": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
      "gewichtsklasse": "Light Heavyweight",
      "a": "Uran Satybaldiev",
      "a_artikel": null,
      "b": "Ivan Gnizditskiy",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Marco Tulio",
-     "a_artikel": null,
-     "b": "Park Jun-yong",
-     "b_artikel": "Jun Yong Park",
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Pavel Andrusca",
-     "a_artikel": null,
-     "b": "Mehemmedeli Osmanli",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Modestino Rodrigues",
-     "a_artikel": null,
-     "b": "Matthieu Letho Duclos",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Preliminary card (Paramount+)",
@@ -35197,6 +35144,56 @@
      "a_artikel": "Mateusz Rębecki",
      "b": "Elves Brener",
      "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Modestino Rodrigues",
+     "a_artikel": null,
+     "b": "Matthieu Letho Duclos",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Flyweight",
+     "a": "Bruno Gustavo da Silva",
+     "a_artikel": "Bruno Gustavo da Silva",
+     "b": "Jafel Filho",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Bantamweight",
+     "a": "Pavel Andrusca",
+     "a_artikel": null,
+     "b": "Mehemmedeli Osmanli",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Marco Tulio",
+     "a_artikel": null,
+     "b": "Park Jun-yong",
+     "b_artikel": "Jun Yong Park",
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Anvarbek Daniyalbekov",
+     "a_artikel": null,
+     "b": "Robert Bryczek",
+     "b_artikel": "Robert Bryczek",
      "titelkampf": false,
      "karte": "Preliminary card (Paramount+)",
      "hinweis": null
