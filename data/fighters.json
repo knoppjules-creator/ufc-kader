@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T22:30:44+00:00",
+ "stand": "2026-12-03T03:40:55+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -2711,7 +2711,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Magomed Tuchalov",
     "datum": "2026-12-05"
@@ -4165,7 +4165,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Ivan Gnizditskiy",
     "datum": "2026-12-05"
@@ -4508,7 +4508,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Ion Cuțelaba",
     "datum": "2026-12-05"
@@ -5224,9 +5224,9 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
-    "gegner": "Sharabutdin Magomedov",
+    "gegner": "Roman Kopylov",
     "datum": "2026-12-05"
    },
    "status": null,
@@ -5512,7 +5512,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Marco Tulio",
     "datum": "2026-12-05"
@@ -5579,6 +5579,7 @@
     "nationalitaet": "Wikipedia: Roman Kopylov",
     "siegesserie": "Wikipedia: Roman Kopylov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Roman Kopylov",
     "reichweite_cm": "Wikipedia: Roman Kopylov",
     "kampfstil": "Wikipedia (russisch): Копылов, Роман Юрьевич",
@@ -5590,14 +5591,14 @@
    "groesse_cm": 183,
    "nationalitaet": "Russian",
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Ateba Gautier",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 295",
+    "event_wiki": "UFC Fight Night 295",
+    "ort": "Riyadh",
+    "gegner": "Israel Adesanya",
+    "datum": "2026-12-05"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q51670222",
    "gewicht_kg": 83.9,
@@ -6532,8 +6533,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Sharabutdin Magomedov (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Sharabutdin Magomedov",
     "reichweite_cm": "Wikipedia: Sharabutdin Magomedov",
     "kampfstil": "Wikipedia (russisch): Магомедов, Шарабутдин Магомедович",
@@ -6546,14 +6545,8 @@
    "nationalitaet": null,
    "siegesserie": 2,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-    "ort": "Riyadh",
-    "gegner": "Israel Adesanya",
-    "datum": "2026-12-05"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(December 2, 2026) – Health issues – Out of UFC Fight Night 295 (Riyadh) – Israel Adesanya",
    "wikidata": "https://www.wikidata.org/wiki/Q123384660",
    "gewicht_kg": 84.4,
    "reichweite_cm": 185,
@@ -6647,7 +6640,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Anvarbek Daniyalbekov",
     "datum": "2026-12-05"
@@ -6868,7 +6861,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Park Jun-yong",
     "datum": "2026-12-05"
@@ -7820,7 +7813,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Modestino Rodrigues",
     "datum": "2026-12-05"
@@ -9369,7 +9362,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Yaroslav Amosov",
     "datum": "2026-12-05"
@@ -10143,7 +10136,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Levan Chokheli",
     "datum": "2026-12-05"
@@ -10318,7 +10311,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Ian Machado Garry",
     "datum": "2026-12-05"
@@ -10570,7 +10563,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Islam Dulatov",
     "datum": "2026-12-05"
@@ -13683,7 +13676,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Elves Brener",
     "datum": "2026-12-05"
@@ -13790,7 +13783,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Mateusz Rębecki",
     "datum": "2026-12-05"
@@ -14462,22 +14455,9 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "reichweite_cm": "Wikipedia (russisch): Стил, Коди",
-    "kampfstil": "Wikipedia (russisch): Стил, Коди",
     "geburtsort": "Wikidata: Q141823241"
    },
-   "konflikte": {
-    "geburtsort": [
-     {
-      "wert": "Port Angeles",
-      "quelle": "Wikidata: Q141823241"
-     },
-     {
-      "wert": "Austin, Texas",
-      "quelle": "Wikipedia (russisch): Стил, Коди"
-     }
-    ]
-   },
+   "konflikte": {},
    "bilanz": "9-1",
    "geburtsdatum": "1995-04-21",
    "groesse_cm": 175,
@@ -14494,8 +14474,8 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141823241",
    "gewicht_kg": null,
-   "reichweite_cm": 180,
-   "kampfstil": "Boxing, Wrestling",
+   "reichweite_cm": null,
+   "kampfstil": null,
    "geburtsort": "Port Angeles"
   },
   {
@@ -16482,14 +16462,14 @@
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": null,
     "ort": "Las Vegas",
-    "gegner": "Andre Fili",
-    "ergebnis": "Loss"
+    "gegner": "Tom Pagliarulo",
+    "datum": null
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q106684765",
    "gewicht_kg": 65.8,
@@ -17019,7 +16999,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Luke Riley",
     "datum": "2026-12-05"
@@ -17639,7 +17619,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Akbar Abdullaev / Moving to Lightweight",
     "datum": "2026-12-05"
@@ -17803,7 +17783,7 @@
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia (portugiesisch): José Delgado",
     "reichweite_cm": "Wikipedia (russisch): Дельгадо, Хосе (боец)",
-    "geburtsort": "Wikipedia (russisch): Дельгадо, Хосе (боец)"
+    "geburtsort": "Wikidata: Q140369187"
    },
    "konflikte": {
     "reichweite_cm": [
@@ -17817,6 +17797,10 @@
      }
     ],
     "geburtsort": [
+     {
+      "wert": "Phoenix",
+      "quelle": "Wikidata: Q140369187"
+     },
      {
       "wert": "Yuma Desert",
       "quelle": "Wikipedia (russisch): Дельгадо, Хосе (боец)"
@@ -17845,7 +17829,7 @@
    "gewicht_kg": 65.0,
    "reichweite_cm": 188,
    "kampfstil": null,
-   "geburtsort": "Yuma Desert"
+   "geburtsort": "Phoenix"
   },
   {
    "name": "Kevin Vallejos",
@@ -18213,7 +18197,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Gabriel Santos",
     "datum": "2026-12-05"
@@ -19009,7 +18993,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Mehemmedeli Osmanli",
     "datum": "2026-12-05"
@@ -20908,7 +20892,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Bruno Gustavo da Silva",
     "datum": "2026-12-05"
@@ -21910,7 +21894,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Abdul Hussein",
     "datum": "2026-12-05"
@@ -22178,7 +22162,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Hecher Sosa",
     "datum": "2026-12-05"
@@ -22319,7 +22303,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Pavel Andrusca",
     "datum": "2026-12-05"
@@ -22926,7 +22910,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+    "event_wiki": "UFC Fight Night 295",
     "ort": "Riyadh",
     "gegner": "Jafel Filho",
     "datum": "2026-12-05"
@@ -29908,9 +29892,9 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
-      "gegner": "Sharabutdin Magomedov",
-      "gegner_artikel": "Sharabutdin Magomedov"
+      "event_wiki": "UFC Fight Night 295",
+      "gegner": "Roman Kopylov",
+      "gegner_artikel": "Roman Kopylov"
      },
      "hinweis": null,
      "bewegung": {
@@ -29979,7 +29963,12 @@
       "gegner": "Ateba Gautier",
       "gegner_artikel": "Ateba Gautier"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 295",
+      "event_wiki": "UFC Fight Night 295",
+      "gegner": "Israel Adesanya",
+      "gegner_artikel": "Israel Adesanya"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30078,7 +30067,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+      "event_wiki": "UFC Fight Night 295",
       "gegner": "Yaroslav Amosov",
       "gegner_artikel": "Yaroslav Amosov"
      },
@@ -30350,7 +30339,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Magomedov",
+      "event_wiki": "UFC Fight Night 295",
       "gegner": "Ian Machado Garry",
       "gegner_artikel": "Ian Machado Garry"
      },
@@ -35051,23 +35040,13 @@
  ],
  "events": [
   {
-   "name": "UFC Fight Night: Adesanya vs. Magomedov",
-   "artikel": "UFC Fight Night: Adesanya vs. Magomedov",
+   "name": "UFC Fight Night 295",
+   "artikel": "UFC Fight Night 295",
    "datum": "2026-12-05",
    "halle": "anb Arena",
    "ort": "Riyadh, Saudi Arabia",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_295",
    "kaempfe": [
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Israel Adesanya",
-     "a_artikel": "Israel Adesanya",
-     "b": "Sharabutdin Magomedov",
-     "b_artikel": "Sharabutdin Magomedov",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
     {
      "gewichtsklasse": "Welterweight",
      "a": "Ian Machado Garry",
@@ -35218,7 +35197,7 @@
      "b": "Diego Lopes",
      "b_artikel": "Diego Lopes (fighter)",
      "titelkampf": true,
-     "karte": "Main card (Paramount+)",
+     "karte": "Main card (Paramount+ / CBS)",
      "hinweis": "For the symbolic \"BMF\" title."
     },
     {
@@ -35228,7 +35207,7 @@
      "b": "Sergei Pavlovich",
      "b_artikel": "Sergei Pavlovich",
      "titelkampf": false,
-     "karte": "Main card (Paramount+)",
+     "karte": "Main card (Paramount+ / CBS)",
      "hinweis": null
     },
     {
@@ -35238,7 +35217,7 @@
      "b": "Charles Johnson",
      "b_artikel": "Charles Johnson (fighter)",
      "titelkampf": false,
-     "karte": "Main card (Paramount+)",
+     "karte": "Main card (Paramount+ / CBS)",
      "hinweis": null
     },
     {
@@ -35248,7 +35227,27 @@
      "b": "Ethyn Ewing",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Main card (Paramount+)",
+     "karte": "Main card (Paramount+ / CBS)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Lightweight",
+     "a": "Chase Hooper",
+     "a_artikel": "Chase Hooper",
+     "b": "Chris Padilla",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+ / CBS)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Bantamweight",
+     "a": "Chris Gutiérrez",
+     "a_artikel": "Chris Gutiérrez",
+     "b": "Cody Haddon",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+ / CBS)",
      "hinweis": null
     },
     {
@@ -35258,7 +35257,7 @@
      "b": "Michelle Montague",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35268,7 +35267,7 @@
      "b": "Junior Tafa",
      "b_artikel": "Junior Tafa",
      "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35278,7 +35277,7 @@
      "b": "Nilson Rojas",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+)",
      "hinweis": null
     }
    ],
