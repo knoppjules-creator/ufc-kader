@@ -25,29 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ufc-fight-night-295@ufc-kader
-DTSTAMP:20261203T034055Z
-SUMMARY:UFC Fight Night 295
+UID:ufc-fight-night-adesanya-vs-kopylov@ufc-kader
+DTSTAMP:20261204T050949Z
+SUMMARY:UFC Fight Night: Adesanya vs. Kopylov
 LOCATION:anb Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:Kämpfe:\nIan Machado Garry vs. Yaroslav Amosov (Welterweight)\
- nLuke Riley vs. Gabriel Santos (Featherweight)\nLevan Chokheli vs. Islam D
- ulatov (Welterweight)\nMairon Santos vs. Akbar Abdullaev (Lightweight)\nMa
- gomed Tuchalov vs. Ion Cuțelaba (Light Heavyweight)\nUran Satybaldiev vs.
-  Ivan Gnizditskiy (Light Heavyweight)\nAbdul Hussein vs. Hecher Sosa (Bant
- amweight)\nMateusz Rębecki vs. Elves Brener (Lightweight)\nModestino Rodr
- igues vs. Matthieu Letho Duclos (Middleweight)\nBruno Gustavo da Silva vs.
-  Jafel Filho (Flyweight)\nPavel Andrusca vs. Mehemmedeli Osmanli (Bantamwe
- ight)\nMarco Tulio vs. Park Jun-yong (Middleweight)\nAnvarbek Daniyalbekov
-  vs. Robert Bryczek (Middleweight)\n\nUhrzeit folgt.\n\nQuelle: https://en
- .wikipedia.org/wiki/UFC_Fight_Night_295
-URL:https://en.wikipedia.org/wiki/UFC_Fight_Night_295
+DESCRIPTION:Kämpfe:\nIsrael Adesanya vs. Roman Kopylov (Middleweight)\nIan
+  Machado Garry vs. Yaroslav Amosov (Welterweight)\nLuke Riley vs. Gabriel 
+ Santos (Featherweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight)\nM
+ airon Santos vs. Akbar Abdullaev (Lightweight)\nMagomed Tuchalov vs. Ion C
+ uțelaba (Light Heavyweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light
+  Heavyweight)\nAbdul Hussein vs. Hecher Sosa (Bantamweight)\nMateusz Rębe
+ cki vs. Elves Brener (Lightweight)\nModestino Rodrigues vs. Matthieu Letho
+  Duclos (Middleweight)\nBruno Gustavo da Silva vs. Jafel Filho (Flyweight)
+ \nPavel Andrusca vs. Mehemmedeli Osmanli (Bantamweight)\nMarco Tulio vs. P
+ ark Jun-yong (Middleweight)\nAnvarbek Daniyalbekov vs. Robert Bryczek (Mid
+ dleweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_
+ Fight_Night%3A_Adesanya_vs._Kopylov
+URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nCharles Oliveira vs. Diego Lopes (Lightweight\, Titel
@@ -65,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
@@ -87,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nGabriel Bonfim vs. Sean Brady (Welterweight)\nPat Sab
@@ -106,7 +107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -124,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
@@ -141,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\n\nUhrzeit fol
@@ -154,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261203T034055Z
+DTSTAMP:20261204T050949Z
 SUMMARY:UFC 337
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
