@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T05:09:49+00:00",
+ "stand": "2026-12-05T13:13:31+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -4859,6 +4859,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Sean Strickland (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Sean Strickland",
     "reichweite_cm": "Wikipedia: Sean Strickland",
     "kampfstil": "Wikipedia (russisch): Стрикленд, Шон",
@@ -4871,8 +4873,14 @@
    "nationalitaet": null,
    "siegesserie": 2,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(October 3, 2026) – Strickland pay dispute – Bout not taking place – UFC 335 (Las Vegas) – Nassourdine Imavov",
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Nassourdine Imavov",
+    "datum": "2027-02-20"
+   },
+   "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q17180973",
    "gewicht_kg": 83.9,
    "reichweite_cm": 193,
@@ -5753,6 +5761,8 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "nationalitaet": "Wikipedia: Nassourdine Imavov",
     "siegesserie": "Wikipedia: Nassourdine Imavov (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Nassourdine Imavov",
     "reichweite_cm": "Wikipedia: Nassourdine Imavov",
     "kampfstil": "Wikipedia (russisch): Имавов, Нассурдин Абдулазимович",
@@ -5780,8 +5790,14 @@
    "nationalitaet": "Russian, French",
    "siegesserie": 5,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(October 3, 2026) – Strickland pay dispute – Bout not taking place – UFC 335 (Las Vegas) – Sean Strickland",
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Sean Strickland",
+    "datum": "2027-02-20"
+   },
+   "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q107641405",
    "gewicht_kg": 83.9,
    "reichweite_cm": 190,
@@ -7464,6 +7480,7 @@
     "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Damian Pinas",
     "reichweite_cm": "Wikipedia: Damian Pinas",
+    "kampfstil": "Wikipedia (russisch): Пинас, Дамиан (боец)",
     "geburtsort": "Wikipedia: Damian Pinas"
    },
    "konflikte": {},
@@ -7484,7 +7501,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q140764414",
    "gewicht_kg": 83.9,
    "reichweite_cm": 201,
-   "kampfstil": null,
+   "kampfstil": "Muay Thai, Boxing",
    "geburtsort": "Paramaribo, Suriname"
   },
   {
@@ -11350,6 +11367,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: King Green (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: King Green",
     "reichweite_cm": "Wikipedia: King Green",
     "kampfstil": "Wikipedia (russisch): Кинг, Грин",
@@ -11361,14 +11379,14 @@
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Esteban Ribovics",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Jared Gordon",
+    "datum": "2026-12-12"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4935065",
    "gewicht_kg": 70.3,
@@ -11920,6 +11938,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jared Gordon (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jared Gordon",
     "reichweite_cm": "Wikipedia: Jared Gordon",
     "kampfstil": "Wikipedia (spanisch): Jared Gordon",
@@ -11946,14 +11965,14 @@
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 334",
-    "event_wiki": "UFC 334",
-    "ort": "New York City",
-    "gegner": "Melquizael Costa",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "King Green",
+    "datum": "2026-12-12"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q30944937",
    "gewicht_kg": 70.3,
@@ -12423,14 +12442,14 @@
    "groesse_cm": 173,
    "nationalitaet": "Azerbaijani (since 2021), Kyrgyzstani (until 2021)",
    "siegesserie": 1,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 280",
-    "event_wiki": "UFC Fight Night: Fiziev vs. Torres",
-    "ort": "Baku",
-    "gegner": "Manuel Torres",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": null,
+    "ort": "Las Vegas",
+    "gegner": "Esteban Ribovics",
+    "datum": null
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q75012682",
    "gewicht_kg": 70.3,
@@ -14081,14 +14100,14 @@
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "King Green",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": null,
+    "ort": "Las Vegas",
+    "gegner": "Rafael Fiziev",
+    "datum": null
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125906881",
    "gewicht_kg": 70.3,
@@ -16661,7 +16680,7 @@
    "siegesserie": 0,
    "letzter_kampf": null,
    "naechster_kampf": {
-    "event": "UFC Fight Night 300",
+    "event": "UFC Fight Night 301",
     "event_wiki": null,
     "ort": "Las Vegas",
     "gegner": "Tom Pagliarulo",
@@ -21747,6 +21766,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "reichweite_cm": "Wikipedia (russisch): Уэллмейкер, Малкольм",
     "geburtsort": "Wikidata: Q134142166"
    },
@@ -21756,14 +21776,14 @@
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "Otari Tanzilovi",
-    "ergebnis": "Loss"
+    "gegner": "John Yannis",
+    "datum": "2026-12-12"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q134142166",
    "gewicht_kg": null,
@@ -21783,7 +21803,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "10-5",
@@ -21791,14 +21812,14 @@
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 278",
-    "event_wiki": "UFC Fight Night: Muhammad vs. Bonfim",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "Marcus McGhee",
-    "ergebnis": "Loss"
+    "gegner": "Malcolm Wellmaker",
+    "datum": "2026-12-12"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -22115,7 +22136,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "geburtsort": "Wikipedia (spanisch): Adrián Luna Martinetti"
+    "geburtsort": "Wikidata: Q131618365"
    },
    "konflikte": {},
    "bilanz": "17-1",
@@ -22153,7 +22174,7 @@
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia (portugiesisch): Juan Díaz (lutador)",
     "reichweite_cm": "Wikipedia (russisch): Диас, Хуан (боец)",
-    "geburtsort": "Wikipedia (russisch): Диас, Хуан (боец)"
+    "geburtsort": "Wikidata: Q131567065"
    },
    "konflikte": {},
    "bilanz": "17-1-1",
@@ -23466,7 +23487,7 @@
     "gewicht_kg": "Wikipedia (portugiesisch): Alessandro Costa",
     "reichweite_cm": "Wikipedia (russisch): Коста, Алессандро (боец)",
     "kampfstil": "Wikipedia (russisch): Коста, Алессандро (боец)",
-    "geburtsort": "Wikipedia (russisch): Коста, Алессандро (боец)"
+    "geburtsort": "Wikidata: Q131624565"
    },
    "konflikte": {},
    "bilanz": "17-6",
@@ -23772,7 +23793,7 @@
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia (portugiesisch): Kevin Borjas",
     "reichweite_cm": "Wikipedia (russisch): Бордхас, Кевин (боец)",
-    "geburtsort": "Wikipedia (russisch): Бордхас, Кевин (боец)"
+    "geburtsort": "Wikidata: Q124536569"
    },
    "konflikte": {},
    "bilanz": "11-6",
@@ -24527,9 +24548,20 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "kampfstil": "Wikipedia (spanisch): Fabià Sintes",
-    "geburtsort": "Wikipedia (spanisch): Fabià Sintes"
+    "geburtsort": "Wikidata: Q141214985"
    },
-   "konflikte": {},
+   "konflikte": {
+    "geburtsort": [
+     {
+      "wert": "Maó",
+      "quelle": "Wikidata: Q141214985"
+     },
+     {
+      "wert": "Mahón",
+      "quelle": "Wikipedia (spanisch): Fabià Sintes"
+     }
+    ]
+   },
    "bilanz": "12-3",
    "geburtsdatum": "1994-07-27",
    "groesse_cm": 170,
@@ -24548,7 +24580,7 @@
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": "Submission wrestling, Boxing",
-   "geburtsort": "Mahón"
+   "geburtsort": "Maó"
   },
   {
    "name": "Marcos Degli",
@@ -35388,6 +35420,16 @@
      "a_artikel": "Brandon Moreno",
      "b": "Charles Johnson",
      "b_artikel": "Charles Johnson (fighter)",
+     "titelkampf": false,
+     "karte": "Main card (Paramount+ / CBS)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Light Heavyweight",
+     "a": "Damian Pinas",
+     "a_artikel": "Damian Pinas",
+     "b": "Christopher Ewert",
+     "b_artikel": null,
      "titelkampf": false,
      "karte": "Main card (Paramount+ / CBS)",
      "hinweis": null
