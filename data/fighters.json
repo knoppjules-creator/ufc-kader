@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T13:13:31+00:00",
+ "stand": "2026-12-06T13:10:17+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -631,7 +631,7 @@
    "siegesserie": 0,
    "letzter_kampf": null,
    "naechster_kampf": null,
-   "status": "(November 29, 2026) – Unknown reasons – Bout removed – UFC Fight Night 295 (Riyadh) – Mário Pinto",
+   "status": "(December 1, 2026) – Spivac injury - Bout cancelled – UFC Fight Night 295 (Riyadh) – Mário Pinto",
    "wikidata": "https://www.wikidata.org/wiki/Q74099016",
    "gewicht_kg": 114.3,
    "reichweite_cm": 198,
@@ -1360,7 +1360,7 @@
    "siegesserie": 13,
    "letzter_kampf": null,
    "naechster_kampf": null,
-   "status": "(November 29, 2026) – Unknown reasons – Bout removed – UFC Fight Night 295 (Riyadh) – Serghei Spivac",
+   "status": "(December 1, 2026) – Spivac injury - Bout cancelled – UFC Fight Night 295 (Riyadh) – Serghei Spivac",
    "wikidata": "https://www.wikidata.org/wiki/Q133819989",
    "gewicht_kg": 115.7,
    "reichweite_cm": 201,
@@ -2685,37 +2685,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Ion Cutelaba (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Ion Cutelaba",
     "reichweite_cm": "Wikipedia: Ion Cutelaba",
     "kampfstil": "Wikipedia (russisch): Куцелаба, Ион Николаевич",
     "geburtsort": "Wikipedia: Ion Cutelaba"
    },
-   "konflikte": {
-    "bilanz": [
-     {
-      "wert": "20-12-1 (1 NC)",
-      "quelle": "Wikipedia: List of current UFC fighters"
-     },
-     {
-      "wert": "20-11-1 (1 NC)",
-      "quelle": "Wikipedia: Ion Cutelaba"
-     }
-    ]
-   },
-   "bilanz": "20-12-1 (1 NC)",
+   "konflikte": {},
+   "bilanz": "20-13-1 (1 NC)",
    "geburtsdatum": "1993-12-14",
    "groesse_cm": 185,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Magomed Tuchalov",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q27663348",
    "gewicht_kg": 93.0,
@@ -4153,23 +4141,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "10-1",
+   "bilanz": "11-1",
    "geburtsdatum": "1994-08-10",
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Ivan Gnizditskiy",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -4493,26 +4480,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikidata: Q125178575",
     "reichweite_cm": "Wikipedia (russisch): Тучалов, Магомед Юсупович",
     "kampfstil": "Wikipedia (russisch): Тучалов, Магомед Юсупович",
     "geburtsort": "Wikidata: Q125178575"
    },
    "konflikte": {},
-   "bilanz": "6-0",
+   "bilanz": "7-0",
    "geburtsdatum": "1999-12-30",
    "groesse_cm": 190,
    "nationalitaet": null,
-   "siegesserie": 6,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 7,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Ion Cuțelaba",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125178575",
    "gewicht_kg": 93.0,
@@ -4725,24 +4711,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "7-0",
+   "bilanz": "7-1",
    "geburtsdatum": "1996-05-10",
    "groesse_cm": 188,
    "nationalitaet": null,
-   "siegesserie": 7,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": null,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Uran Satybaldiev",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -5254,26 +5238,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Israel Adesanya (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Israel Adesanya",
     "reichweite_cm": "Wikipedia: Israel Adesanya",
     "kampfstil": "Wikipedia: Israel Adesanya",
     "geburtsort": "Wikipedia: Israel Adesanya"
    },
    "konflikte": {},
-   "bilanz": "24-6",
+   "bilanz": "24-7",
    "geburtsdatum": "1989-07-22",
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Roman Kopylov",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q27050195",
    "gewicht_kg": 83.9,
@@ -5530,38 +5513,27 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "siegesserie": "Wikipedia: Jun Yong Park (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jun Yong Park",
     "reichweite_cm": "Wikipedia: Jun Yong Park",
     "kampfstil": "Wikipedia (russisch): Пак Чун Ён",
     "geburtsort": "Wikipedia: Jun Yong Park"
    },
-   "konflikte": {
-    "bilanz": [
-     {
-      "wert": "18-8",
-      "quelle": "Wikipedia: List of current UFC fighters"
-     },
-     {
-      "wert": "19-7",
-      "quelle": "Wikipedia: Jun Yong Park"
-     }
-    ]
-   },
-   "bilanz": "18-8",
+   "konflikte": {},
+   "bilanz": "20-7",
    "geburtsdatum": "1991-02-27",
    "groesse_cm": 183,
    "nationalitaet": null,
-   "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 1,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Marco Tulio",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q104901720",
    "gewicht_kg": 83.9,
@@ -5624,26 +5596,25 @@
     "nationalitaet": "Wikipedia: Roman Kopylov",
     "siegesserie": "Wikipedia: Roman Kopylov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Roman Kopylov",
     "reichweite_cm": "Wikipedia: Roman Kopylov",
     "kampfstil": "Wikipedia (russisch): Копылов, Роман Юрьевич",
     "geburtsort": "Wikipedia: Roman Kopylov"
    },
    "konflikte": {},
-   "bilanz": "16-5",
+   "bilanz": "17-5",
    "geburtsdatum": "1991-05-04",
    "groesse_cm": 183,
    "nationalitaet": "Russian",
-   "siegesserie": 2,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 3,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Israel Adesanya",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q51670222",
    "gewicht_kg": 83.9,
@@ -6658,7 +6629,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Robert Bryczek",
     "reichweite_cm": "Wikipedia: Robert Bryczek",
     "geburtsort": "Wikipedia: Robert Bryczek"
@@ -6666,11 +6636,11 @@
    "konflikte": {
     "bilanz": [
      {
-      "wert": "18-7",
+      "wert": "18-8",
       "quelle": "Wikipedia: List of current UFC fighters"
      },
      {
-      "wert": "18-8",
+      "wert": "18-9",
       "quelle": "Wikipedia: Robert Bryczek"
      }
     ],
@@ -6685,19 +6655,19 @@
      }
     ]
    },
-   "bilanz": "18-7",
+   "bilanz": "18-8",
    "geburtsdatum": "1990-07-04",
    "groesse_cm": 183,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Anvarbek Daniyalbekov",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q100591012",
    "gewicht_kg": 84.4,
@@ -6902,23 +6872,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "14-3",
+   "bilanz": "14-4",
    "geburtsdatum": "1994-08-30",
    "groesse_cm": 183,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Park Jun-yong",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7855,23 +7824,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "11-3",
+   "bilanz": "12-3",
    "geburtsdatum": "1995-04-04",
    "groesse_cm": 190,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Modestino Rodrigues",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7961,23 +7929,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "14-1",
+   "bilanz": "15-1",
    "geburtsdatum": "1995-05-27",
    "groesse_cm": 188,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Robert Bryczek",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7997,23 +7964,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "8-1",
+   "bilanz": "8-2",
    "geburtsdatum": "2003-10-09",
    "groesse_cm": 190,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Matthieu Letho Duclos",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -9462,7 +9428,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Ian Machado Garry (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Ian Machado Garry",
     "reichweite_cm": "Wikipedia: Ian Machado Garry",
     "kampfstil": "Wikipedia (russisch): Гэрри, Иэн",
@@ -9480,19 +9445,19 @@
      }
     ]
    },
-   "bilanz": "17-2",
+   "bilanz": "18-2",
    "geburtsdatum": "1997-11-17",
    "groesse_cm": 190,
    "nationalitaet": null,
-   "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 1,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Yaroslav Amosov",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q109657967",
    "gewicht_kg": 77.1,
@@ -10245,28 +10210,28 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "nationalitaet": "Wikipedia: Islam Dulatov",
     "siegesserie": "Wikipedia: Islam Dulatov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Islam Dulatov",
     "reichweite_cm": "Wikipedia: Islam Dulatov",
     "kampfstil": "Wikipedia (russisch): Дулатов, Ислам",
     "geburtsort": "Wikipedia: Islam Dulatov"
    },
    "konflikte": {},
-   "bilanz": "12-1",
+   "bilanz": "12-2",
    "geburtsdatum": "1998-08-02",
    "groesse_cm": 190,
-   "nationalitaet": null,
-   "siegesserie": 12,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "nationalitaet": "German, Turkish",
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Levan Chokheli",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q130485682",
    "gewicht_kg": 77.1,
@@ -10422,26 +10387,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Yaroslav Amosov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Yaroslav Amosov",
     "reichweite_cm": "Wikipedia (russisch): Амосов, Ярослав Александрович",
     "kampfstil": "Wikipedia: Yaroslav Amosov",
     "geburtsort": "Wikipedia: Yaroslav Amosov"
    },
    "konflikte": {},
-   "bilanz": "30-1",
+   "bilanz": "30-2",
    "geburtsdatum": "1993-09-09",
    "groesse_cm": 180,
    "nationalitaet": null,
-   "siegesserie": 3,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Ian Machado Garry",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q26255520",
    "gewicht_kg": 77.1,
@@ -10677,23 +10641,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "15-3",
+   "bilanz": "16-3",
    "geburtsdatum": "1996-10-02",
    "groesse_cm": 180,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Islam Dulatov",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -10923,7 +10886,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "8-3",
@@ -10931,14 +10895,14 @@
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Jacobe Smith",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night 300",
+    "ort": "Las Vegas",
+    "gegner": "Salhahuddin Everett",
+    "datum": "2027-02-27"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -12416,6 +12380,7 @@
     "nationalitaet": "Wikipedia: Rafael Fiziev",
     "siegesserie": "Wikipedia: Rafael Fiziev (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Rafael Fiziev",
     "reichweite_cm": "Wikipedia: Rafael Fiziev",
     "kampfstil": "Wikipedia: Rafael Fiziev",
@@ -12445,10 +12410,10 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": null,
+    "event_wiki": "UFC Fight Night 300",
     "ort": "Las Vegas",
     "gegner": "Esteban Ribovics",
-    "datum": null
+    "datum": "2027-02-27"
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q75012682",
@@ -13790,32 +13755,31 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Mateusz Rębecki (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Mateusz Rębecki",
     "reichweite_cm": "Wikipedia: Mateusz Rębecki",
     "kampfstil": "Wikipedia (russisch): Рембецкий, Матеуш",
     "geburtsort": "Wikipedia: Mateusz Rębecki"
    },
    "konflikte": {},
-   "bilanz": "21-5",
+   "bilanz": "21-6",
    "geburtsdatum": "1992-10-03",
    "groesse_cm": 170,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Elves Brener",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q60837162",
    "gewicht_kg": 70.3,
    "reichweite_cm": 168,
    "kampfstil": "Boxing, Brazilian jiu-jitsu",
-   "geburtsort": "Gryfice, Poland"
+   "geburtsort": "Gryfice, West Pomeranian, Poland"
   },
   {
    "name": "Melquizael Costa",
@@ -13900,23 +13864,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "17-6",
+   "bilanz": "18-6",
    "geburtsdatum": "1997-09-27",
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Mateusz Rębecki",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -14078,6 +14041,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Esteban Ribovics (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Esteban Ribovics",
     "reichweite_cm": "Wikipedia: Esteban Ribovics",
     "kampfstil": "Wikipedia (spanisch): Esteban Ribovics",
@@ -14103,10 +14067,10 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": null,
+    "event_wiki": "UFC Fight Night 300",
     "ort": "Las Vegas",
     "gegner": "Rafael Fiziev",
-    "datum": null
+    "datum": "2027-02-27"
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125906881",
@@ -14531,23 +14495,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "17-1",
+   "bilanz": "18-1",
    "geburtsdatum": "2000-06-10",
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Akbar Abdullaev",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -15567,7 +15530,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Akbar Abdullaev (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Akbar Abdullaev",
     "reichweite_cm": "Wikipedia: Akbar Abdullaev",
     "geburtsort": "Wikipedia: Akbar Abdullaev"
@@ -15584,19 +15546,19 @@
      }
     ]
    },
-   "bilanz": "14-0",
+   "bilanz": "14-1",
    "geburtsdatum": "1997-09-21",
    "groesse_cm": 175,
    "nationalitaet": null,
-   "siegesserie": 14,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Mairon Santos",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q136338204",
    "gewicht_kg": 70.3,
@@ -17203,23 +17165,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "12-2",
+   "bilanz": "12-3",
    "geburtsdatum": "1996-11-28",
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Luke Riley",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -18363,25 +18324,24 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "reichweite_cm": "Wikipedia (russisch): Райли, Люк",
     "kampfstil": "Wikipedia (russisch): Райли, Люк",
     "geburtsort": "Wikidata: Q140368355"
    },
    "konflikte": {},
-   "bilanz": "14-0",
+   "bilanz": "15-0",
    "geburtsdatum": "1999-06-30",
    "groesse_cm": 175,
    "nationalitaet": null,
-   "siegesserie": 14,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 15,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Gabriel Santos",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q140368355",
    "gewicht_kg": null,
@@ -21023,23 +20983,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "17-5",
+   "bilanz": "18-5",
    "geburtsdatum": "1993-05-05",
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Bruno Gustavo da Silva",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -21781,7 +21740,7 @@
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "John Yannis",
+    "gegner": "John Yannis / Moving to Featherweight",
     "datum": "2026-12-12"
    },
    "status": null,
@@ -21817,7 +21776,7 @@
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "Malcolm Wellmaker",
+    "gegner": "Malcolm Wellmaker / Moving to Featherweight",
     "datum": "2026-12-12"
    },
    "status": null,
@@ -22027,23 +21986,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "14-1",
+   "bilanz": "14-2",
    "geburtsdatum": "1995-08-25",
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Abdul Hussein",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -22282,7 +22240,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Abdul Hussein (fighter) (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Abdul Hussein (fighter)",
     "reichweite_cm": "Wikipedia: Abdul Hussein (fighter)",
     "geburtsort": "Wikipedia: Abdul Hussein (fighter)"
@@ -22299,19 +22256,19 @@
      }
     ]
    },
-   "bilanz": "16-2",
+   "bilanz": "17-2",
    "geburtsdatum": "1997-08-02",
    "groesse_cm": 165,
    "nationalitaet": null,
-   "siegesserie": 9,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 10,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Hecher Sosa",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q106367933",
    "gewicht_kg": 61.2,
@@ -22437,23 +22394,22 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "9-0",
+   "bilanz": "10-0",
    "geburtsdatum": "2002-05-08",
    "groesse_cm": 170,
    "nationalitaet": null,
-   "siegesserie": 9,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 10,
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Mehemmedeli Osmanli",
-    "datum": "2026-12-05"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -22473,23 +22429,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "11-2",
+   "bilanz": "11-3",
    "geburtsdatum": "2004-08-05",
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Pavel Andrusca",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -23077,26 +23032,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Bruno Gustavo da Silva (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Bruno Gustavo da Silva",
     "reichweite_cm": "Wikipedia: Bruno Gustavo da Silva",
     "kampfstil": "Wikipedia (russisch): Да Силва, Бруну Густаво",
     "geburtsort": "Wikipedia: Bruno Gustavo da Silva"
    },
    "konflikte": {},
-   "bilanz": "15-9-2 (1 NC)",
+   "bilanz": "15-10-2 (1 NC)",
    "geburtsdatum": "1990-03-16",
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC Fight Night 295",
     "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
     "ort": "Riyadh",
     "gegner": "Jafel Filho",
-    "datum": "2026-12-05"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q100270431",
    "gewicht_kg": 56.9,
@@ -26810,9 +26764,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "7-2",
@@ -26821,14 +26773,8 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "TBD",
-    "datum": "2026-12-12"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(November 5, 2026) – Undisclosed reasons – Out of UFC 335 (Las Vegas) – Maycee Barber",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -29851,7 +29797,12 @@
       "gegner": "Khamzat Chimaev",
       "gegner_artikel": "Khamzat Chimaev"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Nassourdine Imavov",
+      "gegner_artikel": "Nassourdine Imavov"
+     },
      "hinweis": null,
      "bewegung": null
     },
@@ -29911,7 +29862,12 @@
       "gegner": "Caio Borralho",
       "gegner_artikel": "Caio Borralho"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Sean Strickland",
+      "gegner_artikel": "Sean Strickland"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30075,21 +30031,16 @@
      "land_iso": "NGA",
      "name": "Israel Adesanya",
      "artikel": "Israel Adesanya",
-     "bilanz": "24-6",
+     "bilanz": "24-7",
      "serie": 0,
      "letzter_kampf": {
       "ergebnis": "Loss",
-      "event": "UFC Fight Night 271",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Pyfer",
-      "gegner": "Joe Pyfer",
-      "gegner_artikel": "Joe Pyfer"
-     },
-     "naechster_kampf": {
       "event": "UFC Fight Night 295",
       "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
       "gegner": "Roman Kopylov",
       "gegner_artikel": "Roman Kopylov"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "ab",
@@ -30148,21 +30099,16 @@
      "land_iso": "RUS",
      "name": "Roman Kopylov",
      "artikel": "Roman Kopylov",
-     "bilanz": "16-5",
-     "serie": 2,
+     "bilanz": "17-5",
+     "serie": 3,
      "letzter_kampf": {
       "ergebnis": "Win",
-      "event": "UFC 332",
-      "event_wiki": "UFC 332",
-      "gegner": "Ateba Gautier",
-      "gegner_artikel": "Ateba Gautier"
-     },
-     "naechster_kampf": {
       "event": "UFC Fight Night 295",
       "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
       "gegner": "Israel Adesanya",
       "gegner_artikel": "Israel Adesanya"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30250,21 +30196,16 @@
      "land_iso": "IRL",
      "name": "Ian Machado Garry",
      "artikel": "Ian Machado Garry",
-     "bilanz": "17-2",
-     "serie": 0,
+     "bilanz": "18-2",
+     "serie": 1,
      "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC 330",
-      "event_wiki": "UFC 330",
-      "gegner": "Islam Makhachev",
-      "gegner_artikel": "Islam Makhachev"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Win",
       "event": "UFC Fight Night 295",
       "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
       "gegner": "Yaroslav Amosov",
       "gegner_artikel": "Yaroslav Amosov"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30522,21 +30463,16 @@
      "land_iso": "UKR",
      "name": "Yaroslav Amosov",
      "artikel": "Yaroslav Amosov",
-     "bilanz": "30-1",
-     "serie": 3,
+     "bilanz": "30-2",
+     "serie": 0,
      "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 328",
-      "event_wiki": "UFC 328",
-      "gegner": "Joel Álvarez",
-      "gegner_artikel": "Joel Álvarez"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Loss",
       "event": "UFC Fight Night 295",
       "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
       "gegner": "Ian Machado Garry",
       "gegner_artikel": "Ian Machado Garry"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30874,7 +30810,12 @@
       "gegner": "Manuel Torres",
       "gegner_artikel": "Manuel Torres (fighter)"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night 300",
+      "gegner": "Esteban Ribovics",
+      "gegner_artikel": "Esteban Ribovics"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "auf",
@@ -30916,7 +30857,12 @@
       "gegner": "King Green",
       "gegner_artikel": "King Green"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night 300",
+      "gegner": "Rafael Fiziev",
+      "gegner_artikel": "Rafael Fiziev"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -32689,12 +32635,7 @@
       "gegner": "Jeisla Chaves",
       "gegner_artikel": null
      },
-     "naechster_kampf": {
-      "event": "UFC 335",
-      "event_wiki": "UFC 335",
-      "gegner": "TBA",
-      "gegner_artikel": "To be announced"
-     },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -34308,6 +34249,42 @@
    "gewichtsklasse": "Light Heavyweight",
    "event": "UFC Fight Night 294",
    "event_wiki": "UFC Fight Night: Procházka vs. Stirling"
+  },
+  {
+   "datum": "2026-12-05",
+   "land_iso": "RUS",
+   "name": "Anvarbek Daniyalbekov",
+   "artikel": null,
+   "gewichtsklasse": "Middleweight",
+   "event": "UFC Fight Night 295",
+   "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov"
+  },
+  {
+   "datum": "2026-12-05",
+   "land_iso": "BRA",
+   "name": "Modestino Rodrigues",
+   "artikel": null,
+   "gewichtsklasse": "Middleweight",
+   "event": "UFC Fight Night 295",
+   "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov"
+  },
+  {
+   "datum": "2026-12-05",
+   "land_iso": "RUS",
+   "name": "Ivan Gnizditskiy",
+   "artikel": null,
+   "gewichtsklasse": "Light Heavyweight",
+   "event": "UFC Fight Night 295",
+   "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov"
+  },
+  {
+   "datum": "2026-12-05",
+   "land_iso": "KGZ",
+   "name": "Akbar Abdullaev",
+   "artikel": "Akbar Abdullaev",
+   "gewichtsklasse": "Lightweight",
+   "event": "UFC Fight Night 295",
+   "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov"
   }
  ],
  "abgaenge": [
@@ -35234,159 +35211,6 @@
  ],
  "events": [
   {
-   "name": "UFC Fight Night: Adesanya vs. Kopylov",
-   "artikel": "UFC Fight Night: Adesanya vs. Kopylov",
-   "datum": "2026-12-05",
-   "halle": "anb Arena",
-   "ort": "Riyadh, Saudi Arabia",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
-   "kaempfe": [
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Israel Adesanya",
-     "a_artikel": "Israel Adesanya",
-     "b": "Roman Kopylov",
-     "b_artikel": "Roman Kopylov",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Welterweight",
-     "a": "Ian Machado Garry",
-     "a_artikel": "Ian Machado Garry",
-     "b": "Yaroslav Amosov",
-     "b_artikel": "Yaroslav Amosov",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Featherweight",
-     "a": "Luke Riley",
-     "a_artikel": null,
-     "b": "Gabriel Santos",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Welterweight",
-     "a": "Levan Chokheli",
-     "a_artikel": null,
-     "b": "Islam Dulatov",
-     "b_artikel": "Islam Dulatov",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Lightweight",
-     "a": "Mairon Santos",
-     "a_artikel": null,
-     "b": "Akbar Abdullaev",
-     "b_artikel": "Akbar Abdullaev",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Light Heavyweight",
-     "a": "Magomed Tuchalov",
-     "a_artikel": null,
-     "b": "Ion Cuțelaba",
-     "b_artikel": "Ion Cutelaba",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Light Heavyweight",
-     "a": "Uran Satybaldiev",
-     "a_artikel": null,
-     "b": "Ivan Gnizditskiy",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Abdul Hussein",
-     "a_artikel": "Abdul Hussein (fighter)",
-     "b": "Hecher Sosa",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Lightweight",
-     "a": "Mateusz Rębecki",
-     "a_artikel": "Mateusz Rębecki",
-     "b": "Elves Brener",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Modestino Rodrigues",
-     "a_artikel": null,
-     "b": "Matthieu Letho Duclos",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Flyweight",
-     "a": "Bruno Gustavo da Silva",
-     "a_artikel": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Pavel Andrusca",
-     "a_artikel": null,
-     "b": "Mehemmedeli Osmanli",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Marco Tulio",
-     "a_artikel": null,
-     "b": "Park Jun-yong",
-     "b_artikel": "Jun Yong Park",
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Anvarbek Daniyalbekov",
-     "a_artikel": null,
-     "b": "Robert Bryczek",
-     "b_artikel": "Robert Bryczek",
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    }
-   ],
-   "hauptkarte_utc": null,
-   "hauptkarte_quelle": null,
-   "ics": null
-  },
-  {
    "name": "UFC 335: Oliveira vs. Lopes",
    "artikel": "UFC 335",
    "datum": "2026-12-12",
@@ -35435,11 +35259,11 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Kyler Phillips",
-     "a_artikel": "Kyler Phillips",
-     "b": "Ethyn Ewing",
-     "b_artikel": null,
+     "gewichtsklasse": "Catchweight (165 lbs)",
+     "a": "King Green",
+     "a_artikel": "King Green",
+     "b": "Jared Gordon",
+     "b_artikel": "Jared Gordon",
      "titelkampf": false,
      "karte": "Main card (Paramount+ / CBS)",
      "hinweis": null
@@ -35961,6 +35785,18 @@
    "halle": "Kia Center",
    "ort": "Orlando, Florida, U.S.",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_337",
+   "kaempfe": [],
+   "hauptkarte_utc": null,
+   "hauptkarte_quelle": null,
+   "ics": null
+  },
+  {
+   "name": "UFC Fight Night 300",
+   "artikel": "UFC Fight Night 300",
+   "datum": "2027-02-27",
+   "halle": "Meta Apex",
+   "ort": "Las Vegas, Nevada, U.S.",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
    "kaempfe": [],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,

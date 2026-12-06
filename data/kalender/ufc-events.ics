@@ -25,41 +25,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ufc-fight-night-adesanya-vs-kopylov@ufc-kader
-DTSTAMP:20261205T131331Z
-SUMMARY:UFC Fight Night: Adesanya vs. Kopylov
-LOCATION:anb Arena\, Riyadh\, Saudi Arabia
-DESCRIPTION:Kämpfe:\nIsrael Adesanya vs. Roman Kopylov (Middleweight)\nIan
-  Machado Garry vs. Yaroslav Amosov (Welterweight)\nLuke Riley vs. Gabriel 
- Santos (Featherweight)\nLevan Chokheli vs. Islam Dulatov (Welterweight)\nM
- airon Santos vs. Akbar Abdullaev (Lightweight)\nMagomed Tuchalov vs. Ion C
- uțelaba (Light Heavyweight)\nUran Satybaldiev vs. Ivan Gnizditskiy (Light
-  Heavyweight)\nAbdul Hussein vs. Hecher Sosa (Bantamweight)\nMateusz Rębe
- cki vs. Elves Brener (Lightweight)\nModestino Rodrigues vs. Matthieu Letho
-  Duclos (Middleweight)\nBruno Gustavo da Silva vs. Jafel Filho (Flyweight)
- \nPavel Andrusca vs. Mehemmedeli Osmanli (Bantamweight)\nMarco Tulio vs. P
- ark Jun-yong (Middleweight)\nAnvarbek Daniyalbekov vs. Robert Bryczek (Mid
- dleweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_
- Fight_Night%3A_Adesanya_vs._Kopylov
-URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-335@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nCharles Oliveira vs. Diego Lopes (Lightweight\, Titel
  kampf)\nAlex Pereira vs. Sergei Pavlovich (Heavyweight)\nBrandon Moreno vs
  . Charles Johnson (Flyweight)\nDamian Pinas vs. Christopher Ewert (Light H
- eavyweight)\nKyler Phillips vs. Ethyn Ewing (Bantamweight)\nChase Hooper v
- s. Chris Padilla (Lightweight)\nChris Gutiérrez vs. Cody Haddon (Bantamwe
- ight)\nJacqueline Cavalcanti vs. Michelle Montague (Women's Bantamweight)\
- nQuentin Pasley vs. Junior Tafa (Light Heavyweight)\nRoque Conceição Jr.
-  vs. Nilson Rojas (Flyweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wiki
- pedia.org/wiki/UFC_335
+ eavyweight)\nKing Green vs. Jared Gordon (Catchweight (165 lbs))\nChase Ho
+ oper vs. Chris Padilla (Lightweight)\nChris Gutiérrez vs. Cody Haddon (Ba
+ ntamweight)\nJacqueline Cavalcanti vs. Michelle Montague (Women's Bantamwe
+ ight)\nQuentin Pasley vs. Junior Tafa (Light Heavyweight)\nRoque Conceiç
+ ão Jr. vs. Nilson Rojas (Flyweight)\n\nUhrzeit folgt.\n\nQuelle: https://
+ en.wikipedia.org/wiki/UFC_335
 URL:https://en.wikipedia.org/wiki/UFC_335
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -67,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
@@ -89,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nGabriel Bonfim vs. Sean Brady (Welterweight)\nPat Sab
@@ -108,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -126,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
@@ -143,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\n\nUhrzeit fol
@@ -156,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261205T131331Z
+DTSTAMP:20261206T131017Z
 SUMMARY:UFC 337
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -164,6 +142,18 @@ DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
 URL:https://en.wikipedia.org/wiki/UFC_337
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-300@ufc-kader
+DTSTAMP:20261206T131017Z
+SUMMARY:UFC Fight Night 300
+LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
+DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
+ a.org/wiki/UFC_Fight_Night_300
+URL:https://en.wikipedia.org/wiki/UFC_Fight_Night_300
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
