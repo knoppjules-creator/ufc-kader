@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T13:10:17+00:00",
+ "stand": "2026-12-07T15:01:09+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -3038,6 +3038,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jimmy Crute (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jimmy Crute",
     "reichweite_cm": "Wikipedia: Jimmy Crute",
     "kampfstil": "Wikipedia (russisch): Крут, Джимми",
@@ -3085,8 +3087,14 @@
    "nationalitaet": null,
    "siegesserie": 2,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(January 14, 2026) – Torn ACL – Out of UFC 325 (Sydney) – Dustin Jacoby",
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Modestas Bukauskas",
+    "datum": "2027-02-07"
+   },
+   "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q61483392",
    "gewicht_kg": 93.0,
    "reichweite_cm": 188,
@@ -3273,6 +3281,7 @@
     "nationalitaet": "Wikipedia: Modestas Bukauskas",
     "siegesserie": "Wikipedia: Modestas Bukauskas (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Modestas Bukauskas",
     "reichweite_cm": "Wikipedia: Modestas Bukauskas",
     "kampfstil": "Wikipedia (russisch): Букаускас, Модестас",
@@ -3284,14 +3293,14 @@
    "groesse_cm": 190,
    "nationalitaet": "Lithuanian • British",
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 287",
-    "event_wiki": "UFC Fight Night: Hooker vs. Parnasse",
-    "ort": "Paris",
-    "gegner": "Oumar Sy",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Jimmy Crute",
+    "datum": "2027-02-07"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q106241945",
    "gewicht_kg": 93.0,
@@ -4771,7 +4780,7 @@
    "siegesserie": 0,
    "letzter_kampf": null,
    "naechster_kampf": null,
-   "status": "(July 9, 2026) – Withdrew due to undisclosed reasons – Bout cancelled – UFC Fight Night 281 (Oklahoma City) – Marc-André Barriault",
+   "status": "(July 9, 2026) – Injury – Bout cancelled – UFC Fight Night 281 (Oklahoma City) – Marc-André Barriault",
    "wikidata": "https://www.wikidata.org/wiki/Q4954303",
    "gewicht_kg": 83.9,
    "reichweite_cm": 188,
@@ -6326,6 +6335,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Brunno Ferreira (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Brunno Ferreira",
     "reichweite_cm": "Wikipedia: Brunno Ferreira",
     "geburtsort": "Wikipedia: Brunno Ferreira"
@@ -6336,14 +6346,14 @@
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 331",
-    "event_wiki": "UFC 331",
-    "ort": "Los Angeles",
-    "gegner": "Edmen Shahbazyan",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Ryan Gandra",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141682293",
    "gewicht_kg": 83.9,
@@ -7512,7 +7522,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "11-1",
@@ -7521,8 +7533,14 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(October 26, 2026) – Undisclosed reasons – Out of UFC 335 (Las Vegas) – Baisangur Susurkaev",
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Brunno Ferreira",
+    "datum": "2027-02-20"
+   },
+   "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -14939,7 +14957,7 @@
    "siegesserie": null,
    "letzter_kampf": null,
    "naechster_kampf": null,
-   "status": "(September 28, 2026) – UFC Fight Night 294 (Al Rayyan) – TBD",
+   "status": "(September 28, 2026) – Zaynukov withdrew from bout – UFC Fight Night 294 (Al Rayyan) – Magomed Zaynukov",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -15117,6 +15135,16 @@
      {
       "wert": "9-0",
       "quelle": "Wikipedia: Magomed Zaynukov"
+     }
+    ],
+    "geburtsort": [
+     {
+      "wert": "Botlikhsky, Dagestan, Russia",
+      "quelle": "Wikipedia: Magomed Zaynukov"
+     },
+     {
+      "wert": "Chanko",
+      "quelle": "Wikipedia (russisch): Зайнуков, Магомед Бекшиевич"
      }
     ]
    },
@@ -22866,6 +22894,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Alex Perez (fighter) (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Alex Perez (fighter)",
     "reichweite_cm": "Wikipedia: Alex Perez (fighter)",
     "kampfstil": "Wikipedia (russisch): Перес, Алекс",
@@ -22898,14 +22927,14 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 286",
-    "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-    "ort": "Shanghai",
-    "gegner": "Su Mudaerji",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Mitch Raposo",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q48471390",
    "gewicht_kg": 56.7,
@@ -23882,7 +23911,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "12-2",
@@ -23890,14 +23920,14 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
-    "ort": "Las Vegas",
-    "gegner": "Marcos Degli",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Alex Perez",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -25021,6 +25051,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Josiane Nunes (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Josiane Nunes",
     "reichweite_cm": "Wikipedia: Josiane Nunes",
     "kampfstil": "Wikipedia: Josiane Nunes",
@@ -25044,7 +25076,13 @@
    "nationalitaet": null,
    "siegesserie": 0,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Nina Nikolija Milošević",
+    "datum": "2027-02-07"
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q123834857",
    "gewicht_kg": 61.2,
@@ -25573,7 +25611,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "10-1",
@@ -25581,14 +25620,14 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
-    "ort": "Las Vegas",
-    "gegner": "Priscila Cachoeira",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Josiane Nunes",
+    "datum": "2027-02-07"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -35259,11 +35298,11 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Catchweight (165 lbs)",
-     "a": "King Green",
-     "a_artikel": "King Green",
-     "b": "Jared Gordon",
-     "b_artikel": "Jared Gordon",
+     "gewichtsklasse": "Bantamweight",
+     "a": "Kyler Phillips",
+     "a_artikel": "Kyler Phillips",
+     "b": "Ethyn Ewing",
+     "b_artikel": null,
      "titelkampf": false,
      "karte": "Main card (Paramount+ / CBS)",
      "hinweis": null
@@ -35289,6 +35328,16 @@
      "hinweis": null
     },
     {
+     "gewichtsklasse": "Light Heavyweight",
+     "a": "Quentin Pasley",
+     "a_artikel": null,
+     "b": "Junior Tafa",
+     "b_artikel": "Junior Tafa",
+     "titelkampf": false,
+     "karte": "Early preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
      "gewichtsklasse": "Women's Bantamweight",
      "a": "Jacqueline Cavalcanti",
      "a_artikel": "Jacqueline Cavalcanti",
@@ -35299,11 +35348,11 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Light Heavyweight",
-     "a": "Quentin Pasley",
+     "gewichtsklasse": "Featherweight",
+     "a": "Malcolm Wellmaker",
      "a_artikel": null,
-     "b": "Junior Tafa",
-     "b_artikel": "Junior Tafa",
+     "b": "John Yannis",
+     "b_artikel": null,
      "titelkampf": false,
      "karte": "Early preliminary card (Paramount+)",
      "hinweis": null
