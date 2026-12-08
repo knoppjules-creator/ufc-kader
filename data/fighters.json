@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T15:01:09+00:00",
+ "stand": "2026-12-08T15:24:45+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -4382,7 +4382,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "11-3",
@@ -4390,14 +4391,14 @@
    "groesse_cm": 185,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 297",
+    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
     "ort": "Las Vegas",
-    "gegner": "Brendson Ribeiro",
-    "ergebnis": "Loss"
+    "gegner": "Damian Piwowarczyk",
+    "datum": "2027-01-23"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -5610,7 +5611,18 @@
     "kampfstil": "Wikipedia (russisch): Копылов, Роман Юрьевич",
     "geburtsort": "Wikipedia: Roman Kopylov"
    },
-   "konflikte": {},
+   "konflikte": {
+    "geburtsdatum": [
+     {
+      "wert": "1991-05-04",
+      "quelle": "Wikipedia: List of current UFC fighters"
+     },
+     {
+      "wert": "1992-05-04",
+      "quelle": "Wikipedia: Roman Kopylov"
+     }
+    ]
+   },
    "bilanz": "17-5",
    "geburtsdatum": "1991-05-04",
    "groesse_cm": 183,
@@ -7630,7 +7642,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "5-2",
@@ -7638,14 +7651,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 275",
-    "event_wiki": "UFC Fight Night: Della Maddalena vs. Prates",
-    "ort": "Perth",
-    "gegner": "Wesley Schultz",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Preston LaGrange",
+    "datum": "2027-02-07"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -21542,6 +21555,7 @@
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Colby Thicknesse",
     "reichweite_cm": "Wikipedia: Colby Thicknesse",
+    "kampfstil": "Wikipedia (russisch): Тикнесс, Колби",
     "geburtsort": "Wikipedia: Colby Thicknesse"
    },
    "konflikte": {},
@@ -21562,7 +21576,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q141667196",
    "gewicht_kg": 61.2,
    "reichweite_cm": 175,
-   "kampfstil": null,
+   "kampfstil": "Wrestling, Brazilian jiu-jitsu",
    "geburtsort": "Wollongong, New South Wales, Australia"
   },
   {
@@ -21618,7 +21632,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "geburtsort": "Wikidata: Q140191060"
    },
    "konflikte": {},
    "bilanz": "11-1",
@@ -21639,7 +21654,7 @@
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null
+   "geburtsort": "Colorado Springs"
   },
   {
    "name": "Josias Musasa",
@@ -22422,9 +22437,23 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "reichweite_cm": "Wikipedia (russisch): Андрушка, Павел",
+    "kampfstil": "Wikipedia (russisch): Андрушка, Павел",
+    "geburtsort": "Wikidata: Q141462511"
    },
-   "konflikte": {},
+   "konflikte": {
+    "geburtsort": [
+     {
+      "wert": "Ungheni",
+      "quelle": "Wikidata: Q141462511"
+     },
+     {
+      "wert": "Chișinău",
+      "quelle": "Wikipedia (russisch): Андрушка, Павел"
+     }
+    ]
+   },
    "bilanz": "10-0",
    "geburtsdatum": "2002-05-08",
    "groesse_cm": 170,
@@ -22439,11 +22468,11 @@
    },
    "naechster_kampf": null,
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q141462511",
    "gewicht_kg": null,
-   "reichweite_cm": null,
-   "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "reichweite_cm": 170,
+   "kampfstil": "Boxing, Wrestling",
+   "geburtsort": "Ungheni"
   },
   {
    "name": "Mehemmedeli Osmanli",
@@ -23352,7 +23381,18 @@
     "kampfstil": "Wikipedia (russisch): Капе, Манэл",
     "geburtsort": "Wikipedia: Manel Kape"
    },
-   "konflikte": {},
+   "konflikte": {
+    "groesse_cm": [
+     {
+      "wert": 165,
+      "quelle": "Wikipedia: List of current UFC fighters"
+     },
+     {
+      "wert": 168,
+      "quelle": "Wikipedia: Manel Kape"
+     }
+    ]
+   },
    "bilanz": "23-7",
    "geburtsdatum": "1993-11-14",
    "groesse_cm": 165,
@@ -35288,6 +35328,16 @@
      "hinweis": null
     },
     {
+     "gewichtsklasse": "Catchweight (165 lbs)",
+     "a": "King Green",
+     "a_artikel": "King Green",
+     "b": "Jared Gordon",
+     "b_artikel": "Jared Gordon",
+     "titelkampf": false,
+     "karte": "Main card (Paramount+ / CBS)",
+     "hinweis": null
+    },
+    {
      "gewichtsklasse": "Light Heavyweight",
      "a": "Damian Pinas",
      "a_artikel": "Damian Pinas",
@@ -35304,7 +35354,7 @@
      "b": "Ethyn Ewing",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Main card (Paramount+ / CBS)",
+     "karte": "Preliminary card (Paramount+ / CBS)",
      "hinweis": null
     },
     {
@@ -35334,7 +35384,7 @@
      "b": "Junior Tafa",
      "b_artikel": "Junior Tafa",
      "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+)",
+     "karte": "Preliminary card (Paramount+ / CBS)",
      "hinweis": null
     },
     {
@@ -35352,6 +35402,16 @@
      "a": "Malcolm Wellmaker",
      "a_artikel": null,
      "b": "John Yannis",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Early preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Strawweight",
+     "a": "Angela Hill",
+     "a_artikel": "Angela Hill",
+     "b": "Shanelle Dyer",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Early preliminary card (Paramount+)",

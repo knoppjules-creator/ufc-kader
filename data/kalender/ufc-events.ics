@@ -26,18 +26,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ufc-335@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC 335: Oliveira vs. Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nCharles Oliveira vs. Diego Lopes (Lightweight\, Titel
  kampf)\nAlex Pereira vs. Sergei Pavlovich (Heavyweight)\nBrandon Moreno vs
- . Charles Johnson (Flyweight)\nDamian Pinas vs. Christopher Ewert (Light H
- eavyweight)\nKyler Phillips vs. Ethyn Ewing (Bantamweight)\nChase Hooper v
- s. Chris Padilla (Lightweight)\nChris Gutiérrez vs. Cody Haddon (Bantamwe
- ight)\nQuentin Pasley vs. Junior Tafa (Light Heavyweight)\nJacqueline Cava
- lcanti vs. Michelle Montague (Women's Bantamweight)\nMalcolm Wellmaker vs.
-  John Yannis (Featherweight)\nRoque Conceição Jr. vs. Nilson Rojas (Flyw
- eight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_335
+ . Charles Johnson (Flyweight)\nKing Green vs. Jared Gordon (Catchweight (1
+ 65 lbs))\nDamian Pinas vs. Christopher Ewert (Light Heavyweight)\nKyler Ph
+ illips vs. Ethyn Ewing (Bantamweight)\nChase Hooper vs. Chris Padilla (Lig
+ htweight)\nChris Gutiérrez vs. Cody Haddon (Bantamweight)\nQuentin Pasley
+  vs. Junior Tafa (Light Heavyweight)\nJacqueline Cavalcanti vs. Michelle M
+ ontague (Women's Bantamweight)\nMalcolm Wellmaker vs. John Yannis (Feather
+ weight)\nAngela Hill vs. Shanelle Dyer (Women's Strawweight)\nRoque Concei
+ ção Jr. vs. Nilson Rojas (Flyweight)\n\nUhrzeit folgt.\n\nQuelle: https:
+ //en.wikipedia.org/wiki/UFC_335
 URL:https://en.wikipedia.org/wiki/UFC_335
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -45,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
@@ -67,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nGabriel Bonfim vs. Sean Brady (Welterweight)\nPat Sab
@@ -86,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -104,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
@@ -121,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\n\nUhrzeit fol
@@ -134,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC 337
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -146,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-300@ufc-kader
-DTSTAMP:20261207T150109Z
+DTSTAMP:20261208T152445Z
 SUMMARY:UFC Fight Night 300
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
