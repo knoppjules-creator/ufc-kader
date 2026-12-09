@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T15:24:45+00:00",
+ "stand": "2026-12-09T17:51:07+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -17492,7 +17492,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "11-5",
@@ -17500,14 +17501,14 @@
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 272",
-    "event_wiki": "UFC Fight Night: Moicano vs. Duncan",
-    "ort": "Las Vegas",
-    "gegner": "Tommy McMillen",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Taner Trembley",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -21013,41 +21014,6 @@
    "geburtsort": "Ibaraki Prefecture"
   },
   {
-   "name": "Jafel Filho",
-   "artikel": null,
-   "wikipedia": null,
-   "gewichtsklasse": "Bantamweight",
-   "land_iso": "BRA",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
-   },
-   "konflikte": {},
-   "bilanz": "18-5",
-   "geburtsdatum": "1993-05-05",
-   "groesse_cm": 170,
-   "nationalitaet": null,
-   "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 295",
-    "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
-    "ort": "Riyadh",
-    "gegner": "Bruno Gustavo da Silva",
-    "ergebnis": "Win"
-   },
-   "naechster_kampf": null,
-   "status": null,
-   "gewicht_kg": null,
-   "reichweite_cm": null,
-   "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
-  },
-  {
    "name": "Muin Gafurov",
    "artikel": null,
    "wikipedia": null,
@@ -23613,6 +23579,41 @@
     "ort": "Newark",
     "gegner": "Jose Ochoa",
     "ergebnis": "Loss"
+   },
+   "naechster_kampf": null,
+   "status": null,
+   "gewicht_kg": null,
+   "reichweite_cm": null,
+   "kampfstil": null,
+   "geburtsort": null,
+   "wikidata": null
+  },
+  {
+   "name": "Jafel Filho",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Flyweight",
+   "land_iso": "BRA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters"
+   },
+   "konflikte": {},
+   "bilanz": "18-5",
+   "geburtsdatum": "1993-05-05",
+   "groesse_cm": 170,
+   "nationalitaet": null,
+   "siegesserie": null,
+   "letzter_kampf": {
+    "event": "UFC Fight Night 295",
+    "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
+    "ort": "Riyadh",
+    "gegner": "Bruno Gustavo da Silva",
+    "ergebnis": "Win"
    },
    "naechster_kampf": null,
    "status": null,
@@ -29147,8 +29148,8 @@
  ],
  "ranglisten": {
   "Heavyweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -29500,8 +29501,8 @@
    }
   },
   "Light Heavyweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -29859,8 +29860,8 @@
    }
   },
   "Middleweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -30080,12 +30081,33 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 2
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
      "rang": "10",
+     "land_iso": "RUS",
+     "name": "Roman Kopylov",
+     "artikel": "Roman Kopylov",
+     "bilanz": "17-5",
+     "serie": 3,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC Fight Night 295",
+      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
+      "gegner": "Israel Adesanya",
+      "gegner_artikel": "Israel Adesanya"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "auf",
+      "plaetze": 4
+     }
+    },
+    {
+     "rang": "11",
      "land_iso": "GER",
      "name": "Abusupiyan Magomedov",
      "artikel": "Abusupiyan Magomedov",
@@ -30097,27 +30119,6 @@
       "event_wiki": "UFC 333",
       "gegner": "Cameron Rowston",
       "gegner_artikel": null
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "ab",
-      "plaetze": 1
-     }
-    },
-    {
-     "rang": "11",
-     "land_iso": "NGA",
-     "name": "Israel Adesanya",
-     "artikel": "Israel Adesanya",
-     "bilanz": "24-7",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
-      "gegner": "Roman Kopylov",
-      "gegner_artikel": "Roman Kopylov"
      },
      "naechster_kampf": null,
      "hinweis": null,
@@ -30175,56 +30176,55 @@
     },
     {
      "rang": "14",
-     "land_iso": "RUS",
-     "name": "Roman Kopylov",
-     "artikel": "Roman Kopylov",
-     "bilanz": "17-5",
-     "serie": 3,
+     "land_iso": "NGA",
+     "name": "Israel Adesanya",
+     "artikel": "Israel Adesanya",
+     "bilanz": "24-7",
+     "serie": 0,
      "letzter_kampf": {
-      "ergebnis": "Win",
+      "ergebnis": "Loss",
       "event": "UFC Fight Night 295",
       "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
-      "gegner": "Israel Adesanya",
-      "gegner_artikel": "Israel Adesanya"
+      "gegner": "Roman Kopylov",
+      "gegner_artikel": "Roman Kopylov"
      },
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 3
      }
     },
     {
      "rang": "15",
-     "land_iso": "USA",
-     "name": "Edmen Shahbazyan",
-     "artikel": "Edmen Shahbazyan",
-     "bilanz": "17-6",
-     "serie": 1,
+     "land_iso": "RUS",
+     "name": "Sharabutdin Magomedov",
+     "artikel": "Sharabutdin Magomedov",
+     "bilanz": "18-1",
+     "serie": 2,
      "letzter_kampf": {
       "ergebnis": "Win",
       "event": "UFC Fight Night 280",
       "event_wiki": "UFC Fight Night: Fiziev vs. Torres",
-      "gegner": "Brunno Ferreira",
-      "gegner_artikel": "Brunno Ferreira"
+      "gegner": "Michel Pereira",
+      "gegner_artikel": "Michel Pereira"
      },
      "naechster_kampf": null,
-     "hinweis": null,
+     "hinweis": "(December 2, 2026) – Undisclosed health issues",
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "neu"
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-14",
-    "nach_event": "UFC 334",
+    "stand": "2026-11-21",
+    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Welterweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -30449,8 +30449,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -30470,8 +30470,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "ab",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -30539,27 +30539,6 @@
     },
     {
      "rang": "14",
-     "land_iso": "UKR",
-     "name": "Yaroslav Amosov",
-     "artikel": "Yaroslav Amosov",
-     "bilanz": "30-2",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Fight Night 295",
-      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
-      "gegner": "Ian Machado Garry",
-      "gegner_artikel": "Ian Machado Garry"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "15",
      "land_iso": "USA",
      "name": "Jacobe Smith",
      "artikel": null,
@@ -30575,20 +30554,41 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "15",
+     "land_iso": "UKR",
+     "name": "Yaroslav Amosov",
+     "artikel": "Yaroslav Amosov",
+     "bilanz": "30-2",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC Fight Night 295",
+      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
+      "gegner": "Ian Machado Garry",
+      "gegner_artikel": "Ian Machado Garry"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-14",
-    "nach_event": "UFC 334",
+    "stand": "2026-11-21",
+    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Lightweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -30956,8 +30956,8 @@
    }
   },
   "Featherweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -31325,8 +31325,8 @@
    }
   },
   "Bantamweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -31531,8 +31531,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31552,8 +31552,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31573,8 +31573,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31594,8 +31594,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31615,8 +31615,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31636,23 +31636,23 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
      "rang": "15",
-     "land_iso": "BRA",
-     "name": "Raoni Barcelos",
-     "artikel": "Raoni Barcelos",
-     "bilanz": "22-6",
-     "serie": 0,
+     "land_iso": "MDA",
+     "name": "Pavel Andrusca",
+     "artikel": null,
+     "bilanz": "10-0",
+     "serie": 10,
      "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Fight Night 289",
-      "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-      "gegner": "Raul Rosas Jr.",
-      "gegner_artikel": "Raul Rosas Jr."
+      "ergebnis": "Win",
+      "event": "UFC Fight Night 295",
+      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
+      "gegner": "Mehemmedeli Osmanli",
+      "gegner_artikel": null
      },
      "naechster_kampf": null,
      "hinweis": null,
@@ -31662,14 +31662,14 @@
     }
    ],
    "vergleich": {
-    "stand": "2026-10-10",
-    "nach_event": "UFC Fight Night: Allen vs. Duncan",
-    "quelle": "Wikipedia: UFC rankings (Version vom 2026-10-18)"
+    "stand": "2026-11-21",
+    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+    "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Flyweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -31821,8 +31821,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31842,8 +31842,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31863,8 +31863,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "ab",
-      "plaetze": 2
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -31949,7 +31949,12 @@
       "gegner": "Marcos Degli",
       "gegner_artikel": null
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 299",
+      "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+      "gegner": "Alex Perez",
+      "gegner_artikel": "Alex Perez (fighter)"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -31979,6 +31984,26 @@
     },
     {
      "rang": "14",
+     "land_iso": "BRA",
+     "name": "Jafel Filho",
+     "artikel": null,
+     "bilanz": "18-5",
+     "serie": 1,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC Fight Night 295",
+      "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov",
+      "gegner": "Bruno Gustavo da Silva",
+      "gegner_artikel": "Bruno Gustavo da Silva"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "neu"
+     }
+    },
+    {
+     "rang": "15",
      "land_iso": "JPN",
      "name": "Rei Tsuruya",
      "artikel": null,
@@ -31994,46 +32019,20 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "15",
-     "land_iso": "USA",
-     "name": "Charles Johnson",
-     "artikel": "Charles Johnson (fighter)",
-     "bilanz": "20-9",
-     "serie": 1,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 330",
-      "event_wiki": "UFC 330",
-      "gegner": "Eduardo Henrique",
-      "gegner_artikel": null
-     },
-     "naechster_kampf": {
-      "event": "UFC 335",
-      "event_wiki": "UFC 335",
-      "gegner": "Brandon Moreno",
-      "gegner_artikel": "Brandon Moreno"
-     },
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-14",
-    "nach_event": "UFC 334",
+    "stand": "2026-11-21",
+    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Women's Bantamweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -32350,7 +32349,12 @@
       "gegner": "Priscila Cachoeira",
       "gegner_artikel": "Priscila Cachoeira"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 298",
+      "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+      "gegner": "Josiane Nunes",
+      "gegner_artikel": "Josiane Nunes"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "neu"
@@ -32385,8 +32389,8 @@
    }
   },
   "Women's Flyweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -32729,8 +32733,8 @@
    }
   },
   "Women's Strawweight": {
-   "stand": "2026-11-21",
-   "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+   "stand": "2026-12-05",
+   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
    "plaetze": [
     {
      "rang": "C",
@@ -32809,8 +32813,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32830,8 +32834,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32851,8 +32855,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32872,8 +32876,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32893,8 +32897,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32914,8 +32918,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32935,33 +32939,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
      "rang": "10",
-     "land_iso": "CHN",
-     "name": "Yan Xiaonan",
-     "artikel": "Yan Xiaonan",
-     "bilanz": "18-6 (1 NC)",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Fight Night 286",
-      "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-      "gegner": "Denise Gomes",
-      "gegner_artikel": "Denise Gomes"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "auf",
-      "plaetze": 1
-     }
-    },
-    {
-     "rang": "11",
      "land_iso": "JPN",
      "name": "Mizuki Inoue",
      "artikel": "Mizuki Inoue",
@@ -32982,6 +32965,27 @@
      }
     },
     {
+     "rang": "11",
+     "land_iso": "CHN",
+     "name": "Yan Xiaonan",
+     "artikel": "Yan Xiaonan",
+     "bilanz": "18-6 (1 NC)",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC Fight Night 286",
+      "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
+      "gegner": "Denise Gomes",
+      "gegner_artikel": "Denise Gomes"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
+     }
+    },
+    {
      "rang": "12",
      "land_iso": "BRA",
      "name": "Tabatha Ricci",
@@ -32998,8 +33002,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -33019,8 +33023,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -33045,8 +33049,8 @@
      },
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -33066,13 +33070,14 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "neu"
+      "art": "gleich",
+      "plaetze": 0
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-14",
-    "nach_event": "UFC 334",
+    "stand": "2026-11-21",
+    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
     "quelle": "Wikipedia: UFC rankings"
    }
   }
