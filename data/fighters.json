@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T17:51:07+00:00",
+ "stand": "2026-12-10T19:30:19+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -1069,7 +1069,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "12-5",
@@ -1077,14 +1078,14 @@
    "groesse_cm": 185,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
-    "ort": "Las Vegas",
-    "gegner": "Gabriel Lorenço",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Jovan Leka",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -2077,7 +2078,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "14-2",
@@ -2085,14 +2087,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 283",
-    "event_wiki": "UFC Fight Night: Medić vs. Rodriguez",
-    "ort": "Belgrade",
-    "gegner": "Alexander Poppeck",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Thomas Petersen",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -6795,7 +6797,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "7-3",
@@ -6804,7 +6808,13 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Cezary Oleksiejczuk",
+    "datum": "2027-02-13"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7437,7 +7447,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "17-3",
@@ -7446,7 +7458,13 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Ryan Loder",
+    "datum": "2027-02-13"
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q109258755",
    "gewicht_kg": null,
@@ -8242,7 +8260,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q5162259",
    "gewicht_kg": 77.0,
    "reichweite_cm": 188,
-   "kampfstil": "Karate, Kickboxing, Boxing",
+   "kampfstil": "Brazilian jiu-jitsu, Mixed martial arts, Boxing",
    "geburtsort": "Dublin, Ireland"
   },
   {
@@ -18884,7 +18902,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "5-3",
@@ -18892,14 +18911,14 @@
    "groesse_cm": 180,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
-    "ort": "Las Vegas",
-    "gegner": "Keiichiro Nakamura",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Sean King III",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -19198,7 +19217,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "7-0",
@@ -19206,14 +19226,14 @@
    "groesse_cm": 180,
    "nationalitaet": null,
    "siegesserie": 7,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 288",
-    "event_wiki": "UFC Fight Night: Silva vs. Delgado",
-    "ort": "Glendale",
-    "gegner": "Jessie Rosas",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Ollie Schmid",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -19464,6 +19484,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Cody Garbrandt (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Cody Garbrandt",
     "reichweite_cm": "Wikipedia: Cody Garbrandt",
     "kampfstil": "Wikipedia (russisch): Гарбрандт, Коди",
@@ -19475,14 +19496,14 @@
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 329",
-    "event_wiki": "UFC 329",
-    "ort": "Las Vegas",
-    "gegner": "Adrian Yañez",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Carlos Vera",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q20669352",
    "gewicht_kg": 61.2,
@@ -19617,7 +19638,7 @@
     ],
     "kampfstil": [
      {
-      "wert": "Wushu",
+      "wert": "Wushu, Boxing",
       "quelle": "Wikipedia (russisch): Сун Ядун"
      },
      {
@@ -19657,7 +19678,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q56809033",
    "gewicht_kg": 61.2,
    "reichweite_cm": 170,
-   "kampfstil": "Wushu",
+   "kampfstil": "Wushu, Boxing",
    "geburtsort": "Harbin, Heilongjiang, China"
   },
   {
@@ -21201,7 +21222,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "12-4",
@@ -21210,7 +21233,13 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Cody Garbrandt",
+    "datum": "2027-02-13"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -27161,6 +27190,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jéssica Andrade (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jéssica Andrade",
     "reichweite_cm": "Wikipedia (russisch): Андради, Жессика",
     "kampfstil": "Wikipedia (russisch): Андради, Жессика",
@@ -27220,7 +27251,13 @@
    "nationalitaet": null,
    "siegesserie": 0,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Valesca Machado",
+    "datum": "2027-02-20"
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q15131640",
    "gewicht_kg": 52.2,
@@ -29121,6 +29158,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Valesca Machado (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Valesca Machado",
     "geburtsort": "Wikipedia: Valesca Machado"
    },
@@ -29130,14 +29168,14 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 4,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 289",
-    "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-    "ort": "Las Vegas",
-    "gegner": "Melissa Amaya",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Jéssica Andrade",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q116257138",
    "gewicht_kg": 52.2,
@@ -35883,6 +35921,66 @@
      "a_artikel": "Joe Pyfer",
      "b": "Bo Nickal",
      "b_artikel": "Bo Nickal",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Bantamweight",
+     "a": "Cody Garbrandt",
+     "a_artikel": "Cody Garbrandt",
+     "b": "Carlos Vera",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Heavyweight",
+     "a": "Jovan Leka",
+     "a_artikel": null,
+     "b": "Thomas Petersen",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Featherweight",
+     "a": "Taner Trembley",
+     "a_artikel": null,
+     "b": "Manolo Zecchini",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Flyweight",
+     "a": "Mitch Raposo",
+     "a_artikel": null,
+     "b": "Alex Perez",
+     "b_artikel": "Alex Perez (fighter)",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Featherweight",
+     "a": "Sean King III",
+     "a_artikel": null,
+     "b": "Ollie Schmid",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Cezary Oleksiejczuk",
+     "a_artikel": null,
+     "b": "Ryan Loder",
+     "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
