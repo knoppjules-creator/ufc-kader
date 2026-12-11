@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T19:30:19+00:00",
+ "stand": "2026-12-11T20:43:50+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -504,7 +504,7 @@
    "konflikte": {
     "gewicht_kg": [
      {
-      "wert": 116.6,
+      "wert": 112.9,
       "quelle": "Wikipedia: Sergei Pavlovich"
      },
      {
@@ -538,7 +538,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q72386202",
-   "gewicht_kg": 116.6,
+   "gewicht_kg": 112.9,
    "reichweite_cm": 213,
    "kampfstil": "ARB, Greco-Roman wrestling, Sambo",
    "geburtsort": "Orlovsky, Rostov Oblast, Russia"
@@ -855,7 +855,18 @@
     "kampfstil": "Wikipedia: Alex Pereira",
     "geburtsort": "Wikipedia: Alex Pereira"
    },
-   "konflikte": {},
+   "konflikte": {
+    "gewicht_kg": [
+     {
+      "wert": 109.8,
+      "quelle": "Wikipedia: Alex Pereira"
+     },
+     {
+      "wert": 114.0,
+      "quelle": "Wikipedia (portugiesisch): Alex Poatan"
+     }
+    ]
+   },
    "bilanz": "13-4",
    "geburtsdatum": "1987-07-07",
    "groesse_cm": 193,
@@ -871,7 +882,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q15987809",
-   "gewicht_kg": 113.9,
+   "gewicht_kg": 109.8,
    "reichweite_cm": 201,
    "kampfstil": "Kickboxing",
    "geburtsort": "São Bernardo do Campo, São Paulo, Brazil"
@@ -10489,7 +10500,7 @@
     "event": "UFC Fight Night 297",
     "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
     "ort": "Las Vegas",
-    "gegner": "Christopher Alvidrez",
+    "gegner": "TBD",
     "datum": "2027-01-23"
    },
    "status": null,
@@ -11960,7 +11971,7 @@
    "konflikte": {
     "gewicht_kg": [
      {
-      "wert": 70.3,
+      "wert": 70.8,
       "quelle": "Wikipedia: Jared Gordon"
      },
      {
@@ -11988,7 +11999,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q30944937",
-   "gewicht_kg": 70.3,
+   "gewicht_kg": 70.8,
    "reichweite_cm": 173,
    "kampfstil": "Luta Livre, Boxing, Brazilian jiu-jitsu",
    "geburtsort": "Queens, New York, U.S."
@@ -17397,6 +17408,16 @@
     "geburtsort": "Wikipedia: Diego Lopes (fighter)"
    },
    "konflikte": {
+    "gewicht_kg": [
+     {
+      "wert": 70.8,
+      "quelle": "Wikipedia: Diego Lopes (fighter)"
+     },
+     {
+      "wert": 66.0,
+      "quelle": "Wikipedia (portugiesisch): Diego Lopes"
+     }
+    ],
     "reichweite_cm": [
      {
       "wert": 183,
@@ -17427,7 +17448,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q124217612",
-   "gewicht_kg": 65.8,
+   "gewicht_kg": 70.8,
    "reichweite_cm": 183,
    "kampfstil": "Brazilian jiu-jitsu, Boxing",
    "geburtsort": "Manaus, Amazonas, Brazil"
@@ -22819,7 +22840,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q27957350",
-   "gewicht_kg": 56.7,
+   "gewicht_kg": 57.2,
    "reichweite_cm": 178,
    "kampfstil": "Boxing, Brazilian jiu-jitsu, Wrestling",
    "geburtsort": "Tijuana, Baja California, Mexico"
@@ -23484,7 +23505,7 @@
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q130733620",
-   "gewicht_kg": 56.7,
+   "gewicht_kg": 57.2,
    "reichweite_cm": 178,
    "kampfstil": "Boxing, Muay Thai",
    "geburtsort": "Topeka, Kansas, U.S."
@@ -27732,6 +27753,7 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Amanda Ribas",
     "reichweite_cm": "Wikipedia: Amanda Ribas",
     "kampfstil": "Wikipedia (spanisch): Amanda Ribas",
@@ -27783,8 +27805,14 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(June 17, 2026) – Dizziness – Out of UFC Fight Night 281 (Oklahoma City) – Fatima Kline",
+   "naechster_kampf": {
+    "event": "UFC Fight Night 301",
+    "event_wiki": null,
+    "ort": "Las Vegas",
+    "gegner": "Jaqueline Amorim",
+    "datum": null
+   },
+   "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q85868632",
    "gewicht_kg": 56.7,
    "reichweite_cm": 168,
@@ -28371,7 +28399,8 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "11-2",
@@ -28380,8 +28409,14 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(August 17, 2026) – Tested positive for Ostarine – Suspended for 6 months until February 17, 2027",
+   "naechster_kampf": {
+    "event": "UFC Fight Night 301",
+    "event_wiki": null,
+    "ort": "Las Vegas",
+    "gegner": "Amanda Ribas",
+    "datum": null
+   },
+   "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -28728,7 +28763,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "12-7",
@@ -28736,14 +28772,14 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 276",
-    "event_wiki": "UFC Fight Night: Allen vs. Costa",
-    "ort": "Las Vegas",
-    "gegner": "Polyana Viana",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 336",
+    "event_wiki": "UFC 336",
+    "ort": "Toronto",
+    "gegner": "Delphine Benouaich",
+    "datum": "2027-01-30"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -29051,6 +29087,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "geburtsort": "Wikidata: Q141794097"
    },
    "konflikte": {},
@@ -29059,14 +29096,14 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 287",
-    "event_wiki": "UFC Fight Night: Hooker vs. Parnasse",
-    "ort": "Paris",
-    "gegner": "Sofia Montenegro",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 336",
+    "event_wiki": "UFC 336",
+    "ort": "Toronto",
+    "gegner": "Alice Ardelean",
+    "datum": "2027-01-30"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141794097",
    "gewicht_kg": null,
@@ -35711,16 +35748,6 @@
      "a": "Anna Melisano",
      "a_artikel": null,
      "b": "Marina Spasić",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Welterweight",
-     "a": "Ty Miller",
-     "a_artikel": null,
-     "b": "Christopher Alvidrez",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
