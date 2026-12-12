@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T20:43:50+00:00",
+ "stand": "2026-12-12T19:30:55+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -12,7 +12,7 @@
   "Wikipedia auf Russisch, Japanisch, Spanisch, Portugiesisch, Deutsch"
  ],
  "lizenz": "Wikipedia-Inhalte: CC BY-SA 4.0; Wikidata: CC0",
- "anzahl": 651,
+ "anzahl": 654,
  "kaempfer": [
   {
    "name": "Derrick Lewis",
@@ -4314,6 +4314,47 @@
    "geburtsort": "Warsaw, Poland"
   },
   {
+   "name": "Damian Pinas",
+   "artikel": "Damian Pinas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Damian_Pinas",
+   "gewichtsklasse": "Light Heavyweight",
+   "land_iso": "ABW",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "siegesserie": "Wikipedia: Damian Pinas (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
+    "gewicht_kg": "Wikipedia: Damian Pinas",
+    "reichweite_cm": "Wikipedia: Damian Pinas",
+    "kampfstil": "Wikipedia (russisch): Пинас, Дамиан (боец)",
+    "geburtsort": "Wikipedia: Damian Pinas"
+   },
+   "konflikte": {},
+   "bilanz": "11-1",
+   "geburtsdatum": "2002-03-12",
+   "groesse_cm": 185,
+   "nationalitaet": null,
+   "siegesserie": 7,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Christopher Ewert",
+    "datum": "2026-12-12"
+   },
+   "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q140764414",
+   "gewicht_kg": 83.9,
+   "reichweite_cm": 201,
+   "kampfstil": "Muay Thai, Boxing",
+   "geburtsort": "Paramaribo, Suriname"
+  },
+  {
    "name": "Luke Fernandez",
    "artikel": null,
    "wikipedia": null,
@@ -4750,6 +4791,79 @@
     "ergebnis": "Loss"
    },
    "naechster_kampf": null,
+   "status": null,
+   "gewicht_kg": null,
+   "reichweite_cm": null,
+   "kampfstil": null,
+   "geburtsort": null,
+   "wikidata": null
+  },
+  {
+   "name": "Quentin Pasley",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Light Heavyweight",
+   "land_iso": "USA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
+   },
+   "konflikte": {},
+   "bilanz": "4-0",
+   "geburtsdatum": "2001-10-01",
+   "groesse_cm": 193,
+   "nationalitaet": null,
+   "siegesserie": 4,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Junior Tafa",
+    "datum": "2026-12-12"
+   },
+   "status": null,
+   "gewicht_kg": null,
+   "reichweite_cm": null,
+   "kampfstil": null,
+   "geburtsort": null,
+   "wikidata": null
+  },
+  {
+   "name": "Christopher Ewert",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Light Heavyweight",
+   "land_iso": "CHL",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
+   },
+   "konflikte": {},
+   "bilanz": "9-2",
+   "geburtsdatum": "1993-09-06",
+   "groesse_cm": 183,
+   "nationalitaet": null,
+   "siegesserie": null,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Damian Pinas",
+    "datum": "2026-12-12"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -6098,6 +6212,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Gregory Rodrigues (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Gregory Rodrigues",
     "reichweite_cm": "Wikipedia: Gregory Rodrigues",
     "kampfstil": "Wikipedia (russisch): Родригес, Грегори",
@@ -6109,14 +6224,14 @@
    "groesse_cm": 190,
    "nationalitaet": null,
    "siegesserie": 4,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 285",
-    "event_wiki": "UFC Fight Night: Hernandez vs. Rodrigues",
-    "ort": "Sacramento",
-    "gegner": "Anthony Hernandez",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Caio Borralho",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q111027480",
    "gewicht_kg": 83.9,
@@ -6216,6 +6331,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Caio Borralho (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Caio Borralho",
     "reichweite_cm": "Wikipedia: Caio Borralho",
     "kampfstil": "Wikipedia (russisch): Борралью, Каю",
@@ -6227,14 +6343,14 @@
    "groesse_cm": 188,
    "nationalitaet": null,
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 334",
-    "event_wiki": "UFC 334",
-    "ort": "New York City",
-    "gegner": "Yousri Belgaroui",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Gregory Rodrigues",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q120264548",
    "gewicht_kg": 83.9,
@@ -7482,47 +7598,6 @@
    "reichweite_cm": null,
    "kampfstil": null,
    "geburtsort": null
-  },
-  {
-   "name": "Damian Pinas",
-   "artikel": "Damian Pinas",
-   "wikipedia": "https://en.wikipedia.org/wiki/Damian_Pinas",
-   "gewichtsklasse": "Middleweight",
-   "land_iso": "ABW",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: Damian Pinas (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
-    "gewicht_kg": "Wikipedia: Damian Pinas",
-    "reichweite_cm": "Wikipedia: Damian Pinas",
-    "kampfstil": "Wikipedia (russisch): Пинас, Дамиан (боец)",
-    "geburtsort": "Wikipedia: Damian Pinas"
-   },
-   "konflikte": {},
-   "bilanz": "11-1",
-   "geburtsdatum": "2002-03-12",
-   "groesse_cm": 185,
-   "nationalitaet": null,
-   "siegesserie": 7,
-   "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Christopher Ewert / Moving to Light Heavyweight",
-    "datum": "2026-12-12"
-   },
-   "status": null,
-   "wikidata": "https://www.wikidata.org/wiki/Q140764414",
-   "gewicht_kg": 83.9,
-   "reichweite_cm": 201,
-   "kampfstil": "Muay Thai, Boxing",
-   "geburtsort": "Paramaribo, Suriname"
   },
   {
    "name": "Wesley Schultz",
@@ -11770,8 +11845,8 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Joaquim Silva (fighter) (Tabelle „Mixed martial arts record“)",
     "gewicht_kg": "Wikipedia: Joaquim Silva (fighter)",
-    "reichweite_cm": "Wikipedia (russisch): Силва, Жоаким",
-    "kampfstil": "Wikipedia (russisch): Силва, Жоаким",
+    "reichweite_cm": "Wikipedia (russisch): Силва, Жуакин",
+    "kampfstil": "Wikipedia (russisch): Силва, Жуакин",
     "geburtsort": "Wikipedia: Joaquim Silva (fighter)"
    },
    "konflikte": {
@@ -14187,6 +14262,72 @@
    "reichweite_cm": 182,
    "kampfstil": null,
    "geburtsort": "Alloa, Scotland"
+  },
+  {
+   "name": "Diego Lopes",
+   "artikel": "Diego Lopes (fighter)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29",
+   "gewichtsklasse": "Lightweight",
+   "land_iso": "BRA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "siegesserie": "Wikipedia: Diego Lopes (fighter) (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
+    "gewicht_kg": "Wikipedia: Diego Lopes (fighter)",
+    "reichweite_cm": "Wikipedia: Diego Lopes (fighter)",
+    "kampfstil": "Wikipedia (russisch): Лопес, Диегу (боец)",
+    "geburtsort": "Wikipedia: Diego Lopes (fighter)"
+   },
+   "konflikte": {
+    "gewicht_kg": [
+     {
+      "wert": 70.8,
+      "quelle": "Wikipedia: Diego Lopes (fighter)"
+     },
+     {
+      "wert": 66.0,
+      "quelle": "Wikipedia (portugiesisch): Diego Lopes"
+     }
+    ],
+    "reichweite_cm": [
+     {
+      "wert": 183,
+      "quelle": "Wikipedia: Diego Lopes (fighter)"
+     },
+     {
+      "wert": 188,
+      "quelle": "Wikipedia (russisch): Лопес, Диегу (боец)"
+     },
+     {
+      "wert": 184,
+      "quelle": "Wikipedia (portugiesisch): Diego Lopes"
+     }
+    ]
+   },
+   "bilanz": "28-8",
+   "geburtsdatum": "1994-12-30",
+   "groesse_cm": 180,
+   "nationalitaet": null,
+   "siegesserie": 1,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Charles Oliveira",
+    "datum": "2026-12-12"
+   },
+   "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q124217612",
+   "gewicht_kg": 70.8,
+   "reichweite_cm": 183,
+   "kampfstil": "Brazilian jiu-jitsu, Boxing",
+   "geburtsort": "Manaus, Amazonas, Brazil"
   },
   {
    "name": "Darrius Flowers",
@@ -17388,72 +17529,6 @@
    "geburtsort": "Ciudad Juárez, Chihuahua, Mexico"
   },
   {
-   "name": "Diego Lopes",
-   "artikel": "Diego Lopes (fighter)",
-   "wikipedia": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29",
-   "gewichtsklasse": "Featherweight",
-   "land_iso": "BRA",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: Diego Lopes (fighter) (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
-    "gewicht_kg": "Wikipedia: Diego Lopes (fighter)",
-    "reichweite_cm": "Wikipedia: Diego Lopes (fighter)",
-    "kampfstil": "Wikipedia (russisch): Лопес, Диегу (боец)",
-    "geburtsort": "Wikipedia: Diego Lopes (fighter)"
-   },
-   "konflikte": {
-    "gewicht_kg": [
-     {
-      "wert": 70.8,
-      "quelle": "Wikipedia: Diego Lopes (fighter)"
-     },
-     {
-      "wert": 66.0,
-      "quelle": "Wikipedia (portugiesisch): Diego Lopes"
-     }
-    ],
-    "reichweite_cm": [
-     {
-      "wert": 183,
-      "quelle": "Wikipedia: Diego Lopes (fighter)"
-     },
-     {
-      "wert": 188,
-      "quelle": "Wikipedia (russisch): Лопес, Диегу (боец)"
-     },
-     {
-      "wert": 184,
-      "quelle": "Wikipedia (portugiesisch): Diego Lopes"
-     }
-    ]
-   },
-   "bilanz": "28-8",
-   "geburtsdatum": "1994-12-30",
-   "groesse_cm": 180,
-   "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Charles Oliveira / Moving to Lightweight",
-    "datum": "2026-12-12"
-   },
-   "status": null,
-   "wikidata": "https://www.wikidata.org/wiki/Q124217612",
-   "gewicht_kg": 70.8,
-   "reichweite_cm": 183,
-   "kampfstil": "Brazilian jiu-jitsu, Boxing",
-   "geburtsort": "Manaus, Amazonas, Brazil"
-  },
-  {
    "name": "Chepe Mariscal",
    "artikel": null,
    "wikipedia": null,
@@ -18170,6 +18245,44 @@
    "geburtsort": "Mossoró, Rio Grande do Norte, Brazil"
   },
   {
+   "name": "Malcolm Wellmaker",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Featherweight",
+   "land_iso": "USA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
+    "reichweite_cm": "Wikipedia (russisch): Уэллмейкер, Малкольм",
+    "geburtsort": "Wikidata: Q134142166"
+   },
+   "konflikte": {},
+   "bilanz": "10-3",
+   "geburtsdatum": "1994-06-04",
+   "groesse_cm": 175,
+   "nationalitaet": null,
+   "siegesserie": null,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "John Yannis",
+    "datum": "2026-12-12"
+   },
+   "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q134142166",
+   "gewicht_kg": null,
+   "reichweite_cm": 182,
+   "kampfstil": null,
+   "geburtsort": "Augusta"
+  },
+  {
    "name": "Yadier del Valle",
    "artikel": null,
    "wikipedia": null,
@@ -18268,6 +18381,42 @@
     "ort": "Sydney",
     "gegner": "Marwan Rahiki",
     "datum": "2027-02-07"
+   },
+   "status": null,
+   "gewicht_kg": null,
+   "reichweite_cm": null,
+   "kampfstil": null,
+   "geburtsort": null,
+   "wikidata": null
+  },
+  {
+   "name": "John Yannis",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Featherweight",
+   "land_iso": "USA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
+   },
+   "konflikte": {},
+   "bilanz": "10-5",
+   "geburtsdatum": "1994-07-07",
+   "groesse_cm": 170,
+   "nationalitaet": null,
+   "siegesserie": null,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Malcolm Wellmaker",
+    "datum": "2026-12-12"
    },
    "status": null,
    "gewicht_kg": null,
@@ -21772,80 +21921,6 @@
    "geburtsort": "Ecatepec de Morelos, State of Mexico, Mexico"
   },
   {
-   "name": "Malcolm Wellmaker",
-   "artikel": null,
-   "wikipedia": null,
-   "gewichtsklasse": "Bantamweight",
-   "land_iso": "USA",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
-    "reichweite_cm": "Wikipedia (russisch): Уэллмейкер, Малкольм",
-    "geburtsort": "Wikidata: Q134142166"
-   },
-   "konflikte": {},
-   "bilanz": "10-3",
-   "geburtsdatum": "1994-06-04",
-   "groesse_cm": 175,
-   "nationalitaet": null,
-   "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "John Yannis / Moving to Featherweight",
-    "datum": "2026-12-12"
-   },
-   "status": null,
-   "wikidata": "https://www.wikidata.org/wiki/Q134142166",
-   "gewicht_kg": null,
-   "reichweite_cm": 182,
-   "kampfstil": null,
-   "geburtsort": "Augusta"
-  },
-  {
-   "name": "John Yannis",
-   "artikel": null,
-   "wikipedia": null,
-   "gewichtsklasse": "Bantamweight",
-   "land_iso": "USA",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
-   },
-   "konflikte": {},
-   "bilanz": "10-5",
-   "geburtsdatum": "1994-07-07",
-   "groesse_cm": 170,
-   "nationalitaet": null,
-   "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Malcolm Wellmaker / Moving to Featherweight",
-    "datum": "2026-12-12"
-   },
-   "status": null,
-   "gewicht_kg": null,
-   "reichweite_cm": null,
-   "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
-  },
-  {
    "name": "Santiago Luna",
    "artikel": "Santiago Luna (fighter)",
    "wikipedia": "https://en.wikipedia.org/wiki/Santiago_Luna_%28fighter%29",
@@ -24563,7 +24638,7 @@
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
-    "gegner": "Roque Conceição Moreira Jr.",
+    "gegner": "Roque Conceição",
     "datum": "2026-12-12"
    },
    "status": null,
@@ -24685,6 +24760,42 @@
     "ergebnis": "Loss"
    },
    "naechster_kampf": null,
+   "status": null,
+   "gewicht_kg": null,
+   "reichweite_cm": null,
+   "kampfstil": null,
+   "geburtsort": null,
+   "wikidata": null
+  },
+  {
+   "name": "Roque Conceição",
+   "artikel": null,
+   "wikipedia": null,
+   "gewichtsklasse": "Flyweight",
+   "land_iso": "BRA",
+   "quellen": {
+    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
+    "land_iso": "Wikipedia: List of current UFC fighters",
+    "bilanz": "Wikipedia: List of current UFC fighters",
+    "geburtsdatum": "Wikipedia: List of current UFC fighters",
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
+   },
+   "konflikte": {},
+   "bilanz": "12-3",
+   "geburtsdatum": "1999-10-27",
+   "groesse_cm": 165,
+   "nationalitaet": null,
+   "siegesserie": null,
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
+    "gegner": "Nilson Rojas",
+    "datum": "2026-12-12"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -30064,7 +30175,12 @@
       "gegner": "Yousri Belgaroui",
       "gegner_artikel": "Yousri Belgaroui"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Gregory Rodrigues",
+      "gegner_artikel": "Gregory Rodrigues"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30111,7 +30227,12 @@
       "gegner": "Anthony Hernandez",
       "gegner_artikel": "Anthony Hernandez"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Caio Borralho",
+      "gegner_artikel": "Caio Borralho"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -35408,7 +35529,7 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Catchweight (165 lbs)",
+     "gewichtsklasse": "Catchweight (165 lb)",
      "a": "King Green",
      "a_artikel": "King Green",
      "b": "Jared Gordon",
@@ -35458,7 +35579,7 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Light Heavyweight",
+     "gewichtsklasse": "Catchweight (222 lb)",
      "a": "Quentin Pasley",
      "a_artikel": null,
      "b": "Junior Tafa",
@@ -35474,7 +35595,7 @@
      "b": "Michelle Montague",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
      "hinweis": null
     },
     {
@@ -35484,7 +35605,7 @@
      "b": "John Yannis",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
      "hinweis": null
     },
     {
@@ -35494,17 +35615,17 @@
      "b": "Shanelle Dyer",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
      "hinweis": null
     },
     {
      "gewichtsklasse": "Flyweight",
-     "a": "Roque Conceição Jr.",
+     "a": "Roque Conceição",
      "a_artikel": null,
      "b": "Nilson Rojas",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+)",
+     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
      "hinweis": null
     }
    ],
