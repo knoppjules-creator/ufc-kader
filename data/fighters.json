@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T19:30:55+00:00",
+ "stand": "2026-12-13T19:02:10+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -495,7 +495,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Sergei Pavlovich (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Sergei Pavlovich",
     "reichweite_cm": "Wikipedia: Sergei Pavlovich",
     "kampfstil": "Wikipedia (russisch): Павлович, Сергей Владимирович",
@@ -523,19 +522,19 @@
      }
     ]
    },
-   "bilanz": "21-3",
+   "bilanz": "21-4",
    "geburtsdatum": "1992-05-13",
    "groesse_cm": 190,
    "nationalitaet": null,
-   "siegesserie": 3,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Alex Pereira",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q72386202",
    "gewicht_kg": 112.9,
@@ -849,7 +848,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Alex Pereira (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Alex Pereira",
     "reichweite_cm": "Wikipedia: Alex Pereira",
     "kampfstil": "Wikipedia: Alex Pereira",
@@ -867,19 +865,19 @@
      }
     ]
    },
-   "bilanz": "13-4",
+   "bilanz": "14-4",
    "geburtsdatum": "1987-07-07",
    "groesse_cm": 193,
    "nationalitaet": null,
-   "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 1,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Sergei Pavlovich",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q15987809",
    "gewicht_kg": 109.8,
@@ -3561,7 +3559,6 @@
     "nationalitaet": "Wikipedia: Junior Tafa",
     "siegesserie": "Wikipedia: Junior Tafa (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Junior Tafa",
     "reichweite_cm": "Wikipedia: Junior Tafa",
     "kampfstil": "Wikipedia: Junior Tafa",
@@ -3621,19 +3618,19 @@
      }
     ]
    },
-   "bilanz": "7-6",
+   "bilanz": "8-6",
    "geburtsdatum": "1996-09-21",
    "groesse_cm": 190,
-   "nationalitaet": "Australian",
-   "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "nationalitaet": "New Zealand",
+   "siegesserie": 1,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Quentin Pasley",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q94800634",
    "gewicht_kg": 112.9,
@@ -4327,26 +4324,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Damian Pinas (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Damian Pinas",
     "reichweite_cm": "Wikipedia: Damian Pinas",
     "kampfstil": "Wikipedia (russisch): Пинас, Дамиан (боец)",
     "geburtsort": "Wikipedia: Damian Pinas"
    },
    "konflikte": {},
-   "bilanz": "11-1",
+   "bilanz": "12-1",
    "geburtsdatum": "2002-03-12",
    "groesse_cm": 185,
    "nationalitaet": null,
-   "siegesserie": 7,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 8,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Christopher Ewert",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q140764414",
    "gewicht_kg": 83.9,
@@ -4810,24 +4806,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "4-0",
+   "bilanz": "4-1",
    "geburtsdatum": "2001-10-01",
    "groesse_cm": 193,
    "nationalitaet": null,
-   "siegesserie": 4,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": null,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Junior Tafa",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -4847,23 +4841,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "9-2",
+   "bilanz": "9-3",
    "geburtsdatum": "1993-09-06",
    "groesse_cm": 183,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Damian Pinas",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -11313,7 +11306,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Charles Oliveira (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Charles Oliveira",
     "reichweite_cm": "Wikipedia: Charles Oliveira",
     "kampfstil": "Wikipedia: Charles Oliveira",
@@ -11331,19 +11323,19 @@
      }
     ]
    },
-   "bilanz": "37-11 (1 NC)",
+   "bilanz": "37-12 (1 NC)",
    "geburtsdatum": "1989-10-17",
    "groesse_cm": 178,
    "nationalitaet": null,
-   "siegesserie": 2,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Diego Lopes",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q5081361",
    "gewicht_kg": 70.8,
@@ -11466,26 +11458,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: King Green (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: King Green",
     "reichweite_cm": "Wikipedia: King Green",
     "kampfstil": "Wikipedia (russisch): Кинг, Грин",
     "geburtsort": "Wikipedia: King Green"
    },
    "konflikte": {},
-   "bilanz": "36-18-1 (1 NC)",
+   "bilanz": "36-19-1 (1 NC)",
    "geburtsdatum": "1986-09-09",
    "groesse_cm": 178,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Jared Gordon",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4935065",
    "gewicht_kg": 70.3,
@@ -12037,7 +12028,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jared Gordon (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jared Gordon",
     "reichweite_cm": "Wikipedia: Jared Gordon",
     "kampfstil": "Wikipedia (spanisch): Jared Gordon",
@@ -12059,25 +12049,25 @@
      }
     ]
    },
-   "bilanz": "21-10 (1 NC)",
+   "bilanz": "22-10 (1 NC)",
    "geburtsdatum": "1988-09-06",
    "groesse_cm": 175,
    "nationalitaet": null,
-   "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 1,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "King Green",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q30944937",
    "gewicht_kg": 70.8,
    "reichweite_cm": 173,
    "kampfstil": "Luta Livre, Boxing, Brazilian jiu-jitsu",
-   "geburtsort": "Queens, New York, U.S."
+   "geburtsort": "Queens, New York City, U.S."
   },
   {
    "name": "Justin Gaethje",
@@ -12912,7 +12902,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Chase Hooper (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Chase Hooper",
     "reichweite_cm": "Wikipedia: Chase Hooper",
     "kampfstil": "Wikipedia (russisch): Хупер, Чейз",
@@ -12930,19 +12919,19 @@
      }
     ]
    },
-   "bilanz": "17-5-1",
+   "bilanz": "17-5-1 (1 NC)",
    "geburtsdatum": "1999-09-13",
    "groesse_cm": 185,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Chris Padilla",
-    "datum": "2026-12-12"
+    "ergebnis": "NC"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q95145837",
    "gewicht_kg": 71.7,
@@ -14277,7 +14266,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Diego Lopes (fighter) (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Diego Lopes (fighter)",
     "reichweite_cm": "Wikipedia: Diego Lopes (fighter)",
     "kampfstil": "Wikipedia (russisch): Лопес, Диегу (боец)",
@@ -14309,19 +14297,19 @@
      }
     ]
    },
-   "bilanz": "28-8",
+   "bilanz": "29-8",
    "geburtsdatum": "1994-12-30",
    "groesse_cm": 180,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 2,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Charles Oliveira",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q124217612",
    "gewicht_kg": 70.8,
@@ -14605,23 +14593,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "18-6-1",
+   "bilanz": "18-6-1 (1 NC)",
    "geburtsdatum": "1995-09-14",
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Chase Hooper",
-    "datum": "2026-12-12"
+    "ergebnis": "NC"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -18257,24 +18244,23 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "reichweite_cm": "Wikipedia (russisch): Уэллмейкер, Малкольм",
     "geburtsort": "Wikidata: Q134142166"
    },
    "konflikte": {},
-   "bilanz": "10-3",
+   "bilanz": "10-4",
    "geburtsdatum": "1994-06-04",
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "John Yannis",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q134142166",
    "gewicht_kg": null,
@@ -18401,23 +18387,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "10-5",
+   "bilanz": "11-5",
    "geburtsdatum": "1994-07-07",
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Malcolm Wellmaker",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -20408,7 +20393,6 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Chris Gutiérrez (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Chris Gutiérrez",
     "kampfstil": "Wikipedia (spanisch): Chris Gutiérrez",
     "geburtsort": "Wikipedia: Chris Gutiérrez"
@@ -20425,19 +20409,19 @@
      }
     ]
    },
-   "bilanz": "22-7-2",
+   "bilanz": "22-8-2",
    "geburtsdatum": "1991-04-22",
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Cody Haddon",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q68009446",
    "gewicht_kg": 61.7,
@@ -20609,26 +20593,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Kyler Phillips (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Kyler Phillips",
     "reichweite_cm": "Wikipedia: Kyler Phillips",
     "kampfstil": "Wikipedia (portugiesisch): Kyler Phillips",
     "geburtsort": "Wikipedia: Kyler Phillips"
    },
    "konflikte": {},
-   "bilanz": "12-5",
+   "bilanz": "12-6",
    "geburtsdatum": "1995-06-12",
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Ethyn Ewing",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q47523147",
    "gewicht_kg": 61.2,
@@ -21590,23 +21573,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "9-1",
+   "bilanz": "10-1",
    "geburtsdatum": "1998-09-08",
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Chris Gutiérrez",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -22048,24 +22030,23 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia (portugiesisch): Ethyn Ewing",
     "reichweite_cm": "Wikipedia (russisch): Юинг, Этин"
    },
    "konflikte": {},
-   "bilanz": "10-2",
+   "bilanz": "11-2",
    "geburtsdatum": "1998-02-16",
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Kyler Phillips",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q139284494",
    "gewicht_kg": 61.0,
@@ -22893,26 +22874,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Brandon Moreno (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Brandon Moreno",
     "reichweite_cm": "Wikipedia (russisch): Морено, Брэндон",
     "kampfstil": "Wikipedia (russisch): Морено, Брэндон",
     "geburtsort": "Wikipedia: Brandon Moreno"
    },
    "konflikte": {},
-   "bilanz": "24-10-2",
+   "bilanz": "25-10-2",
    "geburtsdatum": "1993-12-07",
    "groesse_cm": 170,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 2,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Charles Johnson",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q27957350",
    "gewicht_kg": 57.2,
@@ -23558,26 +23538,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Charles Johnson (fighter) (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Charles Johnson (fighter)",
     "reichweite_cm": "Wikipedia: Charles Johnson (fighter)",
     "kampfstil": "Wikipedia (russisch): Джонсон, Чарльз (боец)",
     "geburtsort": "Wikipedia: Charles Johnson (fighter)"
    },
    "konflikte": {},
-   "bilanz": "20-9",
+   "bilanz": "20-10",
    "geburtsdatum": "1991-01-10",
    "groesse_cm": 175,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 0,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Brandon Moreno",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q130733620",
    "gewicht_kg": 57.2,
@@ -24624,23 +24603,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "9-1",
+   "bilanz": "9-2",
    "geburtsdatum": "1999-04-21",
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Roque Conceição",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -24779,23 +24757,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "12-3",
+   "bilanz": "13-3",
    "geburtsdatum": "1999-10-27",
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Nilson Rojas",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -25439,19 +25416,19 @@
     "geburtsort": "Wikipedia: Jacqueline Cavalcanti"
    },
    "konflikte": {},
-   "bilanz": "10-2",
+   "bilanz": "10-3",
    "geburtsdatum": "1997-08-29",
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC Fight Night 294",
-    "event_wiki": "UFC Fight Night: Procházka vs. Stirling",
-    "ort": "Al Rayyan",
+   "letzter_kampf": {
+    "event": "UFC 335",
+    "event_wiki": "UFC 335",
+    "ort": "Las Vegas",
     "gegner": "Michelle Montague",
-    "datum": null
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q131151601",
    "gewicht_kg": null,
@@ -25693,23 +25670,22 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "geburtsort": "Wikidata: Q55391191"
    },
    "konflikte": {},
-   "bilanz": "8-0",
+   "bilanz": "9-0",
    "geburtsdatum": "1993-11-25",
    "groesse_cm": 175,
    "nationalitaet": null,
-   "siegesserie": 8,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 9,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Jacqueline Cavalcanti",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q55391191",
    "gewicht_kg": null,
@@ -27411,26 +27387,25 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Angela Hill (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Angela Hill",
     "reichweite_cm": "Wikipedia (russisch): Хилл, Анджела (боец)",
     "kampfstil": "Wikipedia (russisch): Хилл, Анджела (боец)",
     "geburtsort": "Wikipedia: Angela Hill"
    },
    "konflikte": {},
-   "bilanz": "19-16",
+   "bilanz": "20-16",
    "geburtsdatum": "1985-01-12",
    "groesse_cm": 160,
    "nationalitaet": null,
-   "siegesserie": 1,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "siegesserie": 2,
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Shanelle Dyer",
-    "datum": "2026-12-12"
+    "ergebnis": "Win"
    },
+   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q20979276",
    "gewicht_kg": 52.2,
@@ -29015,23 +28990,22 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
-   "bilanz": "8-1",
+   "bilanz": "8-2",
    "geburtsdatum": "2001-04-23",
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": null,
-   "naechster_kampf": {
+   "letzter_kampf": {
     "event": "UFC 335",
     "event_wiki": "UFC 335",
     "ort": "Las Vegas",
     "gegner": "Angela Hill",
-    "datum": "2026-12-12"
+    "ergebnis": "Loss"
    },
+   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -29402,21 +29376,16 @@
      "land_iso": "BRA",
      "name": "Alex Pereira",
      "artikel": "Alex Pereira",
-     "bilanz": "13-4",
-     "serie": 0,
+     "bilanz": "14-4",
+     "serie": 1,
      "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Freedom 250",
-      "event_wiki": "UFC Freedom 250",
-      "gegner": "Ciryl Gane",
-      "gegner_artikel": "Ciryl Gane"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Win",
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Sergei Pavlovich",
       "gegner_artikel": "Sergei Pavlovich"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -29428,21 +29397,16 @@
      "land_iso": "RUS",
      "name": "Sergei Pavlovich",
      "artikel": "Sergei Pavlovich",
-     "bilanz": "21-3",
-     "serie": 3,
+     "bilanz": "21-4",
+     "serie": 0,
      "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC Fight Night 277",
-      "event_wiki": "UFC Fight Night: Song vs. Figueiredo",
-      "gegner": "Tallison Teixeira",
-      "gegner_artikel": "Tallison Teixeira"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Loss",
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Alex Pereira",
       "gegner_artikel": "Alex Pereira"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -29713,21 +29677,16 @@
      "land_iso": "BRA",
      "name": "Alex Pereira",
      "artikel": "Alex Pereira",
-     "bilanz": "13-4",
-     "serie": 0,
+     "bilanz": "14-4",
+     "serie": 1,
      "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Freedom 250",
-      "event_wiki": "UFC Freedom 250",
-      "gegner": "Ciryl Gane",
-      "gegner_artikel": "Ciryl Gane"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Win",
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Sergei Pavlovich",
       "gegner_artikel": "Sergei Pavlovich"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30851,21 +30810,16 @@
      "land_iso": "BRA",
      "name": "Charles Oliveira",
      "artikel": "Charles Oliveira",
-     "bilanz": "37-11 (1 NC)",
-     "serie": 2,
+     "bilanz": "37-12 (1 NC)",
+     "serie": 0,
      "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 326",
-      "event_wiki": "UFC 326",
-      "gegner": "Max Holloway",
-      "gegner_artikel": "Max Holloway"
-     },
-     "naechster_kampf": {
+      "ergebnis": "Loss",
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Diego Lopes",
       "gegner_artikel": "Diego Lopes (fighter)"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -31199,21 +31153,16 @@
      "land_iso": "BRA",
      "name": "Diego Lopes",
      "artikel": "Diego Lopes (fighter)",
-     "bilanz": "28-8",
-     "serie": 1,
+     "bilanz": "29-8",
+     "serie": 2,
      "letzter_kampf": {
       "ergebnis": "Win",
-      "event": "UFC Freedom 250",
-      "event_wiki": "UFC Freedom 250",
-      "gegner": "Steve Garcia",
-      "gegner_artikel": "Steve Garcia"
-     },
-     "naechster_kampf": {
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Charles Oliveira",
       "gegner_artikel": "Charles Oliveira"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -32068,21 +32017,16 @@
      "land_iso": "MEX",
      "name": "Brandon Moreno",
      "artikel": "Brandon Moreno",
-     "bilanz": "24-10-2",
-     "serie": 1,
+     "bilanz": "25-10-2",
+     "serie": 2,
      "letzter_kampf": {
       "ergebnis": "Win",
-      "event": "UFC Fight Night 288",
-      "event_wiki": "UFC Fight Night: Silva vs. Delgado",
-      "gegner": "Joseph Morales",
-      "gegner_artikel": "Joseph Morales (fighter)"
-     },
-     "naechster_kampf": {
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Charles Johnson",
       "gegner_artikel": "Charles Johnson (fighter)"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -32358,21 +32302,16 @@
      "land_iso": "POR",
      "name": "Jacqueline Cavalcanti",
      "artikel": "Jacqueline Cavalcanti",
-     "bilanz": "10-2",
+     "bilanz": "10-3",
      "serie": 0,
      "letzter_kampf": {
       "ergebnis": "Loss",
-      "event": "UFC Fight Night 276",
-      "event_wiki": "UFC Fight Night: Allen vs. Costa",
-      "gegner": "Ketlen Vieira",
-      "gegner_artikel": "Ketlen Vieira"
-     },
-     "naechster_kampf": {
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Michelle Montague",
       "gegner_artikel": null
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -32384,21 +32323,16 @@
      "land_iso": "NZL",
      "name": "Michelle Montague",
      "artikel": null,
-     "bilanz": "8-0",
-     "serie": 8,
+     "bilanz": "9-0",
+     "serie": 9,
      "letzter_kampf": {
       "ergebnis": "Win",
-      "event": "UFC Fight Night 274",
-      "event_wiki": "UFC Fight Night: Sterling vs. Zalal",
-      "gegner": "Mayra Bueno Silva",
-      "gegner_artikel": "Mayra Bueno Silva"
-     },
-     "naechster_kampf": {
       "event": "UFC 335",
       "event_wiki": "UFC 335",
       "gegner": "Jacqueline Cavalcanti",
       "gegner_artikel": "Jacqueline Cavalcanti"
      },
+     "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -34565,6 +34499,33 @@
    "gewichtsklasse": "Lightweight",
    "event": "UFC Fight Night 295",
    "event_wiki": "UFC Fight Night: Adesanya vs. Kopylov"
+  },
+  {
+   "datum": "2026-12-12",
+   "land_iso": "BRA",
+   "name": "Roque Conceição",
+   "artikel": null,
+   "gewichtsklasse": "Flyweight",
+   "event": "UFC 335",
+   "event_wiki": "UFC 335"
+  },
+  {
+   "datum": "2026-12-12",
+   "land_iso": "USA",
+   "name": "Quentin Pasley",
+   "artikel": null,
+   "gewichtsklasse": "Light Heavyweight",
+   "event": "UFC 335",
+   "event_wiki": "UFC 335"
+  },
+  {
+   "datum": "2026-12-12",
+   "land_iso": "CHL",
+   "name": "Christopher Ewert",
+   "artikel": null,
+   "gewichtsklasse": "Light Heavyweight",
+   "event": "UFC 335",
+   "event_wiki": "UFC 335"
   }
  ],
  "abgaenge": [
@@ -35491,149 +35452,6 @@
  ],
  "events": [
   {
-   "name": "UFC 335: Oliveira vs. Lopes",
-   "artikel": "UFC 335",
-   "datum": "2026-12-12",
-   "halle": "T-Mobile Arena",
-   "ort": "Las Vegas, Nevada, U.S.",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_335",
-   "kaempfe": [
-    {
-     "gewichtsklasse": "Lightweight",
-     "a": "Charles Oliveira",
-     "a_artikel": "Charles Oliveira",
-     "b": "Diego Lopes",
-     "b_artikel": "Diego Lopes (fighter)",
-     "titelkampf": true,
-     "karte": "Main card (Paramount+ / CBS)",
-     "hinweis": "For the symbolic \"BMF\" title."
-    },
-    {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Alex Pereira",
-     "a_artikel": "Alex Pereira",
-     "b": "Sergei Pavlovich",
-     "b_artikel": "Sergei Pavlovich",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Flyweight",
-     "a": "Brandon Moreno",
-     "a_artikel": "Brandon Moreno",
-     "b": "Charles Johnson",
-     "b_artikel": "Charles Johnson (fighter)",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Catchweight (165 lb)",
-     "a": "King Green",
-     "a_artikel": "King Green",
-     "b": "Jared Gordon",
-     "b_artikel": "Jared Gordon",
-     "titelkampf": false,
-     "karte": "Main card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Light Heavyweight",
-     "a": "Damian Pinas",
-     "a_artikel": "Damian Pinas",
-     "b": "Christopher Ewert",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Main card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Kyler Phillips",
-     "a_artikel": "Kyler Phillips",
-     "b": "Ethyn Ewing",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Lightweight",
-     "a": "Chase Hooper",
-     "a_artikel": "Chase Hooper",
-     "b": "Chris Padilla",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Chris Gutiérrez",
-     "a_artikel": "Chris Gutiérrez",
-     "b": "Cody Haddon",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Catchweight (222 lb)",
-     "a": "Quentin Pasley",
-     "a_artikel": null,
-     "b": "Junior Tafa",
-     "b_artikel": "Junior Tafa",
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+ / CBS)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Women's Bantamweight",
-     "a": "Jacqueline Cavalcanti",
-     "a_artikel": "Jacqueline Cavalcanti",
-     "b": "Michelle Montague",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Featherweight",
-     "a": "Malcolm Wellmaker",
-     "a_artikel": null,
-     "b": "John Yannis",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Women's Strawweight",
-     "a": "Angela Hill",
-     "a_artikel": "Angela Hill",
-     "b": "Shanelle Dyer",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Flyweight",
-     "a": "Roque Conceição",
-     "a_artikel": null,
-     "b": "Nilson Rojas",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Early preliminary card (Paramount+ / Pluto TV)",
-     "hinweis": null
-    }
-   ],
-   "hauptkarte_utc": null,
-   "hauptkarte_quelle": null,
-   "ics": null
-  },
-  {
    "name": "UFC Fight Night: Rodríguez vs. Garcia",
    "artikel": "UFC Fight Night: Rodríguez vs. Garcia",
    "datum": "2027-01-16",
@@ -36132,6 +35950,16 @@
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Flyweight",
+     "a": "Miranda Maverick",
+     "a_artikel": "Miranda Maverick",
+     "b": "Eduarda Moura",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
     }
    ],
    "hauptkarte_utc": null,
@@ -36157,6 +35985,18 @@
    "halle": "Meta Apex",
    "ort": "Las Vegas, Nevada, U.S.",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "kaempfe": [],
+   "hauptkarte_utc": null,
+   "hauptkarte_quelle": null,
+   "ics": null
+  },
+  {
+   "name": "UFC Fight Night 302",
+   "artikel": "UFC Fight Night 302",
+   "datum": "2027-03-27",
+   "halle": "IG Arena",
+   "ort": "Nagoya, Japan",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
    "kaempfe": [],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,

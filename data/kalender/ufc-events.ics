@@ -25,29 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ufc-335@ufc-kader
-DTSTAMP:20261212T193055Z
-SUMMARY:UFC 335: Oliveira vs. Lopes
-LOCATION:T-Mobile Arena\, Las Vegas\, Nevada\, U.S.
-DESCRIPTION:Kämpfe:\nCharles Oliveira vs. Diego Lopes (Lightweight\, Titel
- kampf)\nAlex Pereira vs. Sergei Pavlovich (Heavyweight)\nBrandon Moreno vs
- . Charles Johnson (Flyweight)\nKing Green vs. Jared Gordon (Catchweight (1
- 65 lb))\nDamian Pinas vs. Christopher Ewert (Light Heavyweight)\nKyler Phi
- llips vs. Ethyn Ewing (Bantamweight)\nChase Hooper vs. Chris Padilla (Ligh
- tweight)\nChris Gutiérrez vs. Cody Haddon (Bantamweight)\nQuentin Pasley 
- vs. Junior Tafa (Catchweight (222 lb))\nJacqueline Cavalcanti vs. Michelle
-  Montague (Women's Bantamweight)\nMalcolm Wellmaker vs. John Yannis (Feath
- erweight)\nAngela Hill vs. Shanelle Dyer (Women's Strawweight)\nRoque Conc
- eição vs. Nilson Rojas (Flyweight)\n\nUhrzeit folgt.\n\nQuelle: https://
- en.wikipedia.org/wiki/UFC_335
-URL:https://en.wikipedia.org/wiki/UFC_335
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
@@ -69,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-bonfim-vs-brady@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC Fight Night: Bonfim vs. Brady
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nGabriel Bonfim vs. Sean Brady (Welterweight)\nPat Sab
@@ -88,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -106,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
@@ -123,15 +102,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\nCody Garbrand
  t vs. Carlos Vera (Bantamweight)\nJovan Leka vs. Thomas Petersen (Heavywei
  ght)\nTaner Trembley vs. Manolo Zecchini (Featherweight)\nMitch Raposo vs.
   Alex Perez (Flyweight)\nSean King III vs. Ollie Schmid (Featherweight)\nC
- ezary Oleksiejczuk vs. Ryan Loder (Middleweight)\n\nUhrzeit folgt.\n\nQuel
- le: https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
+ ezary Oleksiejczuk vs. Ryan Loder (Middleweight)\nMiranda Maverick vs. Edu
+ arda Moura (Women's Flyweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wik
+ ipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
 URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -139,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC 337
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -151,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-300@ufc-kader
-DTSTAMP:20261212T193055Z
+DTSTAMP:20261213T190210Z
 SUMMARY:UFC Fight Night 300
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -159,6 +139,18 @@ DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
 URL:https://en.wikipedia.org/wiki/UFC_Fight_Night_300
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-302@ufc-kader
+DTSTAMP:20261213T190210Z
+SUMMARY:UFC Fight Night 302
+LOCATION:IG Arena\, Nagoya\, Japan
+DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
+ a.org/wiki/UFC_Fight_Night_302
+URL:https://en.wikipedia.org/wiki/UFC_Fight_Night_302
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
