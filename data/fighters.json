@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T19:02:10+00:00",
+ "stand": "2026-12-14T20:41:10+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -7304,7 +7304,10 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "reichweite_cm": "Wikipedia (russisch): Финни, Торрез",
+    "kampfstil": "Wikipedia (russisch): Финни, Торрез",
+    "geburtsort": "Wikidata: Q142563993"
    },
    "konflikte": {},
    "bilanz": "11-1",
@@ -7321,11 +7324,11 @@
    },
    "naechster_kampf": null,
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q142563993",
    "gewicht_kg": null,
-   "reichweite_cm": null,
-   "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "reichweite_cm": 192,
+   "kampfstil": "Boxing, Wrestling",
+   "geburtsort": "Macon"
   },
   {
    "name": "Jackson McVey",
@@ -35967,13 +35970,34 @@
    "ics": null
   },
   {
-   "name": "UFC 337",
+   "name": "UFC 337: Strickland vs. Imavov 2",
    "artikel": "UFC 337",
    "datum": "2027-02-20",
    "halle": "Kia Center",
    "ort": "Orlando, Florida, U.S.",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_337",
-   "kaempfe": [],
+   "kaempfe": [
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Sean Strickland",
+     "a_artikel": "Sean Strickland",
+     "b": "Nassourdine Imavov",
+     "b_artikel": "Nassourdine Imavov",
+     "titelkampf": true,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": "For the UFC Middleweight Championship."
+    },
+    {
+     "gewichtsklasse": "Welterweight",
+     "a": "Jorge Masvidal",
+     "a_artikel": "Jorge Masvidal",
+     "b": "Mike Perry",
+     "b_artikel": "Mike Perry (fighter)",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    }
+   ],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,
    "ics": null
@@ -35993,7 +36017,7 @@
   {
    "name": "UFC Fight Night 302",
    "artikel": "UFC Fight Night 302",
-   "datum": "2027-03-27",
+   "datum": "2027-03-28",
    "halle": "IG Arena",
    "ort": "Nagoya, Japan",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
