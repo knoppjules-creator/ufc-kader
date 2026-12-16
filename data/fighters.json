@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T00:13:51+00:00",
+ "stand": "2026-12-16T15:18:44+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -4989,7 +4989,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q17180973",
    "gewicht_kg": 83.9,
    "reichweite_cm": 193,
-   "kampfstil": "Boxing",
+   "kampfstil": "Boxing, Muay Thai",
    "geburtsort": "Anaheim, California, U.S."
   },
   {
@@ -36042,12 +36042,12 @@
    "ics": null
   },
   {
-   "name": "UFC Fight Night 302",
-   "artikel": "UFC Fight Night 302",
+   "name": "UFC Fight Night 303",
+   "artikel": "UFC Fight Night 303",
    "datum": "2027-03-28",
    "halle": "IG Arena",
    "ort": "Nagoya, Japan",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_303",
    "kaempfe": [],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,
