@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T20:41:10+00:00",
+ "stand": "2026-12-16T00:13:51+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -1079,7 +1079,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kampfdatum": "Wikipedia: List of UFC events",
+    "geburtsort": "Wikidata: Q142590412"
    },
    "konflikte": {},
    "bilanz": "12-5",
@@ -1096,11 +1097,11 @@
     "datum": "2027-02-13"
    },
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q142590412",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "geburtsort": "Lakeville"
   },
   {
    "name": "Robelis Despaigne",
@@ -3444,16 +3445,6 @@
     "geburtsort": "Wikipedia: Azamat Murzakanov"
    },
    "konflikte": {
-    "groesse_cm": [
-     {
-      "wert": 178,
-      "quelle": "Wikipedia: List of current UFC fighters"
-     },
-     {
-      "wert": 180,
-      "quelle": "Wikipedia: Azamat Murzakanov"
-     }
-    ],
     "reichweite_cm": [
      {
       "wert": 180,
@@ -13330,6 +13321,26 @@
     "geburtsort": "Wikipedia: Michael Chandler"
    },
    "konflikte": {
+    "groesse_cm": [
+     {
+      "wert": 173,
+      "quelle": "Wikipedia: List of current UFC fighters"
+     },
+     {
+      "wert": 175,
+      "quelle": "Wikipedia: Michael Chandler"
+     }
+    ],
+    "gewicht_kg": [
+     {
+      "wert": 70.3,
+      "quelle": "Wikipedia: Michael Chandler"
+     },
+     {
+      "wert": 71.0,
+      "quelle": "Wikipedia (portugiesisch): Michael Chandler"
+     }
+    ],
     "kampfstil": [
      {
       "wert": "Collegiate Wrestling",
@@ -13374,7 +13385,7 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q614630",
-   "gewicht_kg": 70.8,
+   "gewicht_kg": 70.3,
    "reichweite_cm": 180,
    "kampfstil": "Collegiate Wrestling",
    "geburtsort": "High Ridge, Missouri, U.S."
@@ -15502,7 +15513,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "geburtsort": "Wikidata: Q142589158"
    },
    "konflikte": {},
    "bilanz": "6-0",
@@ -15519,11 +15531,11 @@
    },
    "naechster_kampf": null,
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q142589158",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "geburtsort": "Greenacres"
   },
   {
    "name": "Salahdine Parnasse",
@@ -19523,6 +19535,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Rob Font (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Rob Font",
     "reichweite_cm": "Wikipedia: Rob Font",
     "kampfstil": "Wikipedia (russisch): Фонт, Роб",
@@ -19545,14 +19558,14 @@
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 326",
-    "event_wiki": "UFC 326",
-    "ort": "Las Vegas",
-    "gegner": "Raul Rosas Jr.",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 336",
+    "event_wiki": "UFC 336",
+    "ort": "Toronto",
+    "gegner": "Charles Jourdain",
+    "datum": "2027-01-30"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q17466006",
    "gewicht_kg": 61.2,
@@ -20486,6 +20499,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Charles Jourdain (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Charles Jourdain",
     "reichweite_cm": "Wikipedia: Charles Jourdain",
     "kampfstil": "Wikipedia (russisch): Журден, Шарль (боец)",
@@ -20516,14 +20530,14 @@
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 331",
-    "event_wiki": "UFC 331",
-    "ort": "Los Angeles",
-    "gegner": "Marlon Vera",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 336",
+    "event_wiki": "UFC 336",
+    "ort": "Toronto",
+    "gegner": "Rob Font",
+    "datum": "2027-01-30"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q96374792",
    "gewicht_kg": 65.8,
@@ -26296,6 +26310,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Miranda Maverick (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Miranda Maverick",
     "reichweite_cm": "Wikipedia: Miranda Maverick",
     "kampfstil": "Wikipedia (spanisch): Miranda Maverick",
@@ -26333,7 +26349,13 @@
    "nationalitaet": null,
    "siegesserie": 0,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Eduarda Moura",
+    "datum": "2027-02-13"
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q50309878",
    "gewicht_kg": 56.7,
@@ -26355,6 +26377,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Manon Fiorot (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Manon Fiorot",
     "reichweite_cm": "Wikipedia: Manon Fiorot",
     "kampfstil": "Wikipedia (russisch): Фьоро, Манон",
@@ -26385,14 +26408,14 @@
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 288",
-    "event_wiki": "UFC Fight Night: Silva vs. Delgado",
-    "ort": "Glendale",
-    "gegner": "Alexa Grasso",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Wang Cong",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q106358942",
    "gewicht_kg": 56.7,
@@ -26950,7 +26973,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "12-3",
@@ -26958,14 +26982,14 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 331",
-    "event_wiki": "UFC 331",
-    "ort": "Los Angeles",
-    "gegner": "Casey O'Neill",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Miranda Maverick",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -27015,6 +27039,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Wang Cong (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Wang Cong",
     "reichweite_cm": "Wikipedia (russisch): Ван Цун",
     "kampfstil": "Wikipedia: Wang Cong",
@@ -27037,14 +27062,14 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Natália Silva",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Manon Fiorot",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q70863806",
    "gewicht_kg": 56.7,
@@ -29311,8 +29336,8 @@
  ],
  "ranglisten": {
   "Heavyweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -29355,27 +29380,6 @@
     },
     {
      "rang": "2",
-     "land_iso": "RUS",
-     "name": "Alexander Volkov",
-     "artikel": "Alexander Volkov (fighter)",
-     "bilanz": "41-11",
-     "serie": 3,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 333",
-      "event_wiki": "UFC 333",
-      "gegner": "Rizvan Kuniev",
-      "gegner_artikel": "Rizvan Kuniev"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "3",
      "land_iso": "BRA",
      "name": "Alex Pereira",
      "artikel": "Alex Pereira",
@@ -29391,8 +29395,29 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "3",
+     "land_iso": "RUS",
+     "name": "Alexander Volkov",
+     "artikel": "Alexander Volkov (fighter)",
+     "bilanz": "41-11",
+     "serie": 3,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC 333",
+      "event_wiki": "UFC 333",
+      "gegner": "Rizvan Kuniev",
+      "gegner_artikel": "Rizvan Kuniev"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
@@ -29643,19 +29668,20 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "neu"
+      "art": "gleich",
+      "plaetze": 0
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-14",
-    "nach_event": "UFC 334",
+    "stand": "2026-12-05",
+    "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Light Heavyweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -30008,8 +30034,8 @@
    }
   },
   "Middleweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -30381,8 +30407,8 @@
    }
   },
   "Welterweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -30745,8 +30771,8 @@
    }
   },
   "Lightweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -30768,6 +30794,26 @@
     },
     {
      "rang": "1",
+     "land_iso": "BRA",
+     "name": "Diego Lopes",
+     "artikel": "Diego Lopes (fighter)",
+     "bilanz": "29-8",
+     "serie": 2,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC 335",
+      "event_wiki": "UFC 335",
+      "gegner": "Charles Oliveira",
+      "gegner_artikel": "Charles Oliveira"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "neu"
+     }
+    },
+    {
+     "rang": "2",
      "land_iso": "GEO",
      "name": "Ilia Topuria",
      "artikel": "Ilia Topuria",
@@ -30783,12 +30829,12 @@
      "naechster_kampf": null,
      "hinweis": "(June 14, 2026) – Broken orbital",
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "2",
+     "rang": "3",
      "land_iso": "ARM",
      "name": "Arman Tsarukyan",
      "artikel": "Arman Tsarukyan",
@@ -30804,29 +30850,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "3",
-     "land_iso": "BRA",
-     "name": "Charles Oliveira",
-     "artikel": "Charles Oliveira",
-     "bilanz": "37-12 (1 NC)",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC 335",
-      "event_wiki": "UFC 335",
-      "gegner": "Diego Lopes",
-      "gegner_artikel": "Diego Lopes (fighter)"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
@@ -30852,6 +30877,27 @@
     },
     {
      "rang": "5",
+     "land_iso": "BRA",
+     "name": "Charles Oliveira",
+     "artikel": "Charles Oliveira",
+     "bilanz": "37-12 (1 NC)",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC 335",
+      "event_wiki": "UFC 335",
+      "gegner": "Diego Lopes",
+      "gegner_artikel": "Diego Lopes (fighter)"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 2
+     }
+    },
+    {
+     "rang": "6",
      "land_iso": "ENG",
      "name": "Paddy Pimblett",
      "artikel": "Paddy Pimblett",
@@ -30867,12 +30913,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "6",
+     "rang": "7",
      "land_iso": "AUS",
      "name": "Quillan Salkilld",
      "artikel": "Quillan Salkilld",
@@ -30893,12 +30939,12 @@
      },
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "7",
+     "rang": "8",
      "land_iso": "AUS",
      "name": "Tom Nolan",
      "artikel": "Tom Nolan (fighter)",
@@ -30914,12 +30960,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 5
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "8",
+     "rang": "9",
      "land_iso": "FRA",
      "name": "Benoît Saint Denis",
      "artikel": "Benoît Saint Denis",
@@ -30945,7 +30991,7 @@
      }
     },
     {
-     "rang": "9",
+     "rang": "10",
      "land_iso": "POL",
      "name": "Mateusz Gamrot",
      "artikel": "Mateusz Gamrot",
@@ -30961,12 +31007,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "10",
+     "rang": "11",
      "land_iso": "BRA",
      "name": "Maurício Ruffy",
      "artikel": "Maurício Ruffy",
@@ -30982,12 +31028,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "11",
+     "rang": "12",
      "land_iso": "USA",
      "name": "Grant Dawson",
      "artikel": "Grant Dawson",
@@ -31003,12 +31049,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
-     "rang": "12",
+     "rang": "13",
      "land_iso": "AZE",
      "name": "Tofiq Musayev",
      "artikel": "Tofiq Musayev",
@@ -31024,12 +31070,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
+      "art": "ab",
       "plaetze": 1
      }
     },
     {
-     "rang": "13",
+     "rang": "14",
      "land_iso": "AZE",
      "name": "Rafael Fiziev",
      "artikel": "Rafael Fiziev",
@@ -31050,12 +31096,12 @@
      },
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
+      "art": "ab",
       "plaetze": 1
      }
     },
     {
-     "rang": "14",
+     "rang": "15",
      "land_iso": "BRA",
      "name": "Renato Moicano",
      "artikel": "Renato Moicano",
@@ -31072,45 +31118,19 @@
      "hinweis": null,
      "bewegung": {
       "art": "ab",
-      "plaetze": 6
-     }
-    },
-    {
-     "rang": "15",
-     "land_iso": "ARG",
-     "name": "Esteban Ribovics",
-     "artikel": "Esteban Ribovics",
-     "bilanz": "17-3",
-     "serie": 2,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 332",
-      "event_wiki": "UFC 332",
-      "gegner": "King Green",
-      "gegner_artikel": "King Green"
-     },
-     "naechster_kampf": {
-      "event": "UFC Fight Night 300",
-      "event_wiki": "UFC Fight Night 300",
-      "gegner": "Rafael Fiziev",
-      "gegner_artikel": "Rafael Fiziev"
-     },
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "plaetze": 1
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-10-24",
-    "nach_event": "UFC 333",
+    "stand": "2026-12-05",
+    "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Featherweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -31473,8 +31493,8 @@
    }
   },
   "Bantamweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -31816,8 +31836,8 @@
    }
   },
   "Flyweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -31996,27 +32016,6 @@
     },
     {
      "rang": "8",
-     "land_iso": "KAZ",
-     "name": "Asu Almabayev",
-     "artikel": "Asu Almabayev",
-     "bilanz": "24-4",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Fight Night 294",
-      "event_wiki": "UFC Fight Night: Procházka vs. Stirling",
-      "gegner": "Kyoji Horiguchi",
-      "gegner_artikel": "Kyoji Horiguchi"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "9",
      "land_iso": "MEX",
      "name": "Brandon Moreno",
      "artikel": "Brandon Moreno",
@@ -32032,8 +32031,29 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "9",
+     "land_iso": "KAZ",
+     "name": "Asu Almabayev",
+     "artikel": "Asu Almabayev",
+     "bilanz": "24-4",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC Fight Night 294",
+      "event_wiki": "UFC Fight Night: Procházka vs. Stirling",
+      "gegner": "Kyoji Horiguchi",
+      "gegner_artikel": "Kyoji Horiguchi"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
      }
     },
     {
@@ -32142,7 +32162,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "neu"
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32162,20 +32183,20 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "ab",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-21",
-    "nach_event": "UFC Fight Night: Procházka vs. Stirling",
+    "stand": "2026-12-05",
+    "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Women's Bantamweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -32260,69 +32281,6 @@
     },
     {
      "rang": "4",
-     "land_iso": "USA",
-     "name": "Julianna Peña",
-     "artikel": "Julianna Peña",
-     "bilanz": "12-6",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC 316",
-      "event_wiki": "UFC 316",
-      "gegner": "Kayla Harrison",
-      "gegner_artikel": "Kayla Harrison"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "auf",
-      "plaetze": 1
-     }
-    },
-    {
-     "rang": "5",
-     "land_iso": "BRA",
-     "name": "Beatriz Mesquita",
-     "artikel": "Beatriz Mesquita",
-     "bilanz": "9-0",
-     "serie": 9,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 334",
-      "event_wiki": "UFC 334",
-      "gegner": "Macy Chiasson",
-      "gegner_artikel": "Macy Chiasson"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "auf",
-      "plaetze": 6
-     }
-    },
-    {
-     "rang": "6",
-     "land_iso": "POR",
-     "name": "Jacqueline Cavalcanti",
-     "artikel": "Jacqueline Cavalcanti",
-     "bilanz": "10-3",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC 335",
-      "event_wiki": "UFC 335",
-      "gegner": "Michelle Montague",
-      "gegner_artikel": null
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
-     }
-    },
-    {
-     "rang": "7",
      "land_iso": "NZL",
      "name": "Michelle Montague",
      "artikel": null,
@@ -32338,12 +32296,54 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 3
      }
     },
     {
-     "rang": "8",
+     "rang": "5",
+     "land_iso": "USA",
+     "name": "Julianna Peña",
+     "artikel": "Julianna Peña",
+     "bilanz": "12-6",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC 316",
+      "event_wiki": "UFC 316",
+      "gegner": "Kayla Harrison",
+      "gegner_artikel": "Kayla Harrison"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "6",
+     "land_iso": "BRA",
+     "name": "Beatriz Mesquita",
+     "artikel": "Beatriz Mesquita",
+     "bilanz": "9-0",
+     "serie": 9,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC 334",
+      "event_wiki": "UFC 334",
+      "gegner": "Macy Chiasson",
+      "gegner_artikel": "Macy Chiasson"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "7",
      "land_iso": "RUS",
      "name": "Yana Santos",
      "artikel": "Yana Santos",
@@ -32359,12 +32359,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
      }
     },
     {
-     "rang": "9",
+     "rang": "8",
      "land_iso": "USA",
      "name": "Chelsea Chandler",
      "artikel": "Chelsea Chandler",
@@ -32380,12 +32380,12 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
      }
     },
     {
-     "rang": "10",
+     "rang": "9",
      "land_iso": "BRA",
      "name": "Karol Rosa",
      "artikel": "Karol Rosa",
@@ -32401,8 +32401,29 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
+      "art": "auf",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "10",
+     "land_iso": "POR",
+     "name": "Jacqueline Cavalcanti",
+     "artikel": "Jacqueline Cavalcanti",
+     "bilanz": "10-3",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC 335",
+      "event_wiki": "UFC 335",
+      "gegner": "Michelle Montague",
+      "gegner_artikel": null
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "ab",
+      "plaetze": 4
      }
     },
     {
@@ -32422,8 +32443,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32443,8 +32464,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32464,8 +32485,8 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "auf",
-      "plaetze": 2
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32490,7 +32511,8 @@
      },
      "hinweis": null,
      "bewegung": {
-      "art": "neu"
+      "art": "gleich",
+      "plaetze": 0
      }
     },
     {
@@ -32510,20 +32532,20 @@
      "naechster_kampf": null,
      "hinweis": null,
      "bewegung": {
-      "art": "ab",
-      "plaetze": 1
+      "art": "gleich",
+      "plaetze": 0
      }
     }
    ],
    "vergleich": {
-    "stand": "2026-11-07",
-    "nach_event": "UFC Fight Night: Cortes-Acosta vs. Walker",
+    "stand": "2026-12-05",
+    "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
     "quelle": "Wikipedia: UFC rankings"
    }
   },
   "Women's Flyweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -32620,8 +32642,13 @@
       "gegner": "Alexa Grasso",
       "gegner_artikel": "Alexa Grasso"
      },
-     "naechster_kampf": null,
-     "hinweis": "(October 19, 2026) – 3-month CSAD suspension",
+     "naechster_kampf": {
+      "event": "UFC Fight Night 299",
+      "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+      "gegner": "Wang Cong",
+      "gegner_artikel": "Wang Cong"
+     },
+     "hinweis": null,
      "bewegung": {
       "art": "gleich",
       "plaetze": 0
@@ -32704,7 +32731,12 @@
       "gegner": "Natália Silva",
       "gegner_artikel": "Natália Silva (fighter)"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 299",
+      "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+      "gegner": "Manon Fiorot",
+      "gegner_artikel": "Manon Fiorot"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -32809,7 +32841,12 @@
       "gegner": "Rose Namajunas",
       "gegner_artikel": "Rose Namajunas"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 299",
+      "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+      "gegner": "Eduarda Moura",
+      "gegner_artikel": null
+     },
      "hinweis": null,
      "bewegung": {
       "art": "ab",
@@ -32866,8 +32903,8 @@
    }
   },
   "Women's Strawweight": {
-   "stand": "2026-12-05",
-   "nach_event": "UFC Fight Night: Adesanya vs. Kopylov",
+   "stand": "2026-12-12",
+   "nach_event": "UFC 335",
    "plaetze": [
     {
      "rang": "C",
@@ -35949,16 +35986,6 @@
      "a": "Cezary Oleksiejczuk",
      "a_artikel": null,
      "b": "Ryan Loder",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Women's Flyweight",
-     "a": "Miranda Maverick",
-     "a_artikel": "Miranda Maverick",
-     "b": "Eduarda Moura",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
