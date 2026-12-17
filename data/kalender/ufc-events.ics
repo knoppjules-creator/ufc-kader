@@ -26,19 +26,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
- iel Rodriguez vs. Roberto Soldić (Welterweight)\nGeoff Neal vs. Chris Cur
- tis (Welterweight)\nChidi Njokuani vs. Ignacio Bahamondes (Welterweight)\n
- Ryan Spann vs. Louie Sutherland (Heavyweight)\nKennedy Nzechukwu vs. Elish
- a Ellison (Heavyweight)\nGilbert Urbina vs. Robert Valentin (Middleweight)
- \nAlden Coria vs. Michael Aljarouj (Flyweight)\nCarlos Diego Ferreira vs. 
- MarQuel Mederos (Lightweight)\nMagomed Zaynukov vs. Piero Guaylupo (Lightw
- eight)\nJohn Garza vs. Toshiomi Kazama (Bantamweight)\nSteven Asplund vs. 
- Gökhan Saricam (Heavyweight)\nSam Hughes vs. Karolina Kowalkiewicz (Women
- 's Strawweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki
+ iel Rodriguez vs. Roberto Soldić (Welterweight)\nChidi Njokuani vs. Ignac
+ io Bahamondes (Welterweight)\nGeoff Neal vs. Chris Curtis (Welterweight)\n
+ Carlos Diego Ferreira vs. MarQuel Mederos (Lightweight)\nMagomed Zaynukov 
+ vs. Piero Guaylupo (Lightweight)\nSteven Asplund vs. Gökhan Saricam (Heav
+ yweight)\nGilbert Urbina vs. Robert Valentin (Middleweight)\nRyan Spann vs
+ . Louie Sutherland (Heavyweight)\nAlden Coria vs. Michael Aljarouj (Flywei
+ ght)\nKennedy Nzechukwu vs. Elisha Ellison (Heavyweight)\nSam Hughes vs. K
+ arolina Kowalkiewicz (Women's Strawweight)\nJohn Garza vs. Toshiomi Kazama
+  (Bantamweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki
  /UFC_Fight_Night%3A_Rodr%C3%ADguez_vs._Garcia
 URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Rodr%C3%ADguez_vs._Gar
  cia
@@ -47,27 +47,28 @@ DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-bonfim-vs-brady@ufc-kader
-DTSTAMP:20261216T151844Z
-SUMMARY:UFC Fight Night: Bonfim vs. Brady
+UID:ufc-fight-night-brady-vs-bonfim@ufc-kader
+DTSTAMP:20261217T105752Z
+SUMMARY:UFC Fight Night: Brady vs. Bonfim
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
-DESCRIPTION:Kämpfe:\nGabriel Bonfim vs. Sean Brady (Welterweight)\nPat Sab
+DESCRIPTION:Kämpfe:\nSean Brady vs. Gabriel Bonfim (Welterweight)\nPat Sab
  atini vs. Vinicius Oliveira (Featherweight)\nNeil Magny vs. Daniil Donchen
  ko (Welterweight)\nAzamat Bekoev vs. Eric McConico (Middleweight)\nYadier 
- del Valle vs. Ezra Elliott (Featherweight)\nTrent Miller vs. Nick Klein (M
- iddleweight)\nRamon Taveras vs. Roman Puga (Featherweight)\nJamall Emmers 
- vs. Ramiro Jiménez (Featherweight)\nAnna Melisano vs. Marina Spasić (Wom
- en's Strawweight)\nSmilla Sundell vs. Melissa Mullins (Women's Bantamweigh
- t)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_Fight_Ni
- ght%3A_Bonfim_vs._Brady
-URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Bonfim_vs._Brady
+ del Valle vs. Ezra Elliott (Featherweight)\nDamian Piwowarczyk vs. Felipe 
+ Franco (Light Heavyweight)\nTrent Miller vs. Nick Klein (Middleweight)\nRa
+ mon Taveras vs. Roman Puga (Featherweight)\nJamall Emmers vs. Ramiro Jimé
+ nez (Featherweight)\nAnna Melisano vs. Marina Spasić (Women's Strawweight
+ )\nSmilla Sundell vs. Melissa Mullins (Women's Bantamweight)\n\nUhrzeit fo
+ lgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Brady_vs.
+ _Bonfim
+URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Brady_vs._Bonfim
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -85,15 +86,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
- )\nBogdan Guskov vs. Robert Whittaker (Light Heavyweight)\nJonathan Micall
- ef vs. Sam Patterson (Welterweight)\nMarwan Rahiki vs. Yoo Joo-sang (Feath
- erweight)\nKaan Ofli vs. Joanderson Brito (Featherweight)\n\nUhrzeit folgt
- .\n\nQuelle: https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Salkilld_vs.
- _Saint_Denis
+ )\nBogdan Guskov vs. Robert Whittaker (Light Heavyweight)\nModestas Bukaus
+ kas vs. Jimmy Crute (Light Heavyweight)\nNina Nikolija Milošević vs. Jos
+ iane Nunes (Women's Bantamweight)\nBen Johnston vs. Preston LaGrange (Midd
+ leweight)\nJonathan Micallef vs. Sam Patterson (Welterweight)\nMarwan Rahi
+ ki vs. Yoo Joo-sang (Featherweight)\nKaan Ofli vs. Joanderson Brito (Feath
+ erweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_F
+ ight_Night%3A_Salkilld_vs._Saint_Denis
 URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Salkilld_vs._Saint_Den
  is
 DTSTART;VALUE=DATE:20270207
@@ -102,15 +105,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\nCody Garbrand
- t vs. Carlos Vera (Bantamweight)\nJovan Leka vs. Thomas Petersen (Heavywei
- ght)\nTaner Trembley vs. Manolo Zecchini (Featherweight)\nMitch Raposo vs.
-  Alex Perez (Flyweight)\nSean King III vs. Ollie Schmid (Featherweight)\nC
- ezary Oleksiejczuk vs. Ryan Loder (Middleweight)\n\nUhrzeit folgt.\n\nQuel
- le: https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
+ t vs. Carlos Vera (Bantamweight)\nManon Fiorot vs. Wang Cong (Women's Flyw
+ eight)\nJovan Leka vs. Thomas Petersen (Heavyweight)\nTaner Trembley vs. M
+ anolo Zecchini (Featherweight)\nMitch Raposo vs. Alex Perez (Flyweight)\nS
+ ean King III vs. Ollie Schmid (Featherweight)\nCezary Oleksiejczuk vs. Rya
+ n Loder (Middleweight)\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedia.o
+ rg/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
 URL:https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -118,12 +122,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC 337: Strickland vs. Imavov 2
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe:\nSean Strickland vs. Nassourdine Imavov (Middleweight\
- , Titelkampf)\nJorge Masvidal vs. Mike Perry (Welterweight)\n\nUhrzeit fol
- gt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_337
+ , Titelkampf)\nJorge Masvidal vs. Mike Perry (Welterweight)\nCaio Borralho
+  vs. Gregory Rodrigues (Middleweight)\nAnthony Wint vs. Allen Frye Jr. (He
+ avyweight)\nCharles Jourdain vs. Rob Font (Bantamweight)\nMaycee Barber vs
+ . Carli Judice (Women's Flyweight)\nRyan Gandra vs. Brunno Ferreira (Middl
+ eweight)\nJéssica Andrade vs. Valesca Machado (Women's Strawweight)\nLuis
+  Hernandez vs. Mickey Gall (Middleweight)\nBilly Quarantillo vs. Adam Livi
+ ngston (Lightweight)\nMike Davis vs. Richie Miranda (Lightweight)\n\nUhrze
+ it folgt.\n\nQuelle: https://en.wikipedia.org/wiki/UFC_337
 URL:https://en.wikipedia.org/wiki/UFC_337
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -131,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-300@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC Fight Night 300
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -142,8 +152,20 @@ DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-fight-night-302@ufc-kader
+DTSTAMP:20261217T105752Z
+SUMMARY:UFC Fight Night 302
+LOCATION:The O2 Arena\, London\, England
+DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
+ a.org/wiki/UFC_Fight_Night_302
+URL:https://en.wikipedia.org/wiki/UFC_Fight_Night_302
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-fight-night-303@ufc-kader
-DTSTAMP:20261216T151844Z
+DTSTAMP:20261217T105752Z
 SUMMARY:UFC Fight Night 303
 LOCATION:IG Arena\, Nagoya\, Japan
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi

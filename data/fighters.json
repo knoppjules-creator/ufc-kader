@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T15:18:44+00:00",
+ "stand": "2026-12-17T10:57:53+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -1867,7 +1867,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "7-1",
@@ -1875,14 +1876,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
-    "ort": "Las Vegas",
-    "gegner": "RJ Harris",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Anthony Wint",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -2190,6 +2191,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Anthony Wint (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Anthony Wint",
     "reichweite_cm": "Wikipedia (russisch): Уинт, Энтони",
     "kampfstil": "Wikipedia: Anthony Wint",
@@ -2212,14 +2214,14 @@
    "groesse_cm": 180,
    "nationalitaet": null,
    "siegesserie": 9,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Lucas Armand",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Allen Frye Jr.",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q60194753",
    "gewicht_kg": 104.8,
@@ -4435,7 +4437,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Damian Piwowarczyk",
     "datum": "2027-01-23"
@@ -4692,7 +4694,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "9-0",
@@ -4700,14 +4703,14 @@
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": 9,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 289",
-    "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-    "ort": "Las Vegas",
-    "gegner": "Sedriques Dumas",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Mickey Gall",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -5214,6 +5217,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Mickey Gall (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Mickey Gall",
     "reichweite_cm": "Wikipedia: Mickey Gall",
     "kampfstil": "Wikipedia (japanisch): ミッキー・ガル",
@@ -5225,14 +5229,14 @@
    "groesse_cm": 188,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 292",
-    "event_wiki": "UFC Fight Night: Moicano vs. Nolan",
-    "ort": "Las Vegas",
-    "gegner": "Zachary Reese",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Luis Hernandez",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q26879930",
    "gewicht_kg": 77.1,
@@ -5480,6 +5484,7 @@
     "nationalitaet": "Wikipedia: Ismail Naurdiev",
     "siegesserie": "Wikipedia: Ismail Naurdiev (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Ismail Naurdiev",
     "reichweite_cm": "Wikipedia: Ismail Naurdiev",
     "kampfstil": "Wikipedia: Ismail Naurdiev",
@@ -5516,14 +5521,14 @@
    "groesse_cm": 183,
    "nationalitaet": "Austrian, Moroccan (since 2024)",
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Marvin Vettori",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Cameron Rowston",
+    "datum": "2027-02-07"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q48869871",
    "gewicht_kg": 83.9,
@@ -7078,7 +7083,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Eric McConico",
     "datum": "2027-01-23"
@@ -7114,7 +7119,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Azamat Bekoev",
     "datum": "2027-01-23"
@@ -7150,7 +7155,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Trent Miller",
     "datum": "2027-01-23"
@@ -7401,7 +7406,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "15-4",
@@ -7409,14 +7415,14 @@
    "groesse_cm": 190,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 333",
-    "event_wiki": "UFC 333",
-    "ort": "Abu Dhabi",
-    "gegner": "Abusupiyan Magomedov",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 298",
+    "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "ort": "Sydney",
+    "gegner": "Ismail Naurdiev",
+    "datum": "2027-02-07"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7448,7 +7454,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Martin Kozák",
     "datum": "2027-01-23"
@@ -8284,7 +8290,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Daniil Donchenko",
     "datum": "2027-01-23"
@@ -9036,7 +9042,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Gabriel Bonfim",
     "datum": "2027-01-23"
@@ -9829,7 +9835,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Sean Brady",
     "datum": "2027-01-23"
@@ -10483,7 +10489,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Neil Magny",
     "datum": "2027-01-23"
@@ -10560,7 +10566,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "TBD",
     "datum": "2027-01-23"
@@ -12117,14 +12123,14 @@
    "groesse_cm": 180,
    "nationalitaet": null,
    "siegesserie": 3,
-   "letzter_kampf": {
-    "event": "UFC Freedom 250",
-    "event_wiki": "UFC Freedom 250",
-    "ort": "Washington",
-    "gegner": "Ilia Topuria",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Arman Tsarukyan",
+    "datum": null
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q15634226",
    "gewicht_kg": 70.3,
@@ -12592,14 +12598,14 @@
    "groesse_cm": 175,
    "nationalitaet": "Armenian , Russian",
    "siegesserie": 6,
-   "letzter_kampf": {
-    "event": "UFC 331",
-    "event_wiki": "UFC 331",
-    "ort": "Los Angeles",
-    "gegner": "Maurício Ruffy",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Justin Gaethje",
+    "datum": null
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q61996306",
    "gewicht_kg": 70.3,
@@ -12621,6 +12627,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Mike Davis (fighter) (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Mike Davis (fighter)",
     "reichweite_cm": "Wikipedia (russisch): Дэвис, Майк (боец)",
     "kampfstil": "Wikipedia: Mike Davis (fighter)",
@@ -12647,14 +12654,14 @@
    "groesse_cm": 183,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 282",
-    "event_wiki": "UFC Fight Night: Ankalaev vs. Guskov",
-    "ort": "Abu Dhabi",
-    "gegner": "Nurullo Aliev",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Richie Miranda",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q97186201",
    "gewicht_kg": 70.3,
@@ -15477,7 +15484,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "13-2",
@@ -15485,14 +15493,14 @@
    "groesse_cm": 173,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 284",
-    "event_wiki": "UFC Fight Night: Gamrot vs. Salkilld",
-    "ort": "Las Vegas",
-    "gegner": "Manoel Sousa",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Mike Davis",
+    "datum": "2027-02-20"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -16805,7 +16813,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Ramiro Jimenez",
     "datum": "2027-01-23"
@@ -16958,7 +16966,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Vinicius Oliveira",
     "datum": "2027-01-23"
@@ -17696,7 +17704,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Roman Puga",
     "datum": "2027-01-23"
@@ -17811,7 +17819,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Pat Sabatini",
     "datum": "2027-01-23"
@@ -18307,7 +18315,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Ezra Elliott",
     "datum": "2027-01-23"
@@ -19257,7 +19265,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Yadier del Valle",
     "datum": "2027-01-23"
@@ -22942,7 +22950,7 @@
    "geburtsdatum": "1990-04-16",
    "groesse_cm": 165,
    "nationalitaet": "Brazilian",
-   "siegesserie": 0,
+   "siegesserie": 1,
    "letzter_kampf": {
     "event": "UFC 331",
     "event_wiki": "UFC 331",
@@ -25516,7 +25524,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Smilla Sundell",
     "datum": "2027-01-23"
@@ -26226,6 +26234,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Maycee Barber",
     "reichweite_cm": "Wikipedia (russisch): Барбер, Мэйси",
     "kampfstil": "Wikipedia: Maycee Barber",
@@ -26249,8 +26259,14 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(November 5, 2026) – Undisclosed reasons – Out of UFC 335 (Las Vegas) – Carli Judice",
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Carli Judice",
+    "datum": "2027-02-20"
+   },
+   "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q58454724",
    "gewicht_kg": 56.7,
    "reichweite_cm": 165,
@@ -27008,7 +27024,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "7-2",
@@ -27017,8 +27035,14 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
-   "status": "(November 5, 2026) – Undisclosed reasons – Out of UFC 335 (Las Vegas) – Maycee Barber",
+   "naechster_kampf": {
+    "event": "UFC 337",
+    "event_wiki": "UFC 337",
+    "ort": "Orlando",
+    "gegner": "Maycee Barber",
+    "datum": "2027-02-20"
+   },
+   "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -27207,7 +27231,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Anna Melisano",
     "datum": "2027-01-23"
@@ -29105,7 +29129,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 297",
-    "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
     "ort": "Las Vegas",
     "gegner": "Anna Melisano",
     "datum": "2027-01-23"
@@ -30019,7 +30043,12 @@
       "gegner": "Oumar Sy",
       "gegner_artikel": null
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 298",
+      "event_wiki": "UFC Fight Night: Salkilld vs. Saint Denis",
+      "gegner": "Jimmy Crute",
+      "gegner_artikel": "Jimmy Crute"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -30538,7 +30567,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 297",
-      "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+      "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
       "gegner": "Gabriel Bonfim",
       "gegner_artikel": "Gabriel Bonfim"
      },
@@ -30564,7 +30593,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 297",
-      "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+      "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
       "gegner": "Sean Brady",
       "gegner_artikel": "Sean Brady (fighter)"
      },
@@ -30789,7 +30818,7 @@
       "gegner_artikel": "Ilia Topuria"
      },
      "naechster_kampf": null,
-     "hinweis": null,
+     "hinweis": "UFC 338",
      "bewegung": null
     },
     {
@@ -30848,7 +30877,7 @@
       "gegner_artikel": "Maurício Ruffy"
      },
      "naechster_kampf": null,
-     "hinweis": null,
+     "hinweis": "UFC 338",
      "bewegung": {
       "art": "ab",
       "plaetze": 1
@@ -31313,7 +31342,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 297",
-      "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+      "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
       "gegner": "Vinicius Oliveira",
       "gegner_artikel": "Vinicius Oliveira"
      },
@@ -31433,7 +31462,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 297",
-      "event_wiki": "UFC Fight Night: Bonfim vs. Brady",
+      "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
       "gegner": "Ramiro Jimenez",
       "gegner_artikel": null
      },
@@ -35506,7 +35535,7 @@
      "b": "Steve Garcia",
      "b_artikel": "Steve Garcia",
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35516,17 +35545,7 @@
      "b": "Roberto Soldić",
      "b_artikel": "Roberto Soldić",
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Welterweight",
-     "a": "Geoff Neal",
-     "a_artikel": "Geoff Neal",
-     "b": "Chris Curtis",
-     "b_artikel": "Chris Curtis (fighter)",
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35536,47 +35555,17 @@
      "b": "Ignacio Bahamondes",
      "b_artikel": "Ignacio Bahamondes",
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Ryan Spann",
-     "a_artikel": "Ryan Spann",
-     "b": "Louie Sutherland",
-     "b_artikel": null,
+     "gewichtsklasse": "Welterweight",
+     "a": "Geoff Neal",
+     "a_artikel": "Geoff Neal",
+     "b": "Chris Curtis",
+     "b_artikel": "Chris Curtis (fighter)",
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Kennedy Nzechukwu",
-     "a_artikel": "Kennedy Nzechukwu",
-     "b": "Elisha Ellison",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Middleweight",
-     "a": "Gilbert Urbina",
-     "a_artikel": null,
-     "b": "Robert Valentin",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Flyweight",
-     "a": "Alden Coria",
-     "a_artikel": null,
-     "b": "Michael Aljarouj",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35586,7 +35575,7 @@
      "b": "MarQuel Mederos",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35596,17 +35585,7 @@
      "b": "Piero Guaylupo",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
-     "hinweis": null
-    },
-    {
-     "gewichtsklasse": "Bantamweight",
-     "a": "John Garza",
-     "a_artikel": null,
-     "b": "Toshiomi Kazama",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Main card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35616,7 +35595,47 @@
      "b": "Gökhan Saricam",
      "b_artikel": null,
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Gilbert Urbina",
+     "a_artikel": null,
+     "b": "Robert Valentin",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Heavyweight",
+     "a": "Ryan Spann",
+     "a_artikel": "Ryan Spann",
+     "b": "Louie Sutherland",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Flyweight",
+     "a": "Alden Coria",
+     "a_artikel": null,
+     "b": "Michael Aljarouj",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Heavyweight",
+     "a": "Kennedy Nzechukwu",
+     "a_artikel": "Kennedy Nzechukwu",
+     "b": "Elisha Ellison",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
      "hinweis": null
     },
     {
@@ -35626,7 +35645,17 @@
      "b": "Karolina Kowalkiewicz",
      "b_artikel": "Karolina Kowalkiewicz",
      "titelkampf": false,
-     "karte": "Fight card (Paramount+)",
+     "karte": "Preliminary card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Bantamweight",
+     "a": "John Garza",
+     "a_artikel": null,
+     "b": "Toshiomi Kazama",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Preliminary card (Paramount+)",
      "hinweis": null
     }
    ],
@@ -35635,19 +35664,19 @@
    "ics": null
   },
   {
-   "name": "UFC Fight Night: Bonfim vs. Brady",
-   "artikel": "UFC Fight Night: Bonfim vs. Brady",
+   "name": "UFC Fight Night: Brady vs. Bonfim",
+   "artikel": "UFC Fight Night: Brady vs. Bonfim",
    "datum": "2027-01-23",
    "halle": "Meta Apex",
    "ort": "Las Vegas, Nevada, U.S.",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Bonfim_vs._Brady",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Brady_vs._Bonfim",
    "kaempfe": [
     {
      "gewichtsklasse": "Welterweight",
-     "a": "Gabriel Bonfim",
-     "a_artikel": "Gabriel Bonfim",
-     "b": "Sean Brady",
-     "b_artikel": "Sean Brady (fighter)",
+     "a": "Sean Brady",
+     "a_artikel": "Sean Brady (fighter)",
+     "b": "Gabriel Bonfim",
+     "b_artikel": "Gabriel Bonfim",
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
@@ -35687,6 +35716,16 @@
      "a": "Yadier del Valle",
      "a_artikel": null,
      "b": "Ezra Elliott",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Light Heavyweight",
+     "a": "Damian Piwowarczyk",
+     "a_artikel": "Damian Piwowarczyk",
+     "b": "Felipe Franco",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
@@ -35879,6 +35918,36 @@
      "hinweis": null
     },
     {
+     "gewichtsklasse": "Light Heavyweight",
+     "a": "Modestas Bukauskas",
+     "a_artikel": "Modestas Bukauskas",
+     "b": "Jimmy Crute",
+     "b_artikel": "Jimmy Crute",
+     "titelkampf": false,
+     "karte": "Main card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Bantamweight",
+     "a": "Nina Nikolija Milošević",
+     "a_artikel": null,
+     "b": "Josiane Nunes",
+     "b_artikel": "Josiane Nunes",
+     "titelkampf": false,
+     "karte": "Main card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Ben Johnston",
+     "a_artikel": null,
+     "b": "Preston LaGrange",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Main card (Paramount+)",
+     "hinweis": null
+    },
+    {
      "gewichtsklasse": "Welterweight",
      "a": "Jonathan Micallef",
      "a_artikel": null,
@@ -35937,6 +36006,16 @@
      "a_artikel": "Cody Garbrandt",
      "b": "Carlos Vera",
      "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Flyweight",
+     "a": "Manon Fiorot",
+     "a_artikel": "Manon Fiorot",
+     "b": "Wang Cong",
+     "b_artikel": "Wang Cong",
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
@@ -36023,6 +36102,96 @@
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Caio Borralho",
+     "a_artikel": "Caio Borralho",
+     "b": "Gregory Rodrigues",
+     "b_artikel": "Gregory Rodrigues",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Heavyweight",
+     "a": "Anthony Wint",
+     "a_artikel": "Anthony Wint",
+     "b": "Allen Frye Jr.",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Bantamweight",
+     "a": "Charles Jourdain",
+     "a_artikel": "Charles Jourdain",
+     "b": "Rob Font",
+     "b_artikel": "Rob Font",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Flyweight",
+     "a": "Maycee Barber",
+     "a_artikel": "Maycee Barber",
+     "b": "Carli Judice",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Ryan Gandra",
+     "a_artikel": null,
+     "b": "Brunno Ferreira",
+     "b_artikel": "Brunno Ferreira",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Women's Strawweight",
+     "a": "Jéssica Andrade",
+     "a_artikel": "Jéssica Andrade",
+     "b": "Valesca Machado",
+     "b_artikel": "Valesca Machado",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Middleweight",
+     "a": "Luis Hernandez",
+     "a_artikel": null,
+     "b": "Mickey Gall",
+     "b_artikel": "Mickey Gall",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Lightweight",
+     "a": "Billy Quarantillo",
+     "a_artikel": "Billy Quarantillo",
+     "b": "Adam Livingston",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    },
+    {
+     "gewichtsklasse": "Lightweight",
+     "a": "Mike Davis",
+     "a_artikel": "Mike Davis (fighter)",
+     "b": "Richie Miranda",
+     "b_artikel": null,
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
     }
    ],
    "hauptkarte_utc": null,
@@ -36036,6 +36205,18 @@
    "halle": "Meta Apex",
    "ort": "Las Vegas, Nevada, U.S.",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "kaempfe": [],
+   "hauptkarte_utc": null,
+   "hauptkarte_quelle": null,
+   "ics": null
+  },
+  {
+   "name": "UFC Fight Night 302",
+   "artikel": "UFC Fight Night 302",
+   "datum": "2027-03-20",
+   "halle": "The O2 Arena",
+   "ort": "London, England",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
    "kaempfe": [],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,
