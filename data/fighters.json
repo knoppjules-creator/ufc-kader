@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T10:57:53+00:00",
+ "stand": "2026-12-18T10:31:56+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -22950,7 +22950,7 @@
    "geburtsdatum": "1990-04-16",
    "groesse_cm": 165,
    "nationalitaet": "Brazilian",
-   "siegesserie": 1,
+   "siegesserie": 0,
    "letzter_kampf": {
     "event": "UFC 331",
     "event_wiki": "UFC 331",
@@ -24118,7 +24118,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "gewicht_kg": "Wikipedia (japanisch): 鶴屋怜",
     "reichweite_cm": "Wikipedia (russisch): Цуруя, Рэй",
     "kampfstil": "Wikipedia (russisch): Цуруя, Рэй",
     "geburtsort": "Wikipedia (russisch): Цуруя, Рэй"
@@ -24139,7 +24138,7 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q105259207",
-   "gewicht_kg": 56.7,
+   "gewicht_kg": null,
    "reichweite_cm": 173,
    "kampfstil": "Wrestling, Brazilian jiu-jitsu",
    "geburtsort": "Matsudo"
