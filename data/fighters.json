@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T10:31:56+00:00",
+ "stand": "2026-12-19T10:02:45+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -2277,7 +2277,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "6-1",
@@ -2285,14 +2286,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 332",
-    "event_wiki": "UFC 332",
-    "ort": "Salt Lake City",
-    "gegner": "Anthony Wint",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night 300",
+    "ort": "Las Vegas",
+    "gegner": "Adama Diop",
+    "datum": "2027-02-27"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -30822,6 +30823,69 @@
     },
     {
      "rang": "1",
+     "land_iso": "GEO",
+     "name": "Ilia Topuria",
+     "artikel": "Ilia Topuria",
+     "bilanz": "17-1",
+     "serie": 0,
+     "letzter_kampf": {
+      "ergebnis": "Loss",
+      "event": "UFC Freedom 250",
+      "event_wiki": "UFC Freedom 250",
+      "gegner": "Justin Gaethje",
+      "gegner_artikel": "Justin Gaethje"
+     },
+     "naechster_kampf": null,
+     "hinweis": "(June 14, 2026) – Broken orbital",
+     "bewegung": {
+      "art": "gleich",
+      "plaetze": 0
+     }
+    },
+    {
+     "rang": "2",
+     "land_iso": "ARM",
+     "name": "Arman Tsarukyan",
+     "artikel": "Arman Tsarukyan",
+     "bilanz": "24-3",
+     "serie": 6,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC 331",
+      "event_wiki": "UFC 331",
+      "gegner": "Maurício Ruffy",
+      "gegner_artikel": "Maurício Ruffy"
+     },
+     "naechster_kampf": null,
+     "hinweis": "UFC 338",
+     "bewegung": {
+      "art": "gleich",
+      "plaetze": 0
+     }
+    },
+    {
+     "rang": "3",
+     "land_iso": "USA",
+     "name": "Max Holloway",
+     "artikel": "Max Holloway",
+     "bilanz": "28-9",
+     "serie": 1,
+     "letzter_kampf": {
+      "ergebnis": "Win",
+      "event": "UFC 329",
+      "event_wiki": "UFC 329",
+      "gegner": "Conor McGregor",
+      "gegner_artikel": "Conor McGregor"
+     },
+     "naechster_kampf": null,
+     "hinweis": null,
+     "bewegung": {
+      "art": "auf",
+      "plaetze": 1
+     }
+    },
+    {
+     "rang": "4",
      "land_iso": "BRA",
      "name": "Diego Lopes",
      "artikel": "Diego Lopes (fighter)",
@@ -30838,69 +30902,6 @@
      "hinweis": null,
      "bewegung": {
       "art": "neu"
-     }
-    },
-    {
-     "rang": "2",
-     "land_iso": "GEO",
-     "name": "Ilia Topuria",
-     "artikel": "Ilia Topuria",
-     "bilanz": "17-1",
-     "serie": 0,
-     "letzter_kampf": {
-      "ergebnis": "Loss",
-      "event": "UFC Freedom 250",
-      "event_wiki": "UFC Freedom 250",
-      "gegner": "Justin Gaethje",
-      "gegner_artikel": "Justin Gaethje"
-     },
-     "naechster_kampf": null,
-     "hinweis": "(June 14, 2026) – Broken orbital",
-     "bewegung": {
-      "art": "ab",
-      "plaetze": 1
-     }
-    },
-    {
-     "rang": "3",
-     "land_iso": "ARM",
-     "name": "Arman Tsarukyan",
-     "artikel": "Arman Tsarukyan",
-     "bilanz": "24-3",
-     "serie": 6,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 331",
-      "event_wiki": "UFC 331",
-      "gegner": "Maurício Ruffy",
-      "gegner_artikel": "Maurício Ruffy"
-     },
-     "naechster_kampf": null,
-     "hinweis": "UFC 338",
-     "bewegung": {
-      "art": "ab",
-      "plaetze": 1
-     }
-    },
-    {
-     "rang": "4",
-     "land_iso": "USA",
-     "name": "Max Holloway",
-     "artikel": "Max Holloway",
-     "bilanz": "28-9",
-     "serie": 1,
-     "letzter_kampf": {
-      "ergebnis": "Win",
-      "event": "UFC 329",
-      "event_wiki": "UFC 329",
-      "gegner": "Conor McGregor",
-      "gegner_artikel": "Conor McGregor"
-     },
-     "naechster_kampf": null,
-     "hinweis": null,
-     "bewegung": {
-      "art": "gleich",
-      "plaetze": 0
      }
     },
     {
@@ -32785,8 +32786,13 @@
       "gegner": "Alexa Grasso",
       "gegner_artikel": "Alexa Grasso"
      },
-     "naechster_kampf": null,
-     "hinweis": "(November 6, 2026) – Undisclosed withdrawal",
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Carli Judice",
+      "gegner_artikel": null
+     },
+     "hinweis": null,
      "bewegung": {
       "art": "gleich",
       "plaetze": 0
@@ -32916,7 +32922,12 @@
       "gegner": "Jeisla Chaves",
       "gegner_artikel": null
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC 337",
+      "event_wiki": "UFC 337",
+      "gegner": "Maycee Barber",
+      "gegner_artikel": "Maycee Barber"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -33113,7 +33124,12 @@
       "gegner": "Amanda Lemos",
       "gegner_artikel": "Amanda Lemos"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night 300",
+      "gegner": "Loopy Godínez",
+      "gegner_artikel": "Loopy Godínez"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
@@ -33134,7 +33150,12 @@
       "gegner": "Ketlen Souza",
       "gegner_artikel": "Ketlen Souza"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night 300",
+      "gegner": "Alexia Thainara",
+      "gegner_artikel": null
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
