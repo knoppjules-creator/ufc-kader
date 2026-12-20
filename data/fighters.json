@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T10:02:45+00:00",
+ "stand": "2026-12-20T10:05:51+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -5025,16 +5025,6 @@
       "wert": "1984-03-16",
       "quelle": "Wikipedia: Jared Cannonier"
      }
-    ],
-    "groesse_cm": [
-     {
-      "wert": 180,
-      "quelle": "Wikipedia: List of current UFC fighters"
-     },
-     {
-      "wert": 183,
-      "quelle": "Wikipedia: Jared Cannonier"
-     }
     ]
    },
    "bilanz": "18-11",
@@ -5072,6 +5062,7 @@
     "nationalitaet": "Wikipedia: Vicente Luque",
     "siegesserie": "Wikipedia: Vicente Luque (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Vicente Luque",
     "reichweite_cm": "Wikipedia: Vicente Luque",
     "kampfstil": "Wikipedia (russisch): Луке, Висенте",
@@ -5098,14 +5089,14 @@
    "groesse_cm": 180,
    "nationalitaet": "United States , Brazil",
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 330",
-    "event_wiki": "UFC 330",
-    "ort": "Philadelphia",
-    "gegner": "Tresean Gore",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Michał Oleksiejczuk",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q24053947",
    "gewicht_kg": 83.9,
@@ -5314,6 +5305,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Michał Oleksiejczuk (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Michał Oleksiejczuk",
     "reichweite_cm": "Wikipedia: Michał Oleksiejczuk",
     "geburtsort": "Wikipedia: Michał Oleksiejczuk"
@@ -5335,14 +5327,14 @@
    "groesse_cm": 183,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 280",
-    "event_wiki": "UFC Fight Night: Fiziev vs. Torres",
-    "ort": "Baku",
-    "gegner": "Abusupiyan Magomedov",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 299",
+    "event_wiki": "UFC Fight Night: Pyfer vs. Nickal",
+    "ort": "Cleveland",
+    "gegner": "Vicente Luque",
+    "datum": "2027-02-13"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q65618791",
    "gewicht_kg": 83.9,
@@ -7341,6 +7333,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jackson McVey (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Jackson McVey",
     "reichweite_cm": "Wikipedia: Jackson McVey",
     "geburtsort": "Wikipedia: Jackson McVey"
@@ -7351,14 +7344,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 285",
-    "event_wiki": "UFC Fight Night: Hernandez vs. Rodrigues",
-    "ort": "Sacramento",
-    "gegner": "Wesley Schultz",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 296",
+    "event_wiki": "UFC Fight Night: Rodríguez vs. Garcia",
+    "ort": "Dallas",
+    "gegner": "Douglas da Lapa",
+    "datum": "2027-01-16"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q140521045",
    "gewicht_kg": 83.9,
@@ -13329,26 +13322,6 @@
     "geburtsort": "Wikipedia: Michael Chandler"
    },
    "konflikte": {
-    "groesse_cm": [
-     {
-      "wert": 173,
-      "quelle": "Wikipedia: List of current UFC fighters"
-     },
-     {
-      "wert": 175,
-      "quelle": "Wikipedia: Michael Chandler"
-     }
-    ],
-    "gewicht_kg": [
-     {
-      "wert": 70.3,
-      "quelle": "Wikipedia: Michael Chandler"
-     },
-     {
-      "wert": 71.0,
-      "quelle": "Wikipedia (portugiesisch): Michael Chandler"
-     }
-    ],
     "kampfstil": [
      {
       "wert": "Collegiate Wrestling",
@@ -13393,7 +13366,7 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q614630",
-   "gewicht_kg": 70.3,
+   "gewicht_kg": 70.8,
    "reichweite_cm": 180,
    "kampfstil": "Collegiate Wrestling",
    "geburtsort": "High Ridge, Missouri, U.S."

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ufc-fight-night-rodriguez-vs-garcia@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night: Rodríguez vs. Garcia
 LOCATION:American Airlines Center\, Dallas\, Texas\, U.S.
 DESCRIPTION:Kämpfe:\nYair Rodríguez vs. Steve Garcia (Featherweight)\nDan
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-brady-vs-bonfim@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night: Brady vs. Bonfim
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe:\nSean Brady vs. Gabriel Bonfim (Welterweight)\nPat Sab
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC 336: Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Ontario\, Canada
 DESCRIPTION:Kämpfe:\nJoshua Van vs. Manel Kape (Flyweight\, Titelkampf)\nC
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-salkilld-vs-saint-denis@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
 LOCATION:Afterpay Arena\, Sydney\, Australia
 DESCRIPTION:Kämpfe:\nQuillan Salkilld vs. Benoît Saint Denis (Lightweight
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-pyfer-vs-nickal@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night: Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, Ohio\, U.S.
 DESCRIPTION:Kämpfe:\nJoe Pyfer vs. Bo Nickal (Middleweight)\nCody Garbrand
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC 337: Strickland vs. Imavov 2
 LOCATION:Kia Center\, Orlando\, Florida\, U.S.
 DESCRIPTION:Kämpfe:\nSean Strickland vs. Nassourdine Imavov (Middleweight\
@@ -141,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-300@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night 300
 LOCATION:Meta Apex\, Las Vegas\, Nevada\, U.S.
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-302@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night 302
 LOCATION:The O2 Arena\, London\, England
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
@@ -165,7 +165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-303@ufc-kader
-DTSTAMP:20261219T100245Z
+DTSTAMP:20261220T100551Z
 SUMMARY:UFC Fight Night 303
 LOCATION:IG Arena\, Nagoya\, Japan
 DESCRIPTION:Kämpfe folgen\n\nUhrzeit folgt.\n\nQuelle: https://en.wikipedi
