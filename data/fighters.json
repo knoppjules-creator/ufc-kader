@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T10:05:51+00:00",
+ "stand": "2026-12-21T11:44:29+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -5860,7 +5860,6 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "nationalitaet": "Wikipedia: Nassourdine Imavov",
     "siegesserie": "Wikipedia: Nassourdine Imavov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "kampfdatum": "Wikipedia: List of UFC events",
@@ -5888,7 +5887,7 @@
    "bilanz": "17-4 (1 NC)",
    "geburtsdatum": "1995-03-01",
    "groesse_cm": 190,
-   "nationalitaet": "Russian, French",
+   "nationalitaet": null,
    "siegesserie": 5,
    "letzter_kampf": null,
    "naechster_kampf": {
@@ -35507,6 +35506,16 @@
    "name": "Brian Ortega",
    "artikel": "Brian Ortega",
    "gewichtsklasse": "Featherweight",
+   "grund": "Karriereende",
+   "grund_original": "Retired",
+   "kategorie": "Karriereende"
+  },
+  {
+   "datum": "2026-12-07",
+   "land_iso": "USA",
+   "name": "Macy Chiasson",
+   "artikel": "Macy Chiasson",
+   "gewichtsklasse": "Women's Bantamweight",
    "grund": "Karriereende",
    "grund_original": "Retired",
    "kategorie": "Karriereende"
