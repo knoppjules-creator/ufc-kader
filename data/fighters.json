@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T11:18:22+00:00",
+ "stand": "2026-12-23T11:23:06+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -196,25 +196,11 @@
    "konflikte": {
     "gewicht_kg": [
      {
-      "wert": 118.4,
+      "wert": 116.6,
       "quelle": "Wikipedia: Alexander Volkov (fighter)"
      },
      {
       "wert": 119.0,
-      "quelle": "Wikipedia (portugiesisch): Alexander Volkov (lutador)"
-     }
-    ],
-    "reichweite_cm": [
-     {
-      "wert": 208,
-      "quelle": "Wikipedia: Alexander Volkov (fighter)"
-     },
-     {
-      "wert": 203,
-      "quelle": "Wikipedia (russisch): Волков, Александр Евгеньевич"
-     },
-     {
-      "wert": 203,
       "quelle": "Wikipedia (portugiesisch): Alexander Volkov (lutador)"
      }
     ]
@@ -234,8 +220,8 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q4123254",
-   "gewicht_kg": 118.4,
-   "reichweite_cm": 208,
+   "gewicht_kg": 116.6,
+   "reichweite_cm": 203,
    "kampfstil": "Ashihara kaikan, Boxing, Kickboxing, Brazilian jiu-jitsu",
    "geburtsort": "Moscow, Russian SFSR, Soviet Union"
   },
@@ -12571,7 +12557,7 @@
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Arman Tsarukyan",
     "reichweite_cm": "Wikipedia: Arman Tsarukyan",
-    "kampfstil": "Wikipedia: Arman Tsarukyan",
+    "kampfstil": "Wikipedia (russisch): Царукян, Арман Наирович",
     "geburtsort": "Wikipedia: Arman Tsarukyan"
    },
    "konflikte": {
@@ -12586,10 +12572,6 @@
      }
     ],
     "kampfstil": [
-     {
-      "wert": "Freestyle wrestling, Submission grappling",
-      "quelle": "Wikipedia: Arman Tsarukyan"
-     },
      {
       "wert": "Freestyle wrestling, Grappling, Brazilian jiu-jitsu, Pankration",
       "quelle": "Wikipedia (russisch): Царукян, Арман Наирович"
@@ -12617,7 +12599,7 @@
    "wikidata": "https://www.wikidata.org/wiki/Q61996306",
    "gewicht_kg": 70.3,
    "reichweite_cm": 184,
-   "kampfstil": "Freestyle wrestling, Submission grappling",
+   "kampfstil": "Freestyle wrestling, Grappling, Brazilian jiu-jitsu, Pankration",
    "geburtsort": "Akhalkalaki, Samtskhe–Javakheti, Georgia"
   },
   {
