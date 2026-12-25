@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T11:22:07+00:00",
+ "stand": "2026-12-25T11:31:08+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -14353,7 +14353,8 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "geburtsort": "Wikidata: Q142983897"
    },
    "konflikte": {},
    "bilanz": "9-3",
@@ -14364,11 +14365,11 @@
    "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q142983897",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "geburtsort": "New York City"
   },
   {
    "name": "Kauê Fernandes",
