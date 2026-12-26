@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T11:31:08+00:00",
+ "stand": "2026-12-26T10:58:52+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -6014,9 +6014,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "8-4",
@@ -6025,14 +6023,8 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": {
-    "event": "UFC Fight Night 296",
-    "event_wiki": "UFC Fight Night: Rodríguez vs. Garcia",
-    "ort": "Dallas",
-    "gegner": "Robert Valentin",
-    "datum": "2027-01-16"
-   },
-   "status": null,
+   "naechster_kampf": null,
+   "status": "(December 25, 2026) – Shoulder and Neck Injury – Out of UFC Fight Night 296 (Dallas) – Robert Valentin",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
@@ -6884,7 +6876,7 @@
     "event": "UFC Fight Night 296",
     "event_wiki": "UFC Fight Night: Rodríguez vs. Garcia",
     "ort": "Dallas",
-    "gegner": "Gilbert Urbina",
+    "gegner": "TBD",
     "datum": "2027-01-16"
    },
    "status": null,
@@ -9916,7 +9908,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "9-4",
@@ -9924,14 +9917,14 @@
    "groesse_cm": 175,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 301",
+    "event_wiki": "UFC Fight Night 301",
     "ort": "Las Vegas",
-    "gegner": "José Henrique Souza",
-    "ergebnis": "Loss"
+    "gegner": "Jaden Ortega",
+    "datum": "2027-03-06"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -16809,6 +16802,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Kai Kamaka III (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Kai Kamaka III",
     "reichweite_cm": "Wikipedia: Kai Kamaka III",
     "kampfstil": "Wikipedia: Kai Kamaka III",
@@ -16834,10 +16828,10 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 301",
-    "event_wiki": null,
+    "event_wiki": "UFC Fight Night 301",
     "ort": "Las Vegas",
     "gegner": "Tom Pagliarulo",
-    "datum": null
+    "datum": "2027-03-06"
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q106684765",
@@ -24562,6 +24556,8 @@
     "siegesserie": "Wikipedia: Bilal Hasan (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Bilal Hasan",
+    "reichweite_cm": "Wikipedia (russisch): Хасан, Билал",
+    "kampfstil": "Wikipedia (russisch): Хасан, Билал",
     "geburtsort": "Wikipedia: Bilal Hasan"
    },
    "konflikte": {},
@@ -24581,8 +24577,8 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q141683054",
    "gewicht_kg": 56.7,
-   "reichweite_cm": null,
-   "kampfstil": null,
+   "reichweite_cm": 178,
+   "kampfstil": "Taekwondo, Muay Thai",
    "geburtsort": "Honolulu, Hawaii, U.S."
   },
   {
@@ -27861,6 +27857,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Amanda Ribas",
     "reichweite_cm": "Wikipedia: Amanda Ribas",
     "kampfstil": "Wikipedia (spanisch): Amanda Ribas",
@@ -27914,10 +27911,10 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 301",
-    "event_wiki": null,
+    "event_wiki": "UFC Fight Night 301",
     "ort": "Las Vegas",
     "gegner": "Jaqueline Amorim",
-    "datum": null
+    "datum": "2027-03-06"
    },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q85868632",
@@ -28507,7 +28504,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "11-2",
@@ -28518,10 +28516,10 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 301",
-    "event_wiki": null,
+    "event_wiki": "UFC Fight Night 301",
     "ort": "Las Vegas",
     "gegner": "Amanda Ribas",
-    "datum": null
+    "datum": "2027-03-06"
    },
    "status": null,
    "gewicht_kg": null,
@@ -35598,16 +35596,6 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Middleweight",
-     "a": "Gilbert Urbina",
-     "a_artikel": null,
-     "b": "Robert Valentin",
-     "b_artikel": null,
-     "titelkampf": false,
-     "karte": "Preliminary card (Paramount+)",
-     "hinweis": null
-    },
-    {
      "gewichtsklasse": "Heavyweight",
      "a": "Ryan Spann",
      "a_artikel": "Ryan Spann",
@@ -36204,6 +36192,18 @@
    "halle": "Meta Apex",
    "ort": "Las Vegas, Nevada, U.S.",
    "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "kaempfe": [],
+   "hauptkarte_utc": null,
+   "hauptkarte_quelle": null,
+   "ics": null
+  },
+  {
+   "name": "UFC Fight Night 301",
+   "artikel": "UFC Fight Night 301",
+   "datum": "2027-03-06",
+   "halle": "Meta Apex",
+   "ort": "Las Vegas, Nevada, U.S.",
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_301",
    "kaempfe": [],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,
