@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T11:06:59+00:00",
+ "stand": "2026-12-28T13:00:48+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -78,6 +78,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Curtis Blaydes (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Curtis Blaydes",
     "reichweite_cm": "Wikipedia: Curtis Blaydes",
     "kampfstil": "Wikipedia (russisch): Блейдс, Кёртис",
@@ -118,14 +119,14 @@
    "groesse_cm": 193,
    "nationalitaet": null,
    "siegesserie": 1,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 288",
-    "event_wiki": "UFC Fight Night: Silva vs. Delgado",
-    "ort": "Glendale",
-    "gegner": "Waldo Cortes-Acosta",
-    "ergebnis": "Win"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 297",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
+    "ort": "Las Vegas",
+    "gegner": "Tyrell Fortune",
+    "datum": "2027-01-23"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q28709155",
    "gewicht_kg": 118.4,
@@ -1941,6 +1942,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Tyrell Fortune (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Tyrell Fortune",
     "reichweite_cm": "Wikipedia: Tyrell Fortune",
     "geburtsort": "Wikipedia: Tyrell Fortune"
@@ -1951,14 +1953,14 @@
    "groesse_cm": 188,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 282",
-    "event_wiki": "UFC Fight Night: Ankalaev vs. Guskov",
-    "ort": "Abu Dhabi",
-    "gegner": "Rizvan Kuniev",
-    "ergebnis": "Loss"
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 297",
+    "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
+    "ort": "Las Vegas",
+    "gegner": "Curtis Blaydes",
+    "datum": "2027-01-23"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q30231735",
    "gewicht_kg": 113.4,
@@ -3073,7 +3075,7 @@
     ],
     "reichweite_cm": [
      {
-      "wert": 188,
+      "wert": 196,
       "quelle": "Wikipedia: Jimmy Crute"
      },
      {
@@ -3112,7 +3114,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q61483392",
    "gewicht_kg": 93.0,
-   "reichweite_cm": 188,
+   "reichweite_cm": 196,
    "kampfstil": "Brazilian jiu-jitsu",
    "geburtsort": "Singleton, New South Wales, Australia"
   },
@@ -5599,7 +5601,26 @@
     "kampfstil": "Wikipedia: Rodolfo Vieira",
     "geburtsort": "Wikipedia: Rodolfo Vieira"
    },
-   "konflikte": {},
+   "konflikte": {
+    "reichweite_cm": [
+     {
+      "wert": 194,
+      "quelle": "Wikipedia: Rodolfo Vieira"
+     },
+     {
+      "wert": 185,
+      "quelle": "Wikipedia (russisch): Виейра, Родолфу"
+     },
+     {
+      "wert": 185,
+      "quelle": "Wikipedia (japanisch): ホドウフォ・ヴィエイラ"
+     },
+     {
+      "wert": 185,
+      "quelle": "Wikipedia (portugiesisch): Rodolfo Vieira"
+     }
+    ]
+   },
    "bilanz": "12-5",
    "geburtsdatum": "1989-09-25",
    "groesse_cm": 180,
@@ -5616,7 +5637,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7357207",
    "gewicht_kg": 83.9,
-   "reichweite_cm": 185,
+   "reichweite_cm": 194,
    "kampfstil": "Brazilian Jiu-Jitsu",
    "geburtsort": "Rio de Janeiro, Brazil"
   },
@@ -6899,7 +6920,8 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "kampfdatum": "Wikipedia: List of UFC events"
+    "kampfdatum": "Wikipedia: List of UFC events",
+    "geburtsort": "Wikidata: Q143202715"
    },
    "konflikte": {},
    "bilanz": "7-3",
@@ -6916,11 +6938,11 @@
     "datum": "2027-02-13"
    },
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q143202715",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "geburtsort": "Roseville"
   },
   {
    "name": "Mansur Abdul-Malik",
@@ -13475,7 +13497,7 @@
    "konflikte": {
     "reichweite_cm": [
      {
-      "wert": 185,
+      "wert": 236,
       "quelle": "Wikipedia: Terrance McKinney"
      },
      {
@@ -13500,7 +13522,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q111219354",
    "gewicht_kg": 70.3,
-   "reichweite_cm": 185,
+   "reichweite_cm": 236,
    "kampfstil": "Boxing, Brazilian jiu-jitsu, Freestyle wrestling, Greco-Roman wrestling",
    "geburtsort": "Spokane, Washington, U.S."
   },
@@ -14157,7 +14179,7 @@
    "konflikte": {
     "reichweite_cm": [
      {
-      "wert": 175,
+      "wert": 157,
       "quelle": "Wikipedia: Esteban Ribovics"
      },
      {
@@ -14182,7 +14204,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125906881",
    "gewicht_kg": 70.3,
-   "reichweite_cm": 175,
+   "reichweite_cm": 157,
    "kampfstil": "Boxing",
    "geburtsort": "Tartagal, Salta, Argentina"
   },
@@ -29488,7 +29510,12 @@
       "gegner": "Waldo Cortes-Acosta",
       "gegner_artikel": "Waldo Cortes-Acosta"
      },
-     "naechster_kampf": null,
+     "naechster_kampf": {
+      "event": "UFC Fight Night 297",
+      "event_wiki": "UFC Fight Night: Brady vs. Bonfim",
+      "gegner": "Tyrell Fortune",
+      "gegner_artikel": "Tyrell Fortune"
+     },
      "hinweis": null,
      "bewegung": {
       "art": "gleich",
