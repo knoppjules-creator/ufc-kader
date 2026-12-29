@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T13:00:48+00:00",
+ "stand": "2026-12-29T12:16:00+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -12,7 +12,7 @@
   "Wikipedia auf Russisch, Japanisch, Spanisch, Portugiesisch, Deutsch"
  ],
  "lizenz": "Wikipedia-Inhalte: CC BY-SA 4.0; Wikidata: CC0",
- "anzahl": 654,
+ "anzahl": 653,
  "kaempfer": [
   {
    "name": "Derrick Lewis",
@@ -3075,7 +3075,7 @@
     ],
     "reichweite_cm": [
      {
-      "wert": 196,
+      "wert": 188,
       "quelle": "Wikipedia: Jimmy Crute"
      },
      {
@@ -3114,7 +3114,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q61483392",
    "gewicht_kg": 93.0,
-   "reichweite_cm": 196,
+   "reichweite_cm": 188,
    "kampfstil": "Brazilian jiu-jitsu",
    "geburtsort": "Singleton, New South Wales, Australia"
   },
@@ -5601,26 +5601,7 @@
     "kampfstil": "Wikipedia: Rodolfo Vieira",
     "geburtsort": "Wikipedia: Rodolfo Vieira"
    },
-   "konflikte": {
-    "reichweite_cm": [
-     {
-      "wert": 194,
-      "quelle": "Wikipedia: Rodolfo Vieira"
-     },
-     {
-      "wert": 185,
-      "quelle": "Wikipedia (russisch): Виейра, Родолфу"
-     },
-     {
-      "wert": 185,
-      "quelle": "Wikipedia (japanisch): ホドウフォ・ヴィエイラ"
-     },
-     {
-      "wert": 185,
-      "quelle": "Wikipedia (portugiesisch): Rodolfo Vieira"
-     }
-    ]
-   },
+   "konflikte": {},
    "bilanz": "12-5",
    "geburtsdatum": "1989-09-25",
    "groesse_cm": 180,
@@ -5637,7 +5618,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7357207",
    "gewicht_kg": 83.9,
-   "reichweite_cm": 194,
+   "reichweite_cm": 185,
    "kampfstil": "Brazilian Jiu-Jitsu",
    "geburtsort": "Rio de Janeiro, Brazil"
   },
@@ -13497,7 +13478,7 @@
    "konflikte": {
     "reichweite_cm": [
      {
-      "wert": 236,
+      "wert": 185,
       "quelle": "Wikipedia: Terrance McKinney"
      },
      {
@@ -13522,7 +13503,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q111219354",
    "gewicht_kg": 70.3,
-   "reichweite_cm": 236,
+   "reichweite_cm": 185,
    "kampfstil": "Boxing, Brazilian jiu-jitsu, Freestyle wrestling, Greco-Roman wrestling",
    "geburtsort": "Spokane, Washington, U.S."
   },
@@ -14179,7 +14160,7 @@
    "konflikte": {
     "reichweite_cm": [
      {
-      "wert": 157,
+      "wert": 175,
       "quelle": "Wikipedia: Esteban Ribovics"
      },
      {
@@ -14204,7 +14185,7 @@
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125906881",
    "gewicht_kg": 70.3,
-   "reichweite_cm": 157,
+   "reichweite_cm": 175,
    "kampfstil": "Boxing",
    "geburtsort": "Tartagal, Salta, Argentina"
   },
@@ -20814,34 +20795,6 @@
     "gegner": "Rinya Nakamura",
     "ergebnis": "Win"
    },
-   "naechster_kampf": null,
-   "status": null,
-   "gewicht_kg": null,
-   "reichweite_cm": null,
-   "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
-  },
-  {
-   "name": "Saimon Oliveira",
-   "artikel": null,
-   "wikipedia": null,
-   "gewichtsklasse": "Bantamweight",
-   "land_iso": "BRA",
-   "quellen": {
-    "gewichtsklasse": "Wikipedia: List of current UFC fighters",
-    "land_iso": "Wikipedia: List of current UFC fighters",
-    "bilanz": "Wikipedia: List of current UFC fighters",
-    "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
-   },
-   "konflikte": {},
-   "bilanz": "18-7",
-   "geburtsdatum": "1991-04-21",
-   "groesse_cm": 168,
-   "nationalitaet": null,
-   "siegesserie": null,
-   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -30812,7 +30765,7 @@
       "gegner_artikel": "Ilia Topuria"
      },
      "naechster_kampf": null,
-     "hinweis": "UFC 338",
+     "hinweis": null,
      "bewegung": null
     },
     {
@@ -30851,7 +30804,7 @@
       "gegner_artikel": "Maurício Ruffy"
      },
      "naechster_kampf": null,
-     "hinweis": "UFC 338",
+     "hinweis": null,
      "bewegung": {
       "art": "gleich",
       "plaetze": 0
@@ -35829,21 +35782,21 @@
      "hinweis": "For the interim UFC Welterweight Championship."
     },
     {
-     "gewichtsklasse": "Lightweight",
-     "a": "Lance Gibson Jr.",
-     "a_artikel": null,
-     "b": "Michael Johnson",
-     "b_artikel": "Michael Johnson (fighter)",
+     "gewichtsklasse": "Heavyweight",
+     "a": "Gable Steveson",
+     "a_artikel": "Gable Steveson",
+     "b": "Terrance Chatman",
+     "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Tanner Boser",
-     "a_artikel": "Tanner Boser",
-     "b": "José Montanha",
-     "b_artikel": null,
+     "gewichtsklasse": "Lightweight",
+     "a": "Lance Gibson Jr.",
+     "a_artikel": null,
+     "b": "Michael Johnson",
+     "b_artikel": "Michael Johnson (fighter)",
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
@@ -35859,20 +35812,20 @@
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Heavyweight",
-     "a": "Gable Steveson",
-     "a_artikel": "Gable Steveson",
-     "b": "Terrance Chatman",
+     "gewichtsklasse": "Bantamweight",
+     "a": "Serhiy Sidey",
+     "a_artikel": null,
+     "b": "Louis Lee Scott",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
      "hinweis": null
     },
     {
-     "gewichtsklasse": "Bantamweight",
-     "a": "Serhiy Sidey",
-     "a_artikel": null,
-     "b": "Louis Lee Scott",
+     "gewichtsklasse": "Heavyweight",
+     "a": "Tanner Boser",
+     "a_artikel": "Tanner Boser",
+     "b": "José Montanha",
      "b_artikel": null,
      "titelkampf": false,
      "karte": "Fight card (Paramount+)",
@@ -36213,7 +36166,7 @@
    "ics": null
   },
   {
-   "name": "UFC Fight Night 300",
+   "name": "UFC Fight Night: Fiziev vs. Ribovics",
    "artikel": "UFC Fight Night 300",
    "datum": "2027-02-27",
    "halle": "Meta Apex",
