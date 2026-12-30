@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T12:16:00+00:00",
+ "stand": "2026-12-30T11:46:28+00:00",
  "jahr": 2026,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -2291,7 +2291,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
     "gegner": "Adama Diop",
     "datum": "2027-02-27"
@@ -4341,8 +4341,8 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q140764414",
-   "gewicht_kg": 83.9,
-   "reichweite_cm": 201,
+   "gewicht_kg": 93.0,
+   "reichweite_cm": 202,
    "kampfstil": "Muay Thai, Boxing",
    "geburtsort": "Paramaribo, Suriname"
   },
@@ -11015,7 +11015,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
     "gegner": "Salhahuddin Everett",
     "datum": "2027-02-27"
@@ -12524,7 +12524,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
     "gegner": "Esteban Ribovics",
     "datum": "2027-02-27"
@@ -14177,7 +14177,7 @@
    "letzter_kampf": null,
    "naechster_kampf": {
     "event": "UFC Fight Night 300",
-    "event_wiki": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
     "gegner": "Rafael Fiziev",
     "datum": "2027-02-27"
@@ -20712,7 +20712,7 @@
   {
    "name": "Umar Nurmagomedov",
    "artikel": "Umar Nurmagomedov",
-   "wikipedia": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
+   "wikipedia": null,
    "gewichtsklasse": "Bantamweight",
    "land_iso": "RUS",
    "quellen": {
@@ -20721,38 +20721,18 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: Umar Nurmagomedov (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
-    "gewicht_kg": "Wikipedia: Umar Nurmagomedov",
-    "reichweite_cm": "Wikipedia: Umar Nurmagomedov",
-    "kampfstil": "Wikipedia: Umar Nurmagomedov",
-    "geburtsort": "Wikipedia: Umar Nurmagomedov"
+    "gewicht_kg": "Wikipedia (portugiesisch): Umar Nurmagomedov",
+    "reichweite_cm": "Wikipedia (russisch): Нурмагомедов, Умар Магомеднабиевич",
+    "kampfstil": "Wikipedia (russisch): Нурмагомедов, Умар Магомеднабиевич",
+    "geburtsort": "Wikidata: Q56315142"
    },
-   "konflikte": {
-    "kampfstil": [
-     {
-      "wert": "Combat Sambo",
-      "quelle": "Wikipedia: Umar Nurmagomedov"
-     },
-     {
-      "wert": "Muay Thai, Sambo, Freestyle wrestling, Grappling",
-      "quelle": "Wikipedia (russisch): Нурмагомедов, Умар Магомеднабиевич"
-     },
-     {
-      "wert": "Sambo",
-      "quelle": "Wikipedia (spanisch): Umar Nurmagomedov"
-     },
-     {
-      "wert": "Sambo, Grappling, Muay Thai",
-      "quelle": "Wikipedia (portugiesisch): Umar Nurmagomedov"
-     }
-    ]
-   },
+   "konflikte": {},
    "bilanz": "20-2",
    "geburtsdatum": "1996-01-03",
    "groesse_cm": 173,
    "nationalitaet": null,
-   "siegesserie": 0,
+   "siegesserie": null,
    "letzter_kampf": {
     "event": "UFC Fight Night 286",
     "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
@@ -20763,10 +20743,10 @@
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q56315142",
-   "gewicht_kg": 61.2,
+   "gewicht_kg": 61.0,
    "reichweite_cm": 175,
-   "kampfstil": "Combat Sambo",
-   "geburtsort": "Kizilyurt, Dagestan, Russia"
+   "kampfstil": "Muay Thai, Sambo, Freestyle wrestling, Grappling",
+   "geburtsort": "Kizilyurt"
   },
   {
    "name": "Brady Hiestand",
@@ -31066,7 +31046,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 300",
-      "event_wiki": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
       "gegner": "Esteban Ribovics",
       "gegner_artikel": "Esteban Ribovics"
      },
@@ -33073,7 +33053,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 300",
-      "event_wiki": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
       "gegner": "Loopy Godínez",
       "gegner_artikel": "Loopy Godínez"
      },
@@ -33099,7 +33079,7 @@
      },
      "naechster_kampf": {
       "event": "UFC Fight Night 300",
-      "event_wiki": "UFC Fight Night 300",
+      "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
       "gegner": "Alexia Thainara",
       "gegner_artikel": null
      },
@@ -36167,12 +36147,23 @@
   },
   {
    "name": "UFC Fight Night: Fiziev vs. Ribovics",
-   "artikel": "UFC Fight Night 300",
+   "artikel": "UFC Fight Night: Fiziev vs. Ribovics",
    "datum": "2027-02-27",
    "halle": "Meta Apex",
    "ort": "Las Vegas, Nevada, U.S.",
-   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
-   "kaempfe": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Fiziev_vs._Ribovics",
+   "kaempfe": [
+    {
+     "gewichtsklasse": "Lightweight",
+     "a": "Rafael Fiziev",
+     "a_artikel": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "b_artikel": "Esteban Ribovics",
+     "titelkampf": false,
+     "karte": "Fight card (Paramount+)",
+     "hinweis": null
+    }
+   ],
    "hauptkarte_utc": null,
    "hauptkarte_quelle": null,
    "ics": null
