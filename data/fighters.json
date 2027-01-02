@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T12:28:59+00:00",
+ "stand": "2027-01-02T11:19:12+00:00",
  "jahr": 2027,
  "quellen": [
   "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
@@ -5187,6 +5187,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Brendan Allen (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Brendan Allen",
     "reichweite_cm": "Wikipedia: Brendan Allen",
     "kampfstil": "Wikipedia (russisch): Аллен, Брендан",
@@ -5199,7 +5200,13 @@
    "nationalitaet": null,
    "siegesserie": 4,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Dricus du Plessis",
+    "datum": null
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q96694248",
    "gewicht_kg": 83.9,
@@ -5436,6 +5443,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Dricus du Plessis (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Dricus du Plessis",
     "reichweite_cm": "Wikipedia: Dricus du Plessis",
     "kampfstil": "Wikipedia (russisch): Дю Плесси, Дрикус",
@@ -5467,7 +5475,13 @@
    "nationalitaet": null,
    "siegesserie": 1,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Brendan Allen",
+    "datum": null
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q48870794",
    "gewicht_kg": 83.9,
@@ -6337,7 +6351,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "10-2-1",
@@ -6346,7 +6362,13 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
+    "ort": "Las Vegas",
+    "gegner": "Luis Felipe Dias",
+    "datum": "2027-02-27"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -7121,7 +7143,9 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "18-6",
@@ -7130,7 +7154,13 @@
    "nationalitaet": null,
    "siegesserie": null,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
+    "ort": "Las Vegas",
+    "gegner": "Mansur Abdul-Malik",
+    "datum": "2027-02-27"
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -8599,6 +8629,7 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Jeremiah Wells (Tabelle „Mixed martial arts record“)",
+    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Jeremiah Wells",
     "reichweite_cm": "Wikipedia: Jeremiah Wells",
     "geburtsort": "Wikipedia: Jeremiah Wells"
@@ -8610,7 +8641,13 @@
    "nationalitaet": null,
    "siegesserie": 2,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Michael Oliveira",
+    "datum": null
+   },
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q112628298",
    "gewicht_kg": 77.1,
@@ -9928,7 +9965,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)"
+    "siegesserie": "Wikipedia: List of current UFC fighters (nur Siege)",
+    "kaempfe": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "10-0",
@@ -9937,7 +9975,13 @@
    "nationalitaet": null,
    "siegesserie": 10,
    "letzter_kampf": null,
-   "naechster_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC 338",
+    "event_wiki": null,
+    "ort": "Anaheim",
+    "gegner": "Jeremiah Wells",
+    "datum": null
+   },
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -19394,11 +19438,11 @@
    "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
+   "wikidata": "https://www.wikidata.org/wiki/Q143556624",
    "gewicht_kg": null,
    "reichweite_cm": null,
    "kampfstil": null,
-   "geburtsort": null,
-   "wikidata": null
+   "geburtsort": null
   },
   {
    "name": "You Su-young",
@@ -24491,7 +24535,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Angela Hill (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Angela Hill",
     "reichweite_cm": "Wikipedia (russisch): Хилл, Анджела (боец)",
     "kampfstil": "Wikipedia (russisch): Хилл, Анджела (боец)",
@@ -24503,13 +24546,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Shanelle Dyer",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q20979276",
@@ -24614,7 +24651,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Tatiana Suarez (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Tatiana Suarez",
     "reichweite_cm": "Wikipedia (russisch): Суарес, Татьяна",
     "kampfstil": "Wikipedia: Tatiana Suarez",
@@ -24655,13 +24691,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": 3,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 293",
-    "event_wiki": "UFC Fight Night: Cortes-Acosta vs. Walker",
-    "ort": "Las Vegas",
-    "gegner": "Virna Jandiroba",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q7688105",
@@ -24683,7 +24713,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Amanda Lemos (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Amanda Lemos",
     "reichweite_cm": "Wikipedia: Amanda Lemos",
     "geburtsort": "Wikipedia: Amanda Lemos"
@@ -24705,13 +24734,7 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 284",
-    "event_wiki": "UFC Fight Night: Gamrot vs. Salkilld",
-    "ort": "Las Vegas",
-    "gegner": "Alexia Thainara",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q98684485",
@@ -24732,7 +24755,6 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Yan Xiaonan",
     "reichweite_cm": "Wikipedia (russisch): Янь Сяонань",
     "kampfstil": "Wikipedia (russisch): Янь Сяонань",
@@ -24755,13 +24777,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 286",
-    "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-    "ort": "Shanghai",
-    "gegner": "Denise Gomes",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q27951758",
@@ -24783,7 +24799,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Gillian Robertson (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Gillian Robertson",
     "reichweite_cm": "Wikipedia (russisch): Робертсон, Джиллиан",
     "kampfstil": "Wikipedia: Gillian Robertson",
@@ -24816,13 +24831,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC 330",
-    "event_wiki": "UFC 330",
-    "ort": "Philadelphia",
-    "gegner": "Mackenzie Dern",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q47523129",
@@ -24844,7 +24853,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Polyana Viana (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Polyana Viana",
     "reichweite_cm": "Wikipedia: Polyana Viana",
     "kampfstil": "Wikipedia (portugiesisch): Polyana Viana",
@@ -24877,13 +24885,7 @@
    "groesse_cm": 170,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 276",
-    "event_wiki": "UFC Fight Night: Allen vs. Costa",
-    "ort": "Las Vegas",
-    "gegner": "Alice Ardelean",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q48468666",
@@ -24905,7 +24907,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Mackenzie Dern (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Mackenzie Dern",
     "reichweite_cm": "Wikipedia: Mackenzie Dern",
     "kampfstil": "Wikipedia: Mackenzie Dern",
@@ -24917,13 +24918,7 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 4,
-   "letzter_kampf": {
-    "event": "UFC 330",
-    "event_wiki": "UFC 330",
-    "ort": "Philadelphia",
-    "gegner": "Gillian Robertson",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q21005601",
@@ -25092,7 +25087,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Loma Lookboonmee (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Loma Lookboonmee",
     "reichweite_cm": "Wikipedia: Loma Lookboonmee",
     "kampfstil": "Wikipedia: Loma Lookboonmee",
@@ -25104,13 +25098,7 @@
    "groesse_cm": 155,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 277",
-    "event_wiki": "UFC Fight Night: Song vs. Figueiredo",
-    "ort": "Macau",
-    "gegner": "Jaqueline Amorim",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q47545334",
@@ -25193,7 +25181,7 @@
    "geburtsort": "León, Guanajuato, México"
   },
   {
-   "name": "Loopy Godinez",
+   "name": "Loopy Godínez",
    "artikel": "Loopy Godínez",
    "wikipedia": "https://en.wikipedia.org/wiki/Loopy_God%C3%ADnez",
    "gewichtsklasse": "Women's Strawweight",
@@ -25206,6 +25194,7 @@
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Loopy Godínez (Tabelle „Mixed martial arts record“)",
     "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events",
     "gewicht_kg": "Wikipedia: Loopy Godínez",
     "reichweite_cm": "Wikipedia: Loopy Godínez",
     "kampfstil": "Wikipedia (portugiesisch): Loopy Godínez",
@@ -25217,14 +25206,14 @@
    "groesse_cm": 157,
    "nationalitaet": null,
    "siegesserie": 1,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
-    "gegner": "Ketlen Souza",
-    "ergebnis": "Win"
+    "gegner": "Alexia Thainara",
+    "datum": "2027-02-27"
    },
-   "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q108911599",
    "gewicht_kg": 52.2,
@@ -25287,7 +25276,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Tabatha Ricci (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Tabatha Ricci",
     "reichweite_cm": "Wikipedia: Tabatha Ricci",
     "kampfstil": "Wikipedia (russisch): Риччи, Табата",
@@ -25310,13 +25298,7 @@
    "groesse_cm": 155,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 281",
-    "event_wiki": "UFC Fight Night: du Plessis vs. Usman",
-    "ort": "Oklahoma City",
-    "gegner": "Fatima Kline",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q112110663",
@@ -25338,7 +25320,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Elise Reed (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Elise Reed",
     "reichweite_cm": "Wikipedia: Elise Reed",
     "geburtsort": "Wikipedia: Elise Reed"
@@ -25349,13 +25330,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 285",
-    "event_wiki": "UFC Fight Night: Hernandez vs. Rodrigues",
-    "ort": "Sacramento",
-    "gegner": "Shanelle Dyer",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q112110677",
@@ -25377,7 +25352,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Vanessa Demopoulos (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Vanessa Demopoulos",
     "reichweite_cm": "Wikipedia: Vanessa Demopoulos",
     "geburtsort": "Wikipedia: Vanessa Demopoulos"
@@ -25388,13 +25362,7 @@
    "groesse_cm": 157,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 289",
-    "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-    "ort": "Las Vegas",
-    "gegner": "Yazmin Jauregui",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q112722857",
@@ -25416,7 +25384,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Piera Rodríguez (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Piera Rodríguez",
     "reichweite_cm": "Wikipedia: Piera Rodríguez",
     "geburtsort": "Wikipedia: Piera Rodríguez"
@@ -25427,13 +25394,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 4,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 292",
-    "event_wiki": "UFC Fight Night: Moicano vs. Nolan",
-    "ort": "Las Vegas",
-    "gegner": "Talita Alencar",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q126718723",
@@ -25455,7 +25416,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Yazmin Jauregui (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Yazmin Jauregui",
     "geburtsort": "Wikipedia: Yazmin Jauregui"
    },
@@ -25465,13 +25425,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 1,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 289",
-    "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-    "ort": "Las Vegas",
-    "gegner": "Vanessa Demopoulos",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q120068643",
@@ -25493,7 +25447,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Iasmin Lucindo (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Iasmin Lucindo",
     "reichweite_cm": "Wikipedia: Iasmin Lucindo",
     "kampfstil": "Wikipedia (russisch): Лусинду, Ясмин",
@@ -25516,13 +25469,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 2,
-   "letzter_kampf": {
-    "event": "UFC 333",
-    "event_wiki": "UFC 333",
-    "ort": "Abu Dhabi",
-    "gegner": "Nicolle Caliari",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q136898149",
@@ -25544,7 +25491,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Denise Gomes (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Denise Gomes",
     "geburtsort": "Wikipedia: Denise Gomes"
    },
@@ -25565,13 +25511,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": 5,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 286",
-    "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-    "ort": "Shanghai",
-    "gegner": "Yan Xiaonan",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q122272654",
@@ -25629,7 +25569,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Ketlen Souza (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Ketlen Souza",
     "kampfstil": "Wikipedia: Ketlen Souza",
     "geburtsort": "Wikipedia: Ketlen Souza"
@@ -25640,13 +25579,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 290",
-    "event_wiki": "UFC Fight Night: Allen vs. Duncan",
-    "ort": "Las Vegas",
-    "gegner": "Loopy Godínez",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q116257126",
@@ -25667,7 +25600,6 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "reichweite_cm": "Wikipedia (russisch): Бэннон, Шона",
     "geburtsort": "Wikidata: Q125558580"
    },
@@ -25677,13 +25609,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 276",
-    "event_wiki": "UFC Fight Night: Allen vs. Costa",
-    "ort": "Las Vegas",
-    "gegner": "Nicolle Caliari",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q125558580",
@@ -25705,7 +25631,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Talita Alencar (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Talita Alencar",
     "kampfstil": "Wikipedia (portugiesisch): Talita Alencar",
     "geburtsort": "Wikipedia: Talita Alencar"
@@ -25716,13 +25641,7 @@
    "groesse_cm": 155,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 292",
-    "event_wiki": "UFC Fight Night: Moicano vs. Nolan",
-    "ort": "Las Vegas",
-    "gegner": "Piera Rodríguez",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q85877553",
@@ -25797,7 +25716,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Puja Tomar (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Puja Tomar",
     "reichweite_cm": "Wikipedia: Puja Tomar",
     "geburtsort": "Wikipedia: Puja Tomar"
@@ -25819,13 +25737,7 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "Road to UFC Season 5",
-    "event_wiki": "Road to UFC Season 5",
-    "ort": "Macau",
-    "gegner": "Shi Ming",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q126465122",
@@ -25845,8 +25757,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "15-5",
@@ -25854,13 +25765,7 @@
    "groesse_cm": 157,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 286",
-    "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-    "ort": "Shanghai",
-    "gegner": "Xiong Jingnan",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -25882,7 +25787,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Fatima Kline (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Fatima Kline",
     "reichweite_cm": "Wikipedia: Fatima Kline",
     "kampfstil": "Wikipedia (russisch): Клайн, Фатима",
@@ -25894,13 +25798,7 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": 4,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 281",
-    "event_wiki": "UFC Fight Night: du Plessis vs. Usman",
-    "ort": "Oklahoma City",
-    "gegner": "Tabatha Ricci",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q140051525",
@@ -25920,8 +25818,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "9-5",
@@ -25929,13 +25826,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 333",
-    "event_wiki": "UFC 333",
-    "ort": "Abu Dhabi",
-    "gegner": "Iasmin Lucindo",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -25991,8 +25882,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "8-2-1",
@@ -26000,13 +25890,7 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 283",
-    "event_wiki": "UFC Fight Night: Medić vs. Rodriguez",
-    "ort": "Belgrade",
-    "gegner": "Marina Spasić",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26026,8 +25910,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "18-6",
@@ -26035,13 +25918,7 @@
    "groesse_cm": 160,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "Road to UFC Season 5",
-    "event_wiki": "Road to UFC Season 5",
-    "ort": "Macau",
-    "gegner": "Puja Tomar",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26062,7 +25939,8 @@
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "kaempfe": "Wikipedia: List of current UFC fighters",
+    "kampfdatum": "Wikipedia: List of UFC events"
    },
    "konflikte": {},
    "bilanz": "15-1",
@@ -26070,14 +25948,14 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 284",
-    "event_wiki": "UFC Fight Night: Gamrot vs. Salkilld",
+   "letzter_kampf": null,
+   "naechster_kampf": {
+    "event": "UFC Fight Night 300",
+    "event_wiki": "UFC Fight Night: Fiziev vs. Ribovics",
     "ort": "Las Vegas",
-    "gegner": "Amanda Lemos",
-    "ergebnis": "Win"
+    "gegner": "Loopy Godínez",
+    "datum": "2027-02-27"
    },
-   "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
    "reichweite_cm": null,
@@ -26096,8 +25974,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "8-2",
@@ -26105,13 +25982,7 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC 335",
-    "event_wiki": "UFC 335",
-    "ort": "Las Vegas",
-    "gegner": "Angela Hill",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26133,7 +26004,6 @@
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
     "groesse_cm": "Wikipedia: List of current UFC fighters",
     "siegesserie": "Wikipedia: Xiong Jingnan (Tabelle „Mixed martial arts record“)",
-    "kaempfe": "Wikipedia: List of current UFC fighters",
     "gewicht_kg": "Wikipedia: Xiong Jingnan",
     "reichweite_cm": "Wikipedia: Xiong Jingnan",
     "kampfstil": "Wikipedia: Xiong Jingnan",
@@ -26145,13 +26015,7 @@
    "groesse_cm": 165,
    "nationalitaet": null,
    "siegesserie": 0,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 286",
-    "event_wiki": "UFC Fight Night: Nurmagomedov vs. Song",
-    "ort": "Shanghai",
-    "gegner": "Julia Polastri",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "wikidata": "https://www.wikidata.org/wiki/Q62642602",
@@ -26207,8 +26071,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "7-2",
@@ -26216,13 +26079,7 @@
    "groesse_cm": 157,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 284",
-    "event_wiki": "UFC Fight Night: Gamrot vs. Salkilld",
-    "ort": "Las Vegas",
-    "gegner": "Carol Foro",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26242,8 +26099,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "10-1",
@@ -26251,13 +26107,7 @@
    "groesse_cm": 157,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 284",
-    "event_wiki": "UFC Fight Night: Gamrot vs. Salkilld",
-    "ort": "Las Vegas",
-    "gegner": "Giovanna Canuto",
-    "ergebnis": "Win"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26314,8 +26164,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "6-3",
@@ -26323,13 +26172,7 @@
    "groesse_cm": 168,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 287",
-    "event_wiki": "UFC Fight Night: Hooker vs. Parnasse",
-    "ort": "Paris",
-    "gegner": "Delphine Benouaich",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
@@ -26349,8 +26192,7 @@
     "land_iso": "Wikipedia: List of current UFC fighters",
     "bilanz": "Wikipedia: List of current UFC fighters",
     "geburtsdatum": "Wikipedia: List of current UFC fighters",
-    "groesse_cm": "Wikipedia: List of current UFC fighters",
-    "kaempfe": "Wikipedia: List of current UFC fighters"
+    "groesse_cm": "Wikipedia: List of current UFC fighters"
    },
    "konflikte": {},
    "bilanz": "8-1",
@@ -26358,13 +26200,7 @@
    "groesse_cm": 163,
    "nationalitaet": null,
    "siegesserie": null,
-   "letzter_kampf": {
-    "event": "UFC Fight Night 289",
-    "event_wiki": "UFC Fight Night: Rosas Jr. vs. Barcelos",
-    "ort": "Las Vegas",
-    "gegner": "Valesca Machado",
-    "ergebnis": "Loss"
-   },
+   "letzter_kampf": null,
    "naechster_kampf": null,
    "status": null,
    "gewicht_kg": null,
